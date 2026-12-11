@@ -54,3 +54,8 @@ Thumbs.db
 
 # Editor settings
 .vscode/
+# Deployment output
+dist/
+
+# Netlify local configuration
+.netlify/
