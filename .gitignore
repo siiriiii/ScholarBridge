@@ -1,0 +1,56 @@
+# Python testing environment
+.testenv/
+.pytest_cache/
+__pycache__/
+*.pyc
+
+# Automated testing reports
+test-results/
+tests/reports/
+
+# Testing error logs
+playwright_error.txt
+navigation_errors.txt
+feature_errors.txt
+responsive_errors.txt
+form_errors.txt
+database_errors.txt
+# Python environments
+.testenv/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Test reports
+test-results/
+tests/reports/
+playwright-report/
+
+# Research and unverified data
+research/
+
+# Sensitive configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+
+# Operating system files
+Thumbs.db
+.DS_Store
+
+# Editor settings
+.vscode/

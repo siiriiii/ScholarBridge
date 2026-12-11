@@ -1,0 +1,772 @@
+
+/* =========================================
+   SCHOLARBRIDGE - THEME SYSTEM
+   ========================================= */
+
+:root {
+    --theme-background: #f1f5f9;
+    --theme-surface: #ffffff;
+    --theme-surface-alt: #f8fafc;
+    --theme-text: #334155;
+    --theme-heading: #14283e;
+    --theme-muted: #64748b;
+    --theme-border: #dbe3eb;
+    --theme-accent: #0f766e;
+}
+
+/* =========================================
+   DARK MODE VARIABLES
+   ========================================= */
+
+html[data-theme="dark"] {
+    color-scheme: dark;
+
+    --theme-background: #0f172a;
+    --theme-surface: #1e293b;
+    --theme-surface-alt: #172033;
+    --theme-text: #cbd5e1;
+    --theme-heading: #f1f5f9;
+    --theme-muted: #94a3b8;
+    --theme-border: #334155;
+    --theme-accent: #2dd4bf;
+}
+
+/* =========================================
+   THEME SWITCHER
+   ========================================= */
+
+.theme-switcher {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 42px;
+    padding: 9px 14px;
+    margin: 5px;
+    border: 1px solid var(--theme-border);
+    border-radius: 9px;
+    background: var(--theme-surface);
+    color: var(--theme-heading);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.theme-switcher:hover {
+    border-color: var(--theme-accent);
+    color: var(--theme-accent);
+}
+
+.theme-icon {
+    font-size: 19px;
+    line-height: 1;
+}
+
+.theme-switcher:focus-visible {
+    outline: 3px solid var(--theme-accent);
+    outline-offset: 3px;
+}
+
+.theme-floating {
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    z-index: 9500;
+}
+
+/* =========================================
+   GENERAL PAGE STYLING
+   ========================================= */
+
+html[data-theme="dark"],
+html[data-theme="dark"] body {
+    background: var(--theme-background);
+    color: var(--theme-text);
+}
+
+html[data-theme="dark"] h1,
+html[data-theme="dark"] h2,
+html[data-theme="dark"] h3,
+html[data-theme="dark"] h4,
+html[data-theme="dark"] h5 {
+    color: var(--theme-heading);
+}
+
+html[data-theme="dark"] p,
+html[data-theme="dark"] li,
+html[data-theme="dark"] label {
+    color: var(--theme-text);
+}
+
+html[data-theme="dark"] small {
+    color: var(--theme-muted);
+}
+
+html[data-theme="dark"] hr {
+    border-color: var(--theme-border);
+}
+
+html[data-theme="dark"] a {
+    color: var(--theme-accent);
+}
+
+/* =========================================
+   NAVIGATION
+   ========================================= */
+
+html[data-theme="dark"] header,
+html[data-theme="dark"] .navbar,
+html[data-theme="dark"] .checker-nav,
+html[data-theme="dark"] .explorer-nav {
+    background: var(--theme-surface);
+    color: var(--theme-heading);
+    border-color: var(--theme-border);
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.2);
+}
+
+html[data-theme="dark"] .logo,
+html[data-theme="dark"] .checker-logo,
+html[data-theme="dark"] .explorer-logo {
+    color: var(--theme-heading);
+}
+
+html[data-theme="dark"] .logo span,
+html[data-theme="dark"] .checker-logo span,
+html[data-theme="dark"] .explorer-logo span {
+    color: var(--theme-accent);
+}
+
+html[data-theme="dark"] nav a,
+html[data-theme="dark"] .nav-links a,
+html[data-theme="dark"] .back-home {
+    color: var(--theme-text);
+}
+
+html[data-theme="dark"] nav a:hover,
+html[data-theme="dark"] nav a.active,
+html[data-theme="dark"] nav a[aria-current="page"] {
+    color: var(--theme-accent);
+}
+
+html[data-theme="dark"] .menu-toggle {
+    color: var(--theme-heading);
+}
+
+html[data-theme="dark"] .nav-links {
+    background: var(--theme-surface);
+}
+
+/* =========================================
+   HERO SECTIONS
+   ========================================= */
+
+html[data-theme="dark"] .hero,
+html[data-theme="dark"] .checker-hero,
+html[data-theme="dark"] .explorer-hero {
+    background: linear-gradient(
+        135deg,
+        #111827,
+        #172554,
+        #134e4a
+    );
+    color: #ffffff;
+}
+
+html[data-theme="dark"] .hero h1,
+html[data-theme="dark"] .checker-hero h1,
+html[data-theme="dark"] .explorer-hero h1 {
+    color: #ffffff;
+}
+
+html[data-theme="dark"] .hero p,
+html[data-theme="dark"] .checker-hero p,
+html[data-theme="dark"] .explorer-hero p {
+    color: #cbd5e1;
+}
+
+html[data-theme="dark"] .hero-tag,
+html[data-theme="dark"] .explorer-tag {
+    color: #99f6e4;
+}
+
+/* =========================================
+   HOMEPAGE SECTIONS
+   ========================================= */
+
+html[data-theme="dark"] .features,
+html[data-theme="dark"] .how-it-works,
+html[data-theme="dark"] .about-section,
+html[data-theme="dark"] .contact-section,
+html[data-theme="dark"] .scholarship-section,
+html[data-theme="dark"] .stats-section {
+    background: var(--theme-background);
+    color: var(--theme-text);
+}
+
+/* =========================================
+   CARDS AND PANELS
+   ========================================= */
+
+html[data-theme="dark"] :is(
+    .feature-card,
+    .step-card,
+    .category-card,
+    .info-card,
+    .stat-card,
+    .explorer-stat,
+    .explorer-card,
+    .scholarship-card,
+    .filter-panel,
+    .form-section,
+    .report-panel,
+    .compare-selection,
+    .compare-empty,
+    .saved-empty,
+    .document-source,
+    .document-stat,
+    .document-progress-card,
+    .document-controls,
+    .document-item,
+    .document-tips,
+    .document-empty,
+    .no-scholarships,
+    .empty-state
+) {
+    background: var(--theme-surface);
+    color: var(--theme-text);
+    border-color: var(--theme-border);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+/* =========================================
+   FORM ELEMENTS
+   ========================================= */
+
+html[data-theme="dark"] input:not([type="checkbox"]):not([type="radio"]),
+html[data-theme="dark"] select,
+html[data-theme="dark"] textarea {
+    background: var(--theme-background);
+    color: var(--theme-heading);
+    border-color: var(--theme-border);
+}
+
+html[data-theme="dark"] input::placeholder,
+html[data-theme="dark"] textarea::placeholder {
+    color: var(--theme-muted);
+    opacity: 1;
+}
+
+html[data-theme="dark"] input:focus,
+html[data-theme="dark"] select:focus,
+html[data-theme="dark"] textarea:focus {
+    border-color: var(--theme-accent);
+    outline-color: var(--theme-accent);
+}
+
+html[data-theme="dark"] select option,
+html[data-theme="dark"] select optgroup {
+    background: #1e293b;
+    color: #f1f5f9;
+}
+
+html[data-theme="dark"] input[type="checkbox"],
+html[data-theme="dark"] input[type="radio"] {
+    accent-color: #14b8a6;
+}
+
+html[data-theme="dark"] .option-card {
+    background: var(--theme-surface-alt);
+    color: var(--theme-text);
+    border-color: var(--theme-border);
+}
+
+html[data-theme="dark"] .option-card:hover {
+    border-color: var(--theme-accent);
+}
+
+html[data-theme="dark"] .section-heading {
+    border-color: var(--theme-border);
+}
+
+html[data-theme="dark"] .section-number {
+    background: #134e4a;
+    color: #99f6e4;
+}
+
+/* =========================================
+   SCHOLARSHIP CARD DETAILS
+   ========================================= */
+
+html[data-theme="dark"] .card-provider,
+html[data-theme="dark"] .card-description,
+html[data-theme="dark"] .scholarship-provider,
+html[data-theme="dark"] .scholarship-description {
+    color: var(--theme-muted);
+}
+
+html[data-theme="dark"] .card-info,
+html[data-theme="dark"] .scholarship-info,
+html[data-theme="dark"] .card-details,
+html[data-theme="dark"] .scholarship-details,
+html[data-theme="dark"] details {
+    background: var(--theme-surface-alt);
+    color: var(--theme-text);
+    border-color: var(--theme-border);
+}
+
+html[data-theme="dark"] .card-info strong,
+html[data-theme="dark"] .scholarship-info strong,
+html[data-theme="dark"] summary {
+    color: var(--theme-heading);
+}
+
+html[data-theme="dark"] .card-actions,
+html[data-theme="dark"] .scholarship-actions,
+html[data-theme="dark"] .result-actions {
+    border-color: var(--theme-border);
+}
+
+html[data-theme="dark"] .location-tag,
+html[data-theme="dark"] .scholarship-icon {
+    background: #134e4a;
+    color: #99f6e4;
+}
+
+/* =========================================
+   NOTICES AND WARNINGS
+   ========================================= */
+
+html[data-theme="dark"] :is(
+    .privacy-notice,
+    .explorer-notice,
+    .report-note,
+    .disclaimer
+) {
+    background: #132f38;
+    color: #b5e9e4;
+    border-color: #2b6666;
+}
+
+html[data-theme="dark"] .result-warning,
+html[data-theme="dark"] .card-status {
+    background: #3b2c17;
+    color: #fde68a;
+    border-color: #854d0e;
+}
+
+html[data-theme="dark"] .result-warning p,
+html[data-theme="dark"] .card-status p {
+    color: #fde68a;
+}
+
+/* =========================================
+   ELIGIBILITY RESULTS
+   ========================================= */
+
+html[data-theme="dark"] .potential-stat {
+    background: #14372e;
+    border-color: #166534;
+}
+
+html[data-theme="dark"] .review-stat {
+    background: #3b2c17;
+    border-color: #854d0e;
+}
+
+html[data-theme="dark"] .mismatch-stat {
+    background: #3b2028;
+    border-color: #991b1b;
+}
+
+html[data-theme="dark"] :is(
+    .status-potential,
+    .potential-badge,
+    .passed-list
+) {
+    background: #14372e;
+    color: #86efac;
+    border-color: #166534;
+}
+
+html[data-theme="dark"] :is(
+    .status-review,
+    .review-badge,
+    .pending-list
+) {
+    background: #3b2c17;
+    color: #fde68a;
+    border-color: #854d0e;
+}
+
+html[data-theme="dark"] :is(
+    .status-mismatch,
+    .mismatch-badge,
+    .failed-list
+) {
+    background: #3b2028;
+    color: #fca5a5;
+    border-color: #991b1b;
+}
+
+/* =========================================
+   PRIMARY BUTTONS
+   ========================================= */
+
+html[data-theme="dark"] :is(
+    .find-btn,
+    .portal-btn,
+    .nav-check,
+    .primary-btn,
+    .btn-primary,
+    .compare-primary-btn,
+    .report-pdf-btn,
+    .print-btn
+) {
+    background: #0f766e;
+    color: #ffffff;
+    border-color: #0f766e;
+}
+
+html[data-theme="dark"] :is(
+    .find-btn,
+    .portal-btn,
+    .nav-check,
+    .primary-btn,
+    .btn-primary,
+    .compare-primary-btn,
+    .report-pdf-btn,
+    .print-btn
+):hover {
+    background: #115e59;
+    color: #ffffff;
+}
+
+/* =========================================
+   SECONDARY BUTTONS
+   ========================================= */
+
+html[data-theme="dark"] :is(
+    .reset-btn,
+    .clear-btn,
+    .reference-btn,
+    .bookmark-btn,
+    .compare-btn,
+    .compare-secondary-btn,
+    .report-print-btn,
+    .secondary-btn,
+    .btn-secondary
+) {
+    background: var(--theme-surface-alt);
+    color: var(--theme-text);
+    border-color: var(--theme-border);
+}
+
+html[data-theme="dark"] :is(
+    .reset-btn,
+    .clear-btn,
+    .reference-btn,
+    .bookmark-btn,
+    .compare-btn,
+    .compare-secondary-btn,
+    .report-print-btn
+):hover {
+    background: #134e4a;
+    color: #99f6e4;
+    border-color: #2dd4bf;
+}
+
+html[data-theme="dark"] .bookmark-btn.is-saved,
+html[data-theme="dark"] .compare-btn.is-compared,
+html[data-theme="dark"] .saved-nav-link {
+    background: #134e4a;
+    color: #99f6e4;
+    border-color: #0f766e;
+}
+
+html[data-theme="dark"] .compare-nav-link {
+    color: var(--theme-accent);
+}
+
+html[data-theme="dark"] .report-csv-btn {
+    background: #166534;
+    color: #ffffff;
+}
+
+html[data-theme="dark"] button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* =========================================
+   DOCUMENT CHECKLIST
+   ========================================= */
+
+html[data-theme="dark"] .document-item.is-ready {
+    background: #14372e;
+    border-color: #166534;
+}
+
+html[data-theme="dark"] .document-scholarship-tag {
+    background: #134e4a;
+    color: #99f6e4;
+}
+
+html[data-theme="dark"] .document-status {
+    background: #3b2c17;
+    color: #fde68a;
+}
+
+html[data-theme="dark"] .document-status.ready {
+    background: #14372e;
+    color: #86efac;
+}
+
+html[data-theme="dark"] .progress-track,
+html[data-theme="dark"] .document-progress-track,
+html[data-theme="dark"] #documentProgress {
+    background: #334155;
+}
+
+html[data-theme="dark"] #progressFill {
+    background: #14b8a6;
+}
+
+/* =========================================
+   COMPARISON PAGE
+   ========================================= */
+
+html[data-theme="dark"] .selected-scholarship {
+    background: #132f38;
+    border-color: #2b6666;
+}
+
+html[data-theme="dark"] .selected-scholarship-info h3 {
+    color: var(--theme-heading);
+}
+
+html[data-theme="dark"] .selected-scholarship-info p {
+    color: var(--theme-muted);
+}
+
+html[data-theme="dark"] #compareSelectionCount {
+    color: var(--theme-accent);
+}
+
+html[data-theme="dark"] .compare-remove-btn,
+html[data-theme="dark"] .compare-danger-btn {
+    background: #3b2028;
+    color: #fca5a5;
+    border-color: #991b1b;
+}
+
+html[data-theme="dark"] .compare-remove-btn:hover,
+html[data-theme="dark"] .compare-danger-btn:hover {
+    background: #52252d;
+}
+
+html[data-theme="dark"] .compare-table-wrapper {
+    background: var(--theme-surface);
+    border-color: var(--theme-border);
+}
+
+html[data-theme="dark"] .compare-table thead th {
+    background: #111827;
+    color: #f1f5f9;
+}
+
+html[data-theme="dark"] .compare-table tbody th {
+    background: #172033;
+    color: var(--theme-heading);
+}
+
+html[data-theme="dark"] .compare-table td {
+    background: var(--theme-surface);
+    color: var(--theme-text);
+}
+
+html[data-theme="dark"] .compare-table tbody tr:nth-child(even) td {
+    background: var(--theme-surface-alt);
+}
+
+html[data-theme="dark"] .compare-table th,
+html[data-theme="dark"] .compare-table td {
+    border-color: var(--theme-border);
+}
+
+html[data-theme="dark"] .compare-table a {
+    color: var(--theme-accent);
+}
+
+html[data-theme="dark"] .compare-floating-bar {
+    background: #1e293b;
+    border: 1px solid #475569;
+}
+
+/* =========================================
+   LANGUAGE SWITCHER
+   ========================================= */
+
+html[data-theme="dark"] .language-switcher {
+    background: #172033;
+    border-color: #334155;
+}
+
+html[data-theme="dark"] .language-btn {
+    color: #cbd5e1;
+}
+
+html[data-theme="dark"] .language-btn:hover {
+    background: #334155;
+    color: #99f6e4;
+}
+
+html[data-theme="dark"] .language-btn.active-language {
+    background: #0f766e;
+    color: #ffffff;
+}
+
+/* =========================================
+   CTA SECTIONS AND FOOTER
+   ========================================= */
+
+html[data-theme="dark"] .explorer-cta,
+html[data-theme="dark"] .cta-section {
+    background: #134e4a;
+    color: #ffffff;
+}
+
+html[data-theme="dark"] .explorer-cta h2,
+html[data-theme="dark"] .cta-section h2 {
+    color: #ffffff;
+}
+
+html[data-theme="dark"] .explorer-cta p,
+html[data-theme="dark"] .cta-section p {
+    color: #ccfbf1;
+}
+
+html[data-theme="dark"] .explorer-cta a,
+html[data-theme="dark"] .cta-section a {
+    background: #ffffff;
+    color: #115e59;
+}
+
+html[data-theme="dark"] footer,
+html[data-theme="dark"] .checker-footer,
+html[data-theme="dark"] .explorer-footer {
+    background: #111827;
+    color: #94a3b8;
+    border-color: #334155;
+}
+
+html[data-theme="dark"] footer p {
+    color: #94a3b8;
+}
+
+/* =========================================
+   NOTIFICATIONS
+   ========================================= */
+
+html[data-theme="dark"] .bookmark-toast,
+html[data-theme="dark"] .compare-toast,
+html[data-theme="dark"] #reportNotification {
+    background: #1e293b;
+    color: #ffffff;
+    border: 1px solid #475569;
+}
+
+/* =========================================
+   SMOOTH TRANSITIONS
+   ========================================= */
+
+@media (prefers-reduced-motion: no-preference) {
+    body,
+    header,
+    footer,
+    .explorer-card,
+    .scholarship-card,
+    .form-section,
+    .filter-panel,
+    .compare-selection,
+    .document-item,
+    .report-panel,
+    .theme-switcher {
+        transition:
+            background-color 0.2s ease,
+            color 0.2s ease,
+            border-color 0.2s ease;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+   ========================================= */
+
+@media (max-width: 768px) {
+
+    .theme-switcher {
+        min-height: 44px;
+        padding: 8px 12px;
+        font-size: 13px;
+    }
+
+    .theme-icon {
+        font-size: 18px;
+    }
+
+    .checker-nav,
+    .explorer-nav {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .explorer-nav nav {
+        flex-wrap: wrap;
+    }
+}
+
+/* =========================================
+   PRINT SUPPORT
+   ========================================= */
+
+@media print {
+
+    html[data-theme="dark"] {
+        color-scheme: light;
+    }
+
+    .theme-switcher {
+        display: none !important;
+    }
+
+    html[data-theme="dark"],
+    html[data-theme="dark"] body {
+        background: #ffffff !important;
+        color: #111827 !important;
+    }
+
+    html[data-theme="dark"] body * {
+        color: #111827 !important;
+        background-color: transparent !important;
+        background-image: none !important;
+        box-shadow: none !important;
+        text-shadow: none !important;
+        border-color: #cbd5e1 !important;
+    }
+
+    html[data-theme="dark"] .compare-table thead th {
+        background: #e2e8f0 !important;
+        color: #111827 !important;
+    }
+
+    html[data-theme="dark"] .compare-table tbody th {
+        background: #f1f5f9 !important;
+    }
+
+    html[data-theme="dark"] a {
+        color: #115e59 !important;
+    }
+}

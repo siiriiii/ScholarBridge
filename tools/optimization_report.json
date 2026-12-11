@@ -1,0 +1,21 @@
+{
+    "optimizedPages": [
+        "index.html",
+        "checker.html",
+        "scholarships.html",
+        "saved.html",
+        "documents.html",
+        "compare.html",
+        "guide.html",
+        "about.html",
+        "contact.html",
+        "faq.html",
+        "privacy.html",
+        "terms.html",
+        "disclaimer.html",
+        "feedback.html"
+    ],
+    "missingPages": [],
+    "securityWarnings": [],
+    "externalLinksProtected": 44
+}

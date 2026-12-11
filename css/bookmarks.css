@@ -1,0 +1,200 @@
+
+/* =========================================
+   SCHOLARBRIDGE - BOOKMARK STYLES
+   ========================================= */
+
+
+/* BOOKMARK BUTTON */
+
+.bookmark-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 11px 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: white;
+    color: #334155;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+    transition: background 0.2s,
+                border-color 0.2s;
+}
+
+.bookmark-btn:hover {
+    background: #f0fdfa;
+    border-color: #0f766e;
+    color: #0f766e;
+}
+
+.bookmark-btn.is-saved {
+    background: #ccfbf1;
+    border-color: #5eead4;
+    color: #115e59;
+}
+
+.bookmark-btn:focus-visible,
+.saved-nav-link:focus-visible {
+    outline: 2px solid #0f766e;
+    outline-offset: 3px;
+}
+
+
+/* SAVED SCHOLARSHIP NAVIGATION */
+
+.saved-nav-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 15px;
+    border: 1px solid #99f6e4;
+    border-radius: 8px;
+    color: #0f766e;
+    background: #f0fdfa;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.bookmark-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 23px;
+    height: 23px;
+    padding: 0 6px;
+    border-radius: 20px;
+    background: #0f766e;
+    color: white;
+    font-size: 11px;
+}
+
+
+/* TOAST NOTIFICATION */
+
+.bookmark-toast {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    max-width: 350px;
+    padding: 15px 22px;
+    border-radius: 10px;
+    background: #134e4a;
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
+    z-index: 9999;
+    opacity: 0;
+    transform: translateY(20px);
+    pointer-events: none;
+    transition: opacity 0.25s,
+                transform 0.25s;
+}
+
+.bookmark-toast.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* SAVED PAGE */
+
+.saved-container {
+    max-width: 1150px;
+    margin: 35px auto 60px;
+    padding: 0 24px;
+}
+
+.saved-page-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.saved-page-heading h2 {
+    margin: 0;
+    font-size: 24px;
+}
+
+#savedScholarshipGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    align-items: start;
+}
+
+.saved-empty {
+    grid-column: 1 / -1;
+    padding: 65px 25px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.saved-empty-icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.saved-empty h2 {
+    margin: 0 0 12px;
+    color: #14283e;
+}
+
+.saved-empty p {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+.saved-empty a {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 8px;
+    background: #0f766e;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 750px) {
+
+    #savedScholarshipGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .saved-container {
+        padding: 0 15px;
+    }
+
+    .bookmark-toast {
+        right: 15px;
+        bottom: 15px;
+        left: 15px;
+        max-width: none;
+    }
+
+    .bookmark-btn {
+        min-height: 44px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .bookmark-btn,
+    .bookmark-toast {
+        transition: none;
+    }
+
+}

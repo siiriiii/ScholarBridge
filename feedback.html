@@ -1,0 +1,1106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Share feedback and report scholarship information errors.">
+
+    <title>Feedback | ScholarBridge</title>
+
+   
+
+    <!-- Existing stylesheets -->
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/explorer.css">
+    <link rel="stylesheet" href="css/bookmarks.css">
+    <link rel="stylesheet" href="css/compare.css">
+    <link rel="stylesheet" href="css/language.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/accessibility.css">
+
+    <!-- Feedback stylesheet -->
+
+    <link rel="stylesheet" href="css/feedback.css">
+
+    <!-- JavaScript files -->
+
+    <script src="js/bookmarks.js" defer></script>
+    <script src="js/compare.js" defer></script>
+    <script src="js/feedback.js" defer></script>
+    <script src="js/language.js" defer></script>
+    <script src="js/theme.js" defer></script>
+    <script src="js/accessibility.js" defer></script>
+   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+    <meta name="author" content="ScholarBridge">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta property="og:title" content="Feedback | ScholarBridge">
+    <meta property="og:description" content="Share feedback and report scholarship information errors.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ScholarBridge">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Feedback | ScholarBridge">
+    <meta name="twitter:description" content="Share feedback and report scholarship information errors.">
+    <meta name="robots" content="index, follow">
+</head>
+
+<body class="explorer-page feedback-page">
+
+    <!-- NAVIGATION -->
+
+    <header class="explorer-nav">
+
+        <a href="index.html" class="explorer-logo">
+            Scholar<span>Bridge</span>
+        </a>
+
+        <nav aria-label="Main navigation">
+
+            <a href="index.html">Home</a>
+
+            <a href="scholarships.html">Scholarships</a>
+
+            <a href="saved.html" class="saved-nav-link">
+                Saved
+                <span class="bookmark-count"
+                      data-bookmark-count>0</span>
+            </a>
+
+            <a href="documents.html">Documents</a>
+
+            <a href="compare.html" class="compare-nav-link">
+                Compare
+                <span class="compare-count"
+                      data-compare-count>0</span>
+            </a>
+
+            <a href="guide.html">Application Guide</a>
+
+            <a href="about.html">About Us</a>
+
+            <a href="contact.html">Contact</a>
+
+            <a href="feedback.html"
+               aria-current="page">
+                Feedback
+            </a>
+
+            <a href="checker.html" class="nav-check">
+                Check Eligibility
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <main id="feedbackMain" data-no-translate>
+
+        <!-- HERO SECTION -->
+
+        <section class="feedback-hero">
+
+            <div class="feedback-hero-content">
+
+                <div class="feedback-hero-icon"
+                     aria-hidden="true">
+
+                    <svg width="42"
+                         height="42"
+                         viewBox="0 0 24 24"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.7"
+                         stroke-linecap="round"
+                         stroke-linejoin="round">
+
+                        <path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8
+                                 8.5 8.5 0 0 1-7.6 4.7
+                                 8.4 8.4 0 0 1-3.8-.9
+                                 L3 21l1.9-5.7
+                                 a8.4 8.4 0 0 1-.9-3.8
+                                 8.5 8.5 0 0 1 4.7-7.6
+                                 8.4 8.4 0 0 1 3.8-.9h.5
+                                 a8.5 8.5 0 0 1 8 8z"/>
+
+                        <path d="M8 10h8M8 14h5"/>
+
+                    </svg>
+
+                </div>
+
+                <span class="feedback-tag"
+                      data-feedback-key="tag">
+
+                    YOUR VOICE MATTERS
+
+                </span>
+
+                <h1 data-feedback-key="title">
+
+                    Help Us Improve ScholarBridge
+
+                </h1>
+
+                <p data-feedback-key="subtitle">
+
+                    Report errors, suggest scholarships
+                    and share your ideas to help us build
+                    a better platform for every student.
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <div class="feedback-container">
+
+            <!-- QUICK CATEGORY CARDS -->
+
+            <section class="feedback-category-grid"
+                     aria-label="Feedback categories">
+
+                <button type="button"
+                        class="feedback-category-card"
+                        data-feedback-category="scholarship_error">
+
+                    <span class="feedback-category-icon"
+                          aria-hidden="true">!</span>
+
+                    <strong data-feedback-key="errorTitle">
+                        Report Scholarship Error
+                    </strong>
+
+                    <span data-feedback-key="errorText">
+                        Incorrect or outdated scholarship information.
+                    </span>
+
+                </button>
+
+
+                <button type="button"
+                        class="feedback-category-card"
+                        data-feedback-category="new_scholarship">
+
+                    <span class="feedback-category-icon"
+                          aria-hidden="true">+</span>
+
+                    <strong data-feedback-key="suggestTitle">
+                        Suggest a Scholarship
+                    </strong>
+
+                    <span data-feedback-key="suggestText">
+                        Help us discover more scholarship opportunities.
+                    </span>
+
+                </button>
+
+
+                <button type="button"
+                        class="feedback-category-card"
+                        data-feedback-category="technical_issue">
+
+                    <span class="feedback-category-icon"
+                          aria-hidden="true">&lt;/&gt;</span>
+
+                    <strong data-feedback-key="technicalTitle">
+                        Report Technical Issue
+                    </strong>
+
+                    <span data-feedback-key="technicalText">
+                        Report website errors and functionality problems.
+                    </span>
+
+                </button>
+
+
+                <button type="button"
+                        class="feedback-category-card"
+                        data-feedback-category="feature_request">
+
+                    <span class="feedback-category-icon"
+                          aria-hidden="true">✦</span>
+
+                    <strong data-feedback-key="ideaTitle">
+                        Share Your Ideas
+                    </strong>
+
+                    <span data-feedback-key="ideaText">
+                        Suggest features and improvements.
+                    </span>
+
+                </button>
+
+            </section>
+
+
+            <!-- PRIVACY NOTICE -->
+
+            <section class="feedback-notice">
+
+                <h2 data-feedback-key="privacyTitle">
+                    Protect Your Personal Information
+                </h2>
+
+                <p data-feedback-key="privacyText">
+
+                    Do not include Aadhaar numbers,
+                    passwords, OTPs, bank account details,
+                    confidential documents or sensitive
+                    personal information in your feedback.
+
+                </p>
+
+            </section>
+
+
+            <!-- MAIN LAYOUT -->
+
+            <div class="feedback-layout">
+
+                <section class="feedback-panel"
+                         id="feedbackFormSection">
+
+                    <h2 data-feedback-key="formTitle">
+                        Submit Your Feedback
+                    </h2>
+
+                    <p data-feedback-key="formIntro">
+                        Fields marked with * are required.
+                    </p>
+
+
+                    <!-- CONFIGURATION NOTICE -->
+
+                    <div id="feedbackConfigNotice"
+                         class="feedback-warning"
+                         role="status"
+                         hidden>
+
+                        <p data-feedback-key="configNotice">
+
+                            Online submission is not configured.
+                            You can save a draft or download
+                            your feedback instead.
+
+                        </p>
+
+                    </div>
+
+
+                    <!-- DRAFT NOTICE -->
+
+                    <div id="feedbackDraftNotice"
+                         class="feedback-draft-notice"
+                         hidden>
+
+                        <p data-feedback-key="draftFound">
+
+                            A saved feedback draft is available
+                            on this browser.
+
+                        </p>
+
+                        <div class="feedback-small-actions">
+
+                            <button type="button"
+                                    id="restoreFeedbackDraft"
+                                    class="feedback-secondary"
+                                    data-feedback-key="restoreDraft">
+
+                                Restore Draft
+
+                            </button>
+
+                            <button type="button"
+                                    id="deleteFeedbackDraft"
+                                    class="feedback-secondary"
+                                    data-feedback-key="deleteDraft">
+
+                                Delete Draft
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- FEEDBACK FORM -->
+
+                    <form id="feedbackForm"
+                          autocomplete="off">
+
+
+                        <!-- CATEGORY -->
+
+                        <div class="feedback-field">
+
+                            <label for="feedbackCategory"
+                                   data-feedback-key="categoryLabel">
+
+                                Feedback category *
+
+                            </label>
+
+                            <select id="feedbackCategory"
+                                    name="category"
+                                    required>
+
+                                <option value=""
+                                        data-feedback-key="selectCategory">
+                                    Select a category
+                                </option>
+
+                                <option value="scholarship_error"
+                                        data-feedback-key="categoryError">
+                                    Scholarship information error
+                                </option>
+
+                                <option value="eligibility_error"
+                                        data-feedback-key="categoryEligibility">
+                                    Incorrect eligibility criteria
+                                </option>
+
+                                <option value="deadline_error"
+                                        data-feedback-key="categoryDeadline">
+                                    Outdated deadline
+                                </option>
+
+                                <option value="broken_link"
+                                        data-feedback-key="categoryLink">
+                                    Broken official link
+                                </option>
+
+                                <option value="new_scholarship"
+                                        data-feedback-key="categoryNew">
+                                    Suggest a new scholarship
+                                </option>
+
+                                <option value="technical_issue"
+                                        data-feedback-key="categoryTechnical">
+                                    Technical issue
+                                </option>
+
+                                <option value="feature_request"
+                                        data-feedback-key="categoryFeature">
+                                    Feature suggestion
+                                </option>
+
+                                <option value="general_feedback"
+                                        data-feedback-key="categoryGeneral">
+                                    General feedback
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- EXISTING SCHOLARSHIP -->
+
+                        <div class="feedback-field"
+                             id="feedbackScholarshipGroup"
+                             hidden>
+
+                            <label for="feedbackScholarship"
+                                   data-feedback-key="scholarshipLabel">
+
+                                Select scholarship *
+
+                            </label>
+
+                            <select id="feedbackScholarship"
+                                    name="scholarship_id"
+                                    disabled>
+
+                                <option value=""
+                                        data-feedback-key="selectScholarship">
+
+                                    Select a scholarship
+
+                                </option>
+
+                                <option value="other"
+                                        data-feedback-key="otherScholarship">
+
+                                    Other / Not listed
+
+                                </option>
+
+                            </select>
+
+                            <small id="feedbackDatabaseStatus"
+                                   role="status"></small>
+
+                        </div>
+
+
+                        <!-- SCHOLARSHIP NAME -->
+
+                        <div class="feedback-field"
+                             id="feedbackNameGroup"
+                             hidden>
+
+                            <label for="feedbackScholarshipName"
+                                   data-feedback-key="nameLabel">
+
+                                Scholarship name *
+
+                            </label>
+
+                            <input type="text"
+                                   id="feedbackScholarshipName"
+                                   name="scholarship_name"
+                                   maxlength="150"
+                                   data-feedback-placeholder="namePlaceholder"
+                                   placeholder="Enter scholarship name"
+                                   disabled>
+
+                        </div>
+
+
+                        <!-- WEBSITE PAGE -->
+
+                        <div class="feedback-field"
+                             id="feedbackPageGroup"
+                             hidden>
+
+                            <label for="feedbackAffectedPage"
+                                   data-feedback-key="pageLabel">
+
+                                Affected website page *
+
+                            </label>
+
+                            <select id="feedbackAffectedPage"
+                                    name="affected_page"
+                                    disabled>
+
+                                <option value=""
+                                        data-feedback-key="selectPage">
+
+                                    Select a page
+
+                                </option>
+
+                                <option value="Home">Home</option>
+
+                                <option value="Eligibility Checker">
+                                    Eligibility Checker
+                                </option>
+
+                                <option value="Scholarships">
+                                    Scholarships
+                                </option>
+
+                                <option value="Saved Scholarships">
+                                    Saved Scholarships
+                                </option>
+
+                                <option value="Documents">
+                                    Documents
+                                </option>
+
+                                <option value="Comparison">
+                                    Comparison
+                                </option>
+
+                                <option value="Application Guide">
+                                    Application Guide
+                                </option>
+
+                                <option value="Other">
+                                    Other
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- SUBJECT -->
+
+                        <div class="feedback-field">
+
+                            <label for="feedbackSubject"
+                                   data-feedback-key="subjectLabel">
+
+                                Subject *
+
+                            </label>
+
+                            <input type="text"
+                                   id="feedbackSubject"
+                                   name="subject"
+                                   minlength="5"
+                                   maxlength="120"
+                                   data-feedback-placeholder="subjectPlaceholder"
+                                   placeholder="Briefly describe your feedback"
+                                   required>
+
+                        </div>
+
+
+                        <!-- DESCRIPTION -->
+
+                        <div class="feedback-field">
+
+                            <label for="feedbackMessage"
+                                   data-feedback-key="messageLabel">
+
+                                Detailed description *
+
+                            </label>
+
+                            <textarea id="feedbackMessage"
+                                      name="message"
+                                      rows="7"
+                                      minlength="20"
+                                      maxlength="2000"
+                                      aria-describedby="feedbackCharacterCount feedbackMessageHint"
+                                      data-feedback-placeholder="messagePlaceholder"
+                                      placeholder="Explain the issue or suggestion in detail..."
+                                      required></textarea>
+
+                            <div class="feedback-character-row">
+
+                                <small id="feedbackMessageHint"
+                                       data-feedback-key="messageHint">
+
+                                    Minimum 20 characters.
+
+                                </small>
+
+                                <small id="feedbackCharacterCount">
+                                    0 / 2000
+                                </small>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- OFFICIAL REFERENCE -->
+
+                        <div class="feedback-field">
+
+                            <label for="feedbackReference"
+                                   data-feedback-key="referenceLabel">
+
+                                Official reference URL (optional)
+
+                            </label>
+
+                            <input type="url"
+                                   id="feedbackReference"
+                                   name="reference_url"
+                                   maxlength="500"
+                                   placeholder="https://">
+
+                            <small data-feedback-key="referenceHint">
+
+                                Provide an official notification
+                                or government portal link if available.
+
+                            </small>
+
+                        </div>
+
+
+                        <!-- OPTIONAL EMAIL -->
+
+                        <div class="feedback-field">
+
+                            <label for="feedbackEmail"
+                                   data-feedback-key="emailLabel">
+
+                                Email address (optional)
+
+                            </label>
+
+                            <input type="email"
+                                   id="feedbackEmail"
+                                   name="email"
+                                   maxlength="254"
+                                   autocomplete="email"
+                                   placeholder="student@example.com">
+
+                            <small data-feedback-key="emailHint">
+
+                                Provide an email only if you
+                                would like us to contact you
+                                regarding this feedback.
+
+                            </small>
+
+                        </div>
+
+
+                        <!-- EXPERIENCE RATING -->
+
+                        <fieldset class="feedback-rating-field">
+
+                            <legend data-feedback-key="ratingLabel">
+
+                                Rate your experience (optional)
+
+                            </legend>
+
+                            <div class="feedback-stars">
+
+                                <input type="radio"
+                                       name="rating"
+                                       id="rating1"
+                                       value="1">
+
+                                <label for="rating1"
+                                       data-rating-label="1"
+                                       aria-label="1 star">★</label>
+
+                                <input type="radio"
+                                       name="rating"
+                                       id="rating2"
+                                       value="2">
+
+                                <label for="rating2"
+                                       data-rating-label="2"
+                                       aria-label="2 stars">★</label>
+
+                                <input type="radio"
+                                       name="rating"
+                                       id="rating3"
+                                       value="3">
+
+                                <label for="rating3"
+                                       data-rating-label="3"
+                                       aria-label="3 stars">★</label>
+
+                                <input type="radio"
+                                       name="rating"
+                                       id="rating4"
+                                       value="4">
+
+                                <label for="rating4"
+                                       data-rating-label="4"
+                                       aria-label="4 stars">★</label>
+
+                                <input type="radio"
+                                       name="rating"
+                                       id="rating5"
+                                       value="5">
+
+                                <label for="rating5"
+                                       data-rating-label="5"
+                                       aria-label="5 stars">★</label>
+
+                            </div>
+
+                            <p id="feedbackRatingText"
+                               aria-live="polite">
+
+                                No rating selected
+
+                            </p>
+
+                            <button type="button"
+                                    id="clearFeedbackRating"
+                                    class="feedback-text-btn"
+                                    data-feedback-key="clearRating">
+
+                                Clear rating
+
+                            </button>
+
+                        </fieldset>
+
+
+                        <!-- SPAM PROTECTION -->
+
+                        <div class="feedback-honeypot"
+                             aria-hidden="true">
+
+                            <label for="feedbackWebsite">
+                                Leave this field empty
+                            </label>
+
+                            <input type="text"
+                                   id="feedbackWebsite"
+                                   name="_gotcha"
+                                   tabindex="-1"
+                                   autocomplete="off">
+
+                        </div>
+
+
+                        <!-- CONSENT -->
+
+                        <div class="feedback-consent">
+
+                            <label class="feedback-checkbox">
+
+                                <input type="checkbox"
+                                       id="feedbackConsent"
+                                       required>
+
+                                <span data-feedback-key="consentText">
+
+                                    I understand that my feedback
+                                    will be reviewed by the
+                                    ScholarBridge team and may be
+                                    processed by an external
+                                    form submission service.
+
+                                </span>
+
+                            </label>
+
+                            <p>
+
+                                <a href="privacy.html"
+                                   target="_blank"
+                                   rel="noopener noreferrer"
+                                   data-feedback-key="privacyLink">
+
+                                    Privacy Policy
+
+                                </a>
+
+                                <span> · </span>
+
+                                <a href="terms.html"
+                                   target="_blank"
+                                   rel="noopener noreferrer"
+                                   data-feedback-key="termsLink">
+
+                                    Terms of Use
+
+                                </a>
+
+                            </p>
+
+                        </div>
+
+
+                        <!-- FORM STATUS -->
+
+                        <div id="feedbackStatus"
+                             class="feedback-status"
+                             role="status"
+                             aria-live="polite"
+                             tabindex="-1"
+                             hidden></div>
+
+
+                        <!-- ACTION BUTTONS -->
+
+                        <div class="feedback-form-actions">
+
+                            <button type="submit"
+                                    id="submitFeedback"
+                                    class="feedback-primary"
+                                    data-feedback-key="submit"
+                                    disabled>
+
+                                Submit Feedback
+
+                            </button>
+
+                            <button type="button"
+                                    id="saveFeedbackDraft"
+                                    class="feedback-secondary"
+                                    data-feedback-key="saveDraft">
+
+                                Save Draft
+
+                            </button>
+
+                            <button type="button"
+                                    id="downloadFeedback"
+                                    class="feedback-secondary"
+                                    data-feedback-key="download">
+
+                                Download Feedback
+
+                            </button>
+
+                            <button type="reset"
+                                    class="feedback-secondary"
+                                    data-feedback-key="reset">
+
+                                Reset Form
+
+                            </button>
+
+                        </div>
+
+                    </form>
+
+
+                    <!-- SUCCESS MESSAGE -->
+
+                    <section id="feedbackSuccess"
+                             class="feedback-success"
+                             tabindex="-1"
+                             hidden>
+
+                        <div class="feedback-success-icon"
+                             aria-hidden="true">✓</div>
+
+                        <h2 data-feedback-key="successTitle">
+
+                            Thank You for Your Feedback!
+
+                        </h2>
+
+                        <p data-feedback-key="successText">
+
+                            Your feedback has been accepted
+                            by our submission service for review.
+
+                        </p>
+
+                        <div class="feedback-reference-box">
+
+                            <span data-feedback-key="referenceId">
+
+                                Feedback reference ID
+
+                            </span>
+
+                            <strong id="feedbackReferenceId"></strong>
+
+                        </div>
+
+                        <p data-feedback-key="successNote">
+
+                            Keep this reference ID for future
+                            communication. It is not a
+                            scholarship application number.
+
+                        </p>
+
+                        <button type="button"
+                                id="newFeedback"
+                                class="feedback-primary"
+                                data-feedback-key="newFeedback">
+
+                            Submit Another Feedback
+
+                        </button>
+
+                    </section>
+
+                </section>
+
+
+                <!-- SIDEBAR -->
+
+                <aside class="feedback-sidebar">
+
+                    <section class="feedback-side-card">
+
+                        <h2 data-feedback-key="processTitle">
+
+                            What Happens Next?
+
+                        </h2>
+
+                        <div class="feedback-process-step">
+
+                            <span>1</span>
+
+                            <div>
+
+                                <h3 data-feedback-key="process1Title">
+                                    Feedback Received
+                                </h3>
+
+                                <p data-feedback-key="process1Text">
+                                    Your report is sent to the configured submission service.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="feedback-process-step">
+
+                            <span>2</span>
+
+                            <div>
+
+                                <h3 data-feedback-key="process2Title">
+                                    Team Review
+                                </h3>
+
+                                <p data-feedback-key="process2Text">
+                                    Our team reviews the reported information.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="feedback-process-step">
+
+                            <span>3</span>
+
+                            <div>
+
+                                <h3 data-feedback-key="process3Title">
+                                    Official Verification
+                                </h3>
+
+                                <p data-feedback-key="process3Text">
+                                    Scholarship corrections are checked against official sources.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="feedback-process-step">
+
+                            <span>4</span>
+
+                            <div>
+
+                                <h3 data-feedback-key="process4Title">
+                                    Platform Improvement
+                                </h3>
+
+                                <p data-feedback-key="process4Text">
+                                    Verified corrections and useful improvements may be implemented.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                    <section class="feedback-side-card">
+
+                        <h2 data-feedback-key="tipsTitle">
+                            Tips for Useful Feedback
+                        </h2>
+
+                        <ul>
+
+                            <li data-feedback-key="tip1">
+                                Select the correct feedback category.
+                            </li>
+
+                            <li data-feedback-key="tip2">
+                                Include the scholarship name.
+                            </li>
+
+                            <li data-feedback-key="tip3">
+                                Clearly explain the incorrect information.
+                            </li>
+
+                            <li data-feedback-key="tip4">
+                                Include an official reference if available.
+                            </li>
+
+                            <li data-feedback-key="tip5">
+                                Avoid sharing confidential information.
+                            </li>
+
+                        </ul>
+
+                    </section>
+
+
+                    <section class="feedback-side-card">
+
+                        <h2 data-feedback-key="helpTitle">
+                            Need Additional Help?
+                        </h2>
+
+                        <p data-feedback-key="helpText">
+                            For general enquiries or application guidance, visit our support pages.
+                        </p>
+
+                        <div class="feedback-help-links">
+
+                            <a href="contact.html"
+                               data-feedback-key="contactLink">
+                                Contact Us
+                            </a>
+
+                            <a href="faq.html"
+                               data-feedback-key="faqLink">
+                                Frequently Asked Questions
+                            </a>
+
+                            <a href="guide.html"
+                               data-feedback-key="guideLink">
+                                Application Guide
+                            </a>
+
+                            <a href="disclaimer.html"
+                               data-feedback-key="disclaimerLink">
+                                Disclaimer
+                            </a>
+
+                        </div>
+
+                    </section>
+
+                </aside>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="explorer-footer feedback-footer">
+
+        <p>
+            &copy; <span id="year"></span> ScholarBridge.
+        </p>
+
+        <p>Education for Everyone</p>
+
+        <div class="legal-footer-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="about.html">About Us</a>
+
+            <a href="contact.html">Contact</a>
+
+            <a href="faq.html">FAQ</a>
+
+            <a href="privacy.html">Privacy Policy</a>
+
+            <a href="terms.html">Terms of Use</a>
+
+            <a href="disclaimer.html">Disclaimer</a>
+
+            <a href="feedback.html"
+               aria-current="page">Feedback</a>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,875 @@
+
+/* ==========================================
+   SCHOLARBRIDGE - ABOUT US PAGE
+   ========================================== */
+
+
+/* 1. PAGE COLOUR VARIABLES */
+
+.about-page {
+    --about-bg: #f1f5f9;
+    --about-surface: #ffffff;
+    --about-heading: #14283e;
+    --about-text: #475569;
+    --about-border: #dbe3eb;
+    --about-accent: #0f766e;
+    --about-soft: #f0fdfa;
+
+    background: var(--about-bg);
+    color: var(--about-text);
+}
+
+
+/* 2. HERO SECTION */
+
+.about-page .about-hero {
+    background: linear-gradient(
+        125deg,
+        #14283e,
+        #17465a,
+        #0f766e
+    );
+
+    padding: 80px 24px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.about-hero-content {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.about-hero-tag {
+    display: inline-block;
+    padding: 8px 16px;
+    margin-bottom: 20px;
+
+    background: rgba(255, 255, 255, 0.12);
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 30px;
+
+    color: #ccfbf1;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.about-page .about-hero h1 {
+    color: #ffffff !important;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    line-height: 1.3;
+    margin: 0 0 20px;
+}
+
+.about-page .about-hero p {
+    max-width: 680px;
+    margin: 0 auto;
+    color: #dbeafe !important;
+    font-size: 1.1rem;
+    line-height: 1.9;
+}
+
+
+/* 3. BUTTONS */
+
+.about-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 28px;
+}
+
+.about-page .about-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 48px;
+    padding: 13px 24px;
+
+    border: 1px solid transparent;
+    border-radius: 8px;
+
+    font-size: 0.95rem;
+    font-weight: 600;
+    line-height: 1.5;
+
+    text-align: center;
+    text-decoration: none;
+
+    transition: background 0.2s ease,
+                transform 0.2s ease;
+}
+
+.about-page .about-btn-primary {
+    background: #0f766e !important;
+    color: #ffffff !important;
+    border-color: #0f766e;
+}
+
+.about-page .about-btn-primary:hover {
+    background: #115e59 !important;
+    transform: translateY(-2px);
+}
+
+.about-page .about-btn-outline {
+    background: transparent !important;
+    color: #ffffff !important;
+    border-color: #ffffff;
+}
+
+.about-page .about-btn-outline:hover {
+    background: #ffffff !important;
+    color: #14283e !important;
+}
+
+.about-page .about-btn-secondary {
+    background: var(--about-surface) !important;
+    color: var(--about-accent) !important;
+    border-color: var(--about-accent);
+}
+
+
+/* 4. MAIN CONTAINER */
+
+.about-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 45px 24px 60px;
+}
+
+.about-section {
+    margin-top: 60px;
+}
+
+.about-section-heading {
+    max-width: 760px;
+    margin: 0 auto 30px;
+    text-align: center;
+}
+
+.about-section-tag {
+    display: inline-block;
+    margin-bottom: 10px;
+
+    color: var(--about-accent);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.about-page .about-container h2 {
+    color: var(--about-heading);
+    font-size: clamp(1.6rem, 3vw, 2rem);
+    line-height: 1.4;
+    margin: 0 0 15px;
+}
+
+.about-page .about-container h3 {
+    color: var(--about-heading);
+    font-size: 1.15rem;
+    line-height: 1.5;
+    margin: 0 0 12px;
+}
+
+.about-page .about-container p {
+    color: var(--about-text);
+    font-size: 1rem;
+    line-height: 1.85;
+}
+
+
+/* 5. INTRODUCTION */
+
+.about-introduction {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 35px;
+    align-items: center;
+
+    padding: 35px;
+
+    background: var(--about-surface);
+    border: 1px solid var(--about-border);
+    border-radius: 16px;
+}
+
+.about-intro-text p {
+    margin: 0 0 16px;
+}
+
+.about-intro-visual {
+    padding: 28px;
+    text-align: center;
+
+    background: var(--about-soft);
+    border: 1px solid var(--about-border);
+    border-radius: 14px;
+}
+
+.about-illustration {
+    display: block;
+    width: 100%;
+    max-width: 230px;
+    margin: 0 auto 18px;
+}
+
+.about-intro-visual p {
+    margin: 0;
+}
+
+
+/* 6. PLATFORM VALUES */
+
+.about-values {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.about-value {
+    padding: 25px 14px;
+    text-align: center;
+
+    background: var(--about-surface);
+    border: 1px solid var(--about-border);
+    border-radius: 12px;
+}
+
+.about-page .about-value strong {
+    display: block;
+    color: var(--about-accent) !important;
+    font-size: 2rem;
+    line-height: 1.4;
+}
+
+.about-value p {
+    margin: 8px 0 0;
+}
+
+
+/* 7. GRID LAYOUTS */
+
+.about-grid-two {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.about-grid-three {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+
+/* 8. GENERAL CARDS */
+
+.about-card {
+    min-width: 0;
+    padding: 28px;
+
+    background: var(--about-surface);
+    border: 1px solid var(--about-border);
+    border-radius: 14px;
+
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
+}
+
+.about-card p {
+    margin: 0;
+}
+
+.about-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+
+    margin-bottom: 18px;
+
+    background: var(--about-soft);
+    color: var(--about-accent);
+
+    border-radius: 10px;
+
+    font-size: 1.05rem;
+    font-weight: 700;
+}
+
+
+/* 9. PROBLEM AND SOLUTION */
+
+.about-problem {
+    border-top: 4px solid #b45309;
+}
+
+.about-solution {
+    border-top: 4px solid #0f766e;
+}
+
+.about-list {
+    padding-left: 22px;
+    margin: 18px 0 0;
+}
+
+.about-page .about-list li {
+    color: var(--about-text);
+    margin-bottom: 14px;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.about-problem li::marker {
+    color: #b45309;
+}
+
+.about-solution li::marker {
+    color: var(--about-accent);
+}
+
+
+/* 10. FEATURE CARDS */
+
+.about-feature {
+    display: flex;
+    flex-direction: column;
+
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.about-feature:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+
+.about-feature p {
+    margin-bottom: 18px;
+}
+
+.about-page .about-feature a {
+    display: inline-flex;
+    align-items: center;
+
+    min-height: 44px;
+    margin-top: auto;
+
+    color: var(--about-accent);
+    font-size: 0.95rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.about-feature a:hover {
+    text-decoration: underline;
+}
+
+
+/* 11. PROCESS SECTION */
+
+.about-process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.about-process {
+    text-align: center;
+    padding: 24px 18px;
+}
+
+.about-step-number {
+    display: grid;
+    place-items: center;
+
+    width: 45px;
+    height: 45px;
+
+    margin: 0 auto 18px;
+
+    background: #0f766e;
+    color: #ffffff;
+
+    border-radius: 50%;
+
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+
+/* 12. SUSTAINABLE DEVELOPMENT GOALS */
+
+.about-sdg-card {
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+    overflow: hidden;
+
+    background: var(--about-surface);
+    border: 1px solid var(--about-border);
+    border-radius: 14px;
+}
+
+.about-sdg-banner {
+    min-height: 155px;
+    padding: 24px;
+    color: #ffffff;
+}
+
+.about-page .sdg-four {
+    background: #c5192d;
+}
+
+.about-page .sdg-ten {
+    background: #b51055;
+}
+
+.about-page .sdg-one {
+    background: #c81e33;
+}
+
+.about-page .about-sdg-banner strong {
+    display: block;
+    color: #ffffff !important;
+    font-size: 2.7rem;
+    line-height: 1.2;
+    margin-bottom: 10px;
+}
+
+.about-page .about-sdg-banner h3 {
+    color: #ffffff !important;
+    font-size: 1.25rem;
+    margin: 0;
+}
+
+.about-sdg-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 24px;
+}
+
+.about-sdg-content p {
+    margin: 0 0 15px;
+}
+
+.about-page .about-sdg-content a {
+    display: inline-flex;
+    align-items: center;
+
+    min-height: 44px;
+    margin-top: auto;
+
+    color: var(--about-accent);
+    font-weight: 600;
+}
+
+.about-page .about-sdg-note {
+    text-align: center;
+    font-size: 0.85rem;
+    margin-top: 18px;
+}
+
+
+/* 13. FUTURE DEVELOPMENT */
+
+.about-roadmap {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+}
+
+.about-roadmap .about-icon {
+    margin-bottom: 0;
+}
+
+
+/* 14. DISCLAIMER */
+
+.about-page .about-disclaimer {
+    margin-top: 45px;
+    padding: 25px;
+
+    background: #fffbeb;
+
+    border: 1px solid #fde68a;
+    border-left: 5px solid #b45309;
+    border-radius: 10px;
+}
+
+.about-page .about-disclaimer h2 {
+    color: #92400e !important;
+    font-size: 1.3rem;
+}
+
+.about-page .about-disclaimer p {
+    color: #78350f !important;
+    font-size: 0.95rem;
+    margin: 10px 0;
+}
+
+
+/* 15. CALL TO ACTION */
+
+.about-cta {
+    margin-top: 40px;
+    padding: 45px 25px;
+
+    text-align: center;
+
+    background: var(--about-soft);
+    border: 1px solid var(--about-border);
+    border-radius: 16px;
+}
+
+.about-cta p {
+    margin: 0;
+}
+
+
+/* 16. FOOTER */
+
+.about-page .about-footer {
+    padding: 28px 20px;
+    text-align: center;
+    background: #14283e;
+}
+
+.about-page .about-footer p {
+    color: #e2e8f0;
+}
+
+.about-footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 18px;
+}
+
+.about-page .about-footer-links a {
+    color: #ccfbf1;
+    font-size: 0.9rem;
+    text-decoration: none;
+}
+
+.about-footer-links a:hover {
+    text-decoration: underline;
+}
+
+
+/* ==========================================
+   17. DARK MODE
+   ========================================== */
+
+html[data-theme="dark"] .about-page {
+    --about-bg: #0f172a;
+    --about-surface: #1e293b;
+    --about-heading: #f1f5f9;
+    --about-text: #cbd5e1;
+    --about-border: #334155;
+    --about-accent: #5eead4;
+    --about-soft: #134e4a;
+
+    background: var(--about-bg);
+}
+
+html[data-theme="dark"] .about-page main {
+    background: var(--about-bg);
+}
+
+html[data-theme="dark"] .about-page .about-hero {
+    background: linear-gradient(
+        125deg,
+        #111827,
+        #172554,
+        #134e4a
+    );
+}
+
+html[data-theme="dark"] .about-page :is(
+    .about-card,
+    .about-introduction,
+    .about-value,
+    .about-sdg-card
+) {
+    background: var(--about-surface);
+    border-color: var(--about-border);
+}
+
+html[data-theme="dark"] .about-page :is(
+    .about-intro-visual,
+    .about-icon,
+    .about-cta
+) {
+    background: var(--about-soft);
+}
+
+html[data-theme="dark"] .about-page .about-disclaimer {
+    background: #3b2c17;
+    border-color: #854d0e;
+}
+
+html[data-theme="dark"] .about-page .about-disclaimer h2,
+html[data-theme="dark"] .about-page .about-disclaimer p {
+    color: #fde68a !important;
+}
+
+html[data-theme="dark"] .about-problem li::marker {
+    color: #fbbf24;
+}
+
+html[data-theme="dark"] .about-page .about-footer {
+    background: #111827;
+}
+
+
+/* ==========================================
+   18. HIGH CONTRAST MODE
+   ========================================== */
+
+@media screen {
+
+    html[data-high-contrast="true"] .about-page {
+        --about-bg: var(--access-bg);
+        --about-surface: var(--access-bg);
+        --about-heading: var(--access-text);
+        --about-text: var(--access-text);
+        --about-border: var(--access-border);
+        --about-accent: var(--access-link);
+        --about-soft: var(--access-bg);
+    }
+
+    html[data-high-contrast="true"] .about-page :is(
+        .about-hero,
+        .about-hero-tag,
+        .about-intro-visual,
+        .about-value,
+        .about-card,
+        .about-icon,
+        .about-sdg-card,
+        .about-sdg-banner,
+        .about-step-number,
+        .about-disclaimer,
+        .about-cta,
+        .about-footer
+    ) {
+        background: var(--access-bg) !important;
+        color: var(--access-text) !important;
+        border-color: var(--access-border) !important;
+        box-shadow: none !important;
+    }
+
+    html[data-high-contrast="true"] .about-page
+    .about-container :is(h2, h3, p, li, strong),
+
+    html[data-high-contrast="true"] .about-page
+    .about-hero :is(h1, p),
+
+    html[data-high-contrast="true"] .about-page
+    .about-footer p,
+
+    html[data-high-contrast="true"] .about-page
+    .about-value strong,
+
+    html[data-high-contrast="true"] .about-page
+    .about-sdg-banner :is(strong, h3),
+
+    html[data-high-contrast="true"] .about-page
+    .about-disclaimer :is(h2, p) {
+        color: var(--access-text) !important;
+    }
+
+    html[data-high-contrast="true"] .about-page
+    .about-btn,
+
+    html[data-high-contrast="true"] .about-page
+    .about-btn:hover {
+        background: var(--access-bg) !important;
+        color: var(--access-link) !important;
+        border-color: var(--access-border) !important;
+        text-decoration: underline;
+    }
+
+}
+
+
+/* ==========================================
+   19. ADJUSTABLE TEXT SIZE
+   ========================================== */
+
+html[data-font-size="large"] .about-page
+.about-container :is(p, li) {
+    font-size: 1.1rem;
+}
+
+html[data-font-size="extra-large"] .about-page
+.about-container :is(p, li) {
+    font-size: 1.2rem;
+}
+
+
+/* ==========================================
+   20. TABLET RESPONSIVENESS
+   ========================================== */
+
+@media (max-width: 900px) {
+
+    .about-introduction {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .about-grid-three,
+    .about-values,
+    .about-process-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* ==========================================
+   21. MOBILE RESPONSIVENESS
+   ========================================== */
+
+@media (max-width: 600px) {
+
+    .about-page .about-hero {
+        padding: 45px 18px;
+    }
+
+    .about-container {
+        padding: 25px 16px 40px;
+    }
+
+    .about-section {
+        margin-top: 42px;
+    }
+
+    .about-introduction,
+    .about-card {
+        padding: 20px;
+    }
+
+    .about-grid-two,
+    .about-grid-three {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .about-value {
+        padding: 18px 10px;
+    }
+
+    .about-page .about-value strong {
+        font-size: 1.6rem;
+    }
+
+    .about-process {
+        padding: 18px 12px;
+    }
+
+    .about-actions {
+        flex-direction: column;
+    }
+
+    .about-actions a {
+        width: 100%;
+    }
+
+    .about-page .about-disclaimer {
+        padding: 20px;
+    }
+
+    .about-cta {
+        padding: 30px 18px;
+    }
+
+}
+
+@media (max-width: 360px) {
+
+    .about-process-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+}
+
+
+/* ==========================================
+   22. REDUCED MOTION
+   ========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .about-page * {
+        transition: none !important;
+        animation: none !important;
+    }
+
+    .about-page .about-feature:hover,
+    .about-page .about-btn:hover {
+        transform: none;
+    }
+
+}
+
+html[data-reduced-motion="true"] .about-page
+.about-feature:hover,
+
+html[data-reduced-motion="true"] .about-page
+.about-btn:hover {
+    transform: none;
+}
+
+
+/* ==========================================
+   23. PRINT SUPPORT
+   ========================================== */
+
+@media print {
+
+    .about-page .explorer-nav,
+    .about-page .about-actions,
+    .about-page .about-cta,
+    .about-page .about-footer {
+        display: none !important;
+    }
+
+    .about-page .about-container {
+        max-width: 100%;
+        padding: 0;
+    }
+
+    .about-page main,
+    .about-page main * {
+        color: #000000 !important;
+        background: transparent !important;
+        box-shadow: none !important;
+    }
+
+    .about-page .about-hero h1,
+    .about-page .about-hero p,
+    .about-page .about-value strong,
+    .about-page .about-sdg-banner strong,
+    .about-page .about-sdg-banner h3,
+    .about-page .about-disclaimer h2,
+    .about-page .about-disclaimer p {
+        color: #000000 !important;
+    }
+
+    .about-card,
+    .about-sdg-card {
+        break-inside: avoid;
+    }
+
+}

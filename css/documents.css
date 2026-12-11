@@ -1,0 +1,521 @@
+
+/* =========================================
+   SCHOLARBRIDGE - DOCUMENT CHECKLIST
+   ========================================= */
+
+.document-container {
+    max-width: 1150px;
+    margin: 35px auto 60px;
+    padding: 0 24px;
+}
+
+
+/* SOURCE INFORMATION */
+
+.document-source {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 18px;
+    padding: 24px;
+    margin: 24px 0;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+}
+
+.document-source h2 {
+    font-size: 21px;
+    color: #14283e;
+    margin: 0 0 8px;
+}
+
+.document-source p {
+    color: #64748b;
+    margin: 0;
+    font-size: 14px;
+}
+
+
+/* STATISTICS */
+
+.document-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin: 25px 0;
+}
+
+.document-stat {
+    padding: 24px 15px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.document-stat-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: #eff6ff;
+    color: #1d4ed8;
+    font-size: 22px;
+}
+
+.document-stat h2 {
+    font-size: 32px;
+    margin: 12px 0 5px;
+    color: #14283e;
+}
+
+.document-stat p {
+    font-size: 14px;
+    color: #64748b;
+    margin: 0;
+}
+
+.ready-stat .document-stat-icon {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.ready-stat h2 {
+    color: #15803d;
+}
+
+.pending-stat .document-stat-icon {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+.pending-stat h2 {
+    color: #b45309;
+}
+
+
+/* PROGRESS CARD */
+
+.document-progress-card {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.document-progress-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.document-progress-heading h2 {
+    font-size: 20px;
+    margin: 0 0 8px;
+    color: #14283e;
+}
+
+.document-progress-heading p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+#progressPercentage {
+    font-size: 30px;
+    color: #0f766e;
+}
+
+.document-progress-track {
+    width: 100%;
+    height: 12px;
+    background: #e2e8f0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progressFill {
+    width: 0;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        #0f766e,
+        #14b8a6
+    );
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+
+/* SEARCH AND FILTERS */
+
+.document-controls {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    background: white;
+    padding: 22px;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    margin: 25px 0;
+}
+
+.document-controls label {
+    display: block;
+    font-weight: 600;
+    color: #334155;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.document-controls input,
+.document-controls select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: white;
+    font-family: inherit;
+    font-size: 14px;
+    color: #334155;
+}
+
+.document-controls input:focus,
+.document-controls select:focus {
+    outline: 2px solid #0f766e;
+    outline-offset: 2px;
+}
+
+
+/* CHECKLIST HEADER */
+
+.document-list-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 25px 0 18px;
+}
+
+.document-list-heading h2 {
+    font-size: 21px;
+    color: #14283e;
+    margin: 0;
+}
+
+.document-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.document-print-btn,
+.document-reset-btn {
+    padding: 11px 16px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.document-print-btn {
+    border: 1px solid #0f766e;
+    background: #0f766e;
+    color: white;
+}
+
+.document-print-btn:hover {
+    background: #115e59;
+}
+
+.document-reset-btn {
+    border: 1px solid #cbd5e1;
+    background: white;
+    color: #475569;
+}
+
+.document-reset-btn:hover {
+    background: #fef2f2;
+    border-color: #fecaca;
+    color: #b91c1c;
+}
+
+
+/* DOCUMENT CARDS */
+
+#documentList {
+    display: grid;
+    gap: 14px;
+}
+
+.document-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 20px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+.document-item.is-ready {
+    border-color: #86efac;
+    background: #f0fdf4;
+}
+
+.document-item input[type="checkbox"] {
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+    margin-top: 3px;
+    accent-color: #0f766e;
+    cursor: pointer;
+}
+
+.document-item-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.document-item-content label {
+    display: block;
+    font-size: 17px;
+    font-weight: 600;
+    color: #14283e;
+    cursor: pointer;
+}
+
+.document-item-content p {
+    color: #64748b;
+    font-size: 13px;
+    margin: 8px 0;
+}
+
+.document-scholarship-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-top: 10px;
+}
+
+.document-scholarship-tag {
+    display: inline-block;
+    padding: 6px 10px;
+    background: #f1f5f9;
+    color: #475569;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+.document-status {
+    flex-shrink: 0;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.document-status.ready {
+    background: #dcfce7;
+    color: #166534;
+}
+
+
+/* EMPTY STATE */
+
+.document-empty {
+    padding: 55px 25px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.document-empty-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.document-empty h2 {
+    font-size: 23px;
+    color: #14283e;
+}
+
+.document-empty p {
+    color: #64748b;
+    margin: 15px 0 25px;
+}
+
+.document-empty a {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 8px;
+    background: #0f766e;
+    color: white;
+    text-decoration: none;
+}
+
+
+/* DOCUMENT TIPS */
+
+.document-tips {
+    margin: 30px 0;
+    padding: 25px;
+    background: #f0fdfa;
+    border: 1px solid #99f6e4;
+    border-radius: 14px;
+}
+
+.document-tips h2 {
+    font-size: 21px;
+    color: #115e59;
+    margin: 0 0 15px;
+}
+
+.document-tips ul {
+    padding-left: 20px;
+    margin: 0;
+}
+
+.document-tips li {
+    margin: 10px 0;
+    line-height: 1.6;
+    color: #334155;
+    font-size: 14px;
+}
+
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 650px) {
+
+    .document-container {
+        padding: 0 15px;
+    }
+
+    .document-stats {
+        gap: 8px;
+    }
+
+    .document-stat {
+        padding: 15px 5px;
+    }
+
+    .document-stat h2 {
+        font-size: 25px;
+    }
+
+    .document-stat p {
+        font-size: 11px;
+    }
+
+    .document-controls {
+        grid-template-columns: 1fr;
+    }
+
+    .document-item {
+        flex-wrap: wrap;
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .document-item-content {
+        flex-basis: calc(100% - 40px);
+    }
+
+    .document-status {
+        margin-left: 32px;
+    }
+
+    .document-item-content label {
+        font-size: 15px;
+    }
+
+    .document-progress-card {
+        padding: 18px;
+    }
+
+    #progressPercentage {
+        font-size: 24px;
+    }
+
+}
+
+
+/* PRINT CHECKLIST */
+
+@media print {
+
+    .explorer-nav,
+    .explorer-footer,
+    .document-controls,
+    .document-actions,
+    .document-tips,
+    .explorer-cta,
+    .document-source a,
+    #bookmarkToast {
+        display: none !important;
+    }
+
+    body {
+        background: white !important;
+        color: black !important;
+    }
+
+    .explorer-hero {
+        background: white !important;
+        color: black !important;
+        padding: 15px !important;
+    }
+
+    .explorer-hero h1,
+    .explorer-hero p,
+    .explorer-tag {
+        color: black !important;
+    }
+
+    .document-container {
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    .document-item {
+        break-inside: avoid;
+        background: white !important;
+        border: 1px solid #999;
+    }
+
+    .document-status {
+        color: black !important;
+        background: white !important;
+    }
+
+    .document-progress-card,
+    .document-stats {
+        break-inside: avoid;
+    }
+
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #progressFill {
+        transition: none;
+    }
+
+}

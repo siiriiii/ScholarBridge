@@ -1,0 +1,564 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Find answers to common questions about scholarship discovery and eligibility verification.">
+
+    <title>Frequently Asked Questions | ScholarBridge</title>
+
+    <!-- Existing stylesheets -->
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/explorer.css">
+    <link rel="stylesheet" href="css/bookmarks.css">
+    <link rel="stylesheet" href="css/compare.css">
+    <link rel="stylesheet" href="css/language.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/accessibility.css">
+
+    <!-- FAQ stylesheet -->
+
+    <link rel="stylesheet" href="css/faq.css">
+
+    <!-- JavaScript files -->
+
+    <script src="js/bookmarks.js" defer></script>
+    <script src="js/compare.js" defer></script>
+    <script src="js/faq.js" defer></script>
+    <script src="js/language.js" defer></script>
+    <script src="js/theme.js" defer></script>
+    <script src="js/accessibility.js" defer></script>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+    <meta name="author" content="ScholarBridge">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta property="og:title" content="Frequently Asked Questions | ScholarBridge">
+    <meta property="og:description" content="Find answers to common questions about scholarship discovery and eligibility verification.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ScholarBridge">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Frequently Asked Questions | ScholarBridge">
+    <meta name="twitter:description" content="Find answers to common questions about scholarship discovery and eligibility verification.">
+    <meta name="robots" content="index, follow">
+</head>
+
+<body class="explorer-page faq-page">
+
+    <!-- NAVIGATION -->
+
+    <header class="explorer-nav">
+
+        <a href="index.html" class="explorer-logo">
+            Scholar<span>Bridge</span>
+        </a>
+
+        <nav aria-label="Main navigation">
+
+            <a href="index.html">Home</a>
+
+            <a href="scholarships.html">Scholarships</a>
+
+            <a href="saved.html" class="saved-nav-link">
+                Saved
+                <span class="bookmark-count"
+                      data-bookmark-count>0</span>
+            </a>
+
+            <a href="documents.html">Documents</a>
+
+            <a href="compare.html" class="compare-nav-link">
+                Compare
+                <span class="compare-count"
+                      data-compare-count>0</span>
+            </a>
+
+            <a href="guide.html">Application Guide</a>
+
+            <a href="about.html">About Us</a>
+
+            <a href="contact.html">Contact</a>
+
+            <a href="faq.html"
+               class="active"
+               aria-current="page">
+                FAQ
+            </a>
+
+            <a href="checker.html" class="nav-check">
+                Check Eligibility
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <main id="faqMain" data-no-translate>
+
+        <!-- HERO SECTION -->
+
+        <section class="faq-hero">
+
+            <div class="faq-hero-content">
+
+                <span class="faq-hero-tag"
+                      data-faq-key="heroTag">
+                    SCHOLARBRIDGE HELP CENTRE
+                </span>
+
+                <h1 data-faq-key="heroTitle">
+                    Frequently Asked Questions
+                </h1>
+
+                <p data-faq-key="heroDescription">
+                    Find answers to common questions about
+                    scholarships, eligibility, documents
+                    and application procedures.
+                </p>
+
+
+                <!-- SEARCH BAR -->
+
+                <div class="faq-search-box">
+
+                    <label for="faqSearch"
+                           class="faq-sr-only"
+                           data-faq-key="searchLabel">
+                        Search frequently asked questions
+                    </label>
+
+                    <svg viewBox="0 0 24 24"
+                         width="22"
+                         height="22"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="2"
+                         aria-hidden="true">
+
+                        <circle cx="11" cy="11" r="7"></circle>
+
+                        <path d="m16 16 5 5"></path>
+
+                    </svg>
+
+                    <input type="search"
+                           id="faqSearch"
+                           placeholder="Search for a question..."
+                           autocomplete="off"
+                           maxlength="150">
+
+                    <button type="button"
+                            id="clearFaqSearch"
+                            aria-label="Clear search"
+                            hidden>
+                        &times;
+                    </button>
+
+                </div>
+
+                <p class="faq-search-hint"
+                   data-faq-key="searchHint">
+                    Try searching for income, documents,
+                    SSP, NSP or eligibility.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <div class="faq-container">
+
+            <!-- CATEGORY SECTION -->
+
+            <section class="faq-category-section">
+
+                <div class="faq-section-heading">
+
+                    <h2 data-faq-key="browseTitle">
+                        Browse by Category
+                    </h2>
+
+                    <p data-faq-key="browseDescription">
+                        Select a topic to quickly find
+                        the information you need.
+                    </p>
+
+                </div>
+
+                <div class="faq-category-grid"
+                     id="faqCategories"
+                     role="group"
+                     aria-label="FAQ categories">
+
+                    <!-- Categories generated by JavaScript -->
+
+                </div>
+
+            </section>
+
+
+            <!-- IMPORTANT INFORMATION -->
+
+            <section class="faq-notice">
+
+                <h3 data-faq-key="noticeTitle">
+                    Important Information
+                </h3>
+
+                <p data-faq-key="noticeDescription">
+                    Scholarship rules, deadlines and
+                    eligibility requirements may change.
+                    Always confirm current information
+                    through the respective official portal.
+                </p>
+
+            </section>
+
+
+            <!-- FAQ TOOLBAR -->
+
+            <section class="faq-results-section"
+                     aria-labelledby="faqResultsTitle">
+
+                <div class="faq-toolbar">
+
+                    <div>
+
+                        <h2 id="faqResultsTitle"
+                            data-faq-key="allQuestions">
+                            All Questions
+                        </h2>
+
+                        <p id="faqResultCount"
+                           role="status"
+                           aria-live="polite">
+                            Loading questions...
+                        </p>
+
+                    </div>
+
+                    <div class="faq-toolbar-actions">
+
+                        <button type="button"
+                                id="expandAllFaq"
+                                class="faq-small-btn"
+                                data-faq-key="expandAll"
+                                disabled>
+                            Expand All
+                        </button>
+
+                        <button type="button"
+                                id="collapseAllFaq"
+                                class="faq-small-btn"
+                                data-faq-key="collapseAll"
+                                disabled>
+                            Collapse All
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- LOADING MESSAGE -->
+
+                <div id="faqLoading"
+                     class="faq-loading"
+                     role="status">
+
+                    <div class="faq-spinner"
+                         aria-hidden="true"></div>
+
+                    <p data-faq-key="loading">
+                        Loading frequently asked questions...
+                    </p>
+
+                </div>
+
+
+                <!-- DYNAMIC QUESTIONS -->
+
+                <div id="faqList"></div>
+
+
+                <!-- NO RESULTS -->
+
+                <div id="faqEmpty"
+                     class="faq-empty"
+                     hidden>
+
+                    <span class="faq-empty-symbol"
+                          aria-hidden="true">?</span>
+
+                    <h3 data-faq-key="emptyTitle">
+                        No Questions Found
+                    </h3>
+
+                    <p data-faq-key="emptyDescription">
+                        Try a different keyword or
+                        select another category.
+                    </p>
+
+                    <button type="button"
+                            id="resetFaqFilters"
+                            class="faq-btn faq-btn-primary"
+                            data-faq-key="resetFilters">
+                        Reset Filters
+                    </button>
+
+                </div>
+
+
+                <!-- DATABASE ERROR -->
+
+                <div id="faqError"
+                     class="faq-error"
+                     role="alert"
+                     hidden>
+
+                    <h3 data-faq-key="errorTitle">
+                        Unable to Load Questions
+                    </h3>
+
+                    <p data-faq-key="errorDescription">
+                        Please check your connection
+                        or try loading the page again.
+                    </p>
+
+                    <button type="button"
+                            id="retryFaq"
+                            class="faq-btn faq-btn-primary"
+                            data-faq-key="retry">
+                        Try Again
+                    </button>
+
+                </div>
+
+                <noscript>
+                    Please enable JavaScript to view
+                    the frequently asked questions.
+                </noscript>
+
+            </section>
+
+
+            <!-- USEFUL RESOURCES -->
+
+            <section class="faq-resources">
+
+                <div class="faq-section-heading">
+
+                    <h2 data-faq-key="resourcesTitle">
+                        Useful Resources
+                    </h2>
+
+                    <p data-faq-key="resourcesDescription">
+                        Explore more tools and official
+                        scholarship resources.
+                    </p>
+
+                </div>
+
+                <div class="faq-resource-grid">
+
+                    <article class="faq-resource-card">
+
+                        <span class="faq-resource-tag">
+                            01
+                        </span>
+
+                        <h3 data-faq-key="checkerTitle">
+                            Eligibility Checker
+                        </h3>
+
+                        <p data-faq-key="checkerDescription">
+                            Find scholarship opportunities
+                            based on your student profile.
+                        </p>
+
+                        <a href="checker.html"
+                           data-faq-key="checkEligibility">
+                            Check Eligibility
+                        </a>
+
+                    </article>
+
+                    <article class="faq-resource-card">
+
+                        <span class="faq-resource-tag">
+                            02
+                        </span>
+
+                        <h3 data-faq-key="documentsTitle">
+                            Document Checklist
+                        </h3>
+
+                        <p data-faq-key="documentsDescription">
+                            Prepare documents required
+                            for scholarship applications.
+                        </p>
+
+                        <a href="documents.html"
+                           data-faq-key="viewDocuments">
+                            View Checklist
+                        </a>
+
+                    </article>
+
+                    <article class="faq-resource-card">
+
+                        <span class="faq-resource-tag">
+                            03
+                        </span>
+
+                        <h3 data-faq-key="guideTitle">
+                            Application Guide
+                        </h3>
+
+                        <p data-faq-key="guideDescription">
+                            Understand the general steps
+                            involved in scholarship applications.
+                        </p>
+
+                        <a href="guide.html"
+                           data-faq-key="readGuide">
+                            Read Application Guide
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- OFFICIAL PORTALS -->
+
+            <section class="faq-official">
+
+                <h2 data-faq-key="officialTitle">
+                    Official Scholarship Portals
+                </h2>
+
+                <p data-faq-key="officialDescription">
+                    Visit the official portals for current
+                    eligibility rules, application deadlines
+                    and application status.
+                </p>
+
+                <div class="faq-official-actions">
+
+                    <a href="https://ssp.postmatric.karnataka.gov.in/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="faq-btn faq-btn-secondary"
+                       data-faq-key="visitSSP">
+                        Karnataka SSP
+                    </a>
+
+                    <a href="https://scholarships.gov.in/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="faq-btn faq-btn-secondary"
+                       data-faq-key="visitNSP">
+                        National NSP
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <!-- CONTACT CTA -->
+
+            <section class="faq-cta">
+
+                <h2 data-faq-key="ctaTitle">
+                    Still Have Questions?
+                </h2>
+
+                <p data-faq-key="ctaDescription">
+                    Cannot find the answer you are looking for?
+                    Contact ScholarBridge for additional guidance
+                    or suggest a new frequently asked question.
+                </p>
+
+                <div class="faq-cta-actions">
+
+                    <a href="contact.html"
+                       class="faq-btn faq-btn-primary"
+                       data-faq-key="contactUs">
+                        Contact Us
+                    </a>
+
+                    <a href="scholarships.html"
+                       class="faq-btn faq-btn-secondary"
+                       data-faq-key="exploreScholarships">
+                        Explore Scholarships
+                    </a>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="explorer-footer faq-footer">
+
+        <p>
+            &copy; <span id="year"></span> ScholarBridge.
+        </p>
+
+        <p data-faq-key="footerText"
+           data-no-translate>
+            An independent educational guidance initiative.
+        </p>
+
+        <div class="faq-footer-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="about.html">About Us</a>
+
+            <a href="contact.html">Contact</a>
+
+            <a href="faq.html"
+               aria-current="page">
+                FAQ
+            </a>
+
+            <a href="guide.html">Application Guide</a>
+
+        </div>
+        <footer class="footer">
+
+    <!-- Your existing footer content -->
+
+    <div class="legal-footer-links">
+
+        <a href="privacy.html">Privacy Policy</a>
+
+    </div>
+
+</footer>
+<a href="terms.html">Terms of Use</a>
+<a href="disclaimer.html">Disclaimer</a>
+<a href="feedback.html">Feedback</a>
+    </footer>
+
+</body>
+
+</html>

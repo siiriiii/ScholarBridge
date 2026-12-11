@@ -1,0 +1,248 @@
+
+/* =========================================
+   SCHOLARBRIDGE - LANGUAGE SWITCHER
+   ========================================= */
+
+.language-switcher {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    gap: 4px;
+
+    padding: 5px;
+
+    background: #f1f5f9;
+
+    border: 1px solid #dbe3eb;
+
+    border-radius: 10px;
+
+    margin: 5px 0;
+}
+
+/* LANGUAGE ICON */
+
+.language-symbol {
+
+    font-size: 18px;
+
+    padding: 0 5px;
+}
+
+/* LANGUAGE BUTTONS */
+
+.language-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-height: 36px;
+
+    padding: 8px 13px;
+
+    border: none;
+
+    border-radius: 7px;
+
+    background: transparent;
+
+    color: #475569;
+
+    font-family: inherit;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    line-height: 1.5;
+
+    white-space: nowrap;
+
+    cursor: pointer;
+
+    transition:
+
+        background 0.2s ease,
+
+        color 0.2s ease;
+}
+
+.language-btn:hover {
+
+    background: #e2e8f0;
+
+    color: #0f766e;
+}
+
+/* SELECTED LANGUAGE */
+
+.language-btn.active-language {
+
+    background: #0f766e;
+
+    color: #ffffff;
+
+    box-shadow:
+
+        0 2px 5px rgba(15, 118, 110, 0.15);
+}
+
+.language-btn.active-language:hover {
+
+    background: #115e59;
+
+    color: #ffffff;
+}
+
+.language-btn:disabled {
+
+    opacity: 0.5;
+
+    cursor: not-allowed;
+}
+
+/* ACCESSIBILITY */
+
+.language-btn:focus-visible {
+
+    outline: 3px solid #14b8a6;
+
+    outline-offset: 3px;
+}
+
+/* KANNADA FONT SUPPORT */
+
+html[lang="kn"] body,
+
+html[lang="kn"] button,
+
+html[lang="kn"] input,
+
+html[lang="kn"] select,
+
+html[lang="kn"] textarea {
+
+    font-family:
+
+        "Noto Sans Kannada",
+
+        "Nirmala UI",
+
+        "Tunga",
+
+        Arial,
+
+        sans-serif;
+}
+
+html[lang="kn"] p,
+
+html[lang="kn"] label,
+
+html[lang="kn"] li,
+
+html[lang="kn"] td,
+
+html[lang="kn"] th {
+
+    line-height: 1.8;
+}
+
+html[lang="kn"] h1,
+
+html[lang="kn"] h2,
+
+html[lang="kn"] h3 {
+
+    line-height: 1.5;
+
+    overflow-wrap: anywhere;
+}
+
+/* FALLBACK FLOATING SWITCHER */
+
+.language-floating {
+
+    position: fixed;
+
+    top: 15px;
+
+    right: 15px;
+
+    z-index: 9500;
+
+    background: #ffffff;
+
+    box-shadow:
+
+        0 5px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .language-switcher {
+
+        margin: 8px 0;
+
+        padding: 4px;
+    }
+
+    .language-btn {
+
+        min-height: 44px;
+
+        padding: 8px 12px;
+
+        font-size: 13px;
+    }
+
+    .language-symbol {
+
+        font-size: 16px;
+    }
+
+    html[lang="kn"] .explorer-nav,
+
+    html[lang="kn"] .checker-nav {
+
+        flex-wrap: wrap;
+
+        gap: 10px;
+    }
+
+    html[lang="kn"] .explorer-nav nav {
+
+        flex-wrap: wrap;
+    }
+}
+
+/* PRINT SUPPORT */
+
+@media print {
+
+    .language-switcher {
+
+        display: none !important;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .language-btn {
+
+        transition: none;
+    }
+}

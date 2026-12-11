@@ -1,0 +1,1555 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore scholarship opportunities based on your education, family income, category and admission type.">
+
+    <title>Scholarship Eligibility Checker | ScholarBridge</title>
+
+    <!-- STYLESHEETS -->
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/checker.css">
+    <link rel="stylesheet" href="css/bookmarks.css">
+<link rel="stylesheet" href="css/report.css">
+    <!-- JAVASCRIPT -->
+
+    <script src="js/app.js" defer></script>
+    <script src="js/matcher.js" defer></script>
+    <script src="js/bookmarks.js" defer></script>
+    <script src="js/report.js" defer></script>
+<script src="js/eligibility.js" defer></script>
+
+<link rel="stylesheet" href="css/language.css">
+<script src="js/language.js" defer></script>
+<link rel="stylesheet" href="css/theme.css">
+<script src="js/theme.js" defer></script>
+<a href="guide.html">Application Guide</a>
+<a href="about.html">About Us</a>
+<a href="contact.html">Contact</a>
+<a href="faq.html">FAQ</a>
+<link rel="stylesheet" href="css/accessibility.css">
+<script src="js/accessibility.js" defer></script>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+    <meta name="author" content="ScholarBridge">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta property="og:title" content="Scholarship Eligibility Checker | ScholarBridge">
+    <meta property="og:description" content="Explore scholarship opportunities based on your education, family income, category and admission type.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ScholarBridge">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Scholarship Eligibility Checker | ScholarBridge">
+    <meta name="twitter:description" content="Explore scholarship opportunities based on your education, family income, category and admission type.">
+    <meta name="robots" content="index, follow">
+</head>
+
+<body>
+
+
+    <!-- =====================================
+         NAVIGATION
+    ====================================== -->
+
+    <header class="checker-nav">
+
+        <a href="index.html" class="checker-logo">
+
+            🎓 Scholar<span>Bridge</span>
+
+        </a>
+
+        <div style="display: flex;
+                    align-items: center;
+                    flex-wrap: wrap;
+                    gap: 12px;">
+
+            <a href="scholarships.html"
+               class="back-home">
+
+                Explore Scholarships
+
+            </a>
+
+            <a href="saved.html"
+               class="saved-nav-link">
+
+                ☆ Saved
+
+                <span class="bookmark-count"
+                      data-bookmark-count>0</span>
+
+            </a>
+
+            <a href="index.html"
+               class="back-home">
+
+                ← Back to Home
+
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================
+         HERO SECTION
+    ====================================== -->
+
+    <section class="checker-hero">
+
+        <span class="hero-tag">
+
+            FREE SCHOLARSHIP ELIGIBILITY CHECKER
+
+        </span>
+
+        <h1>Find Scholarships That Suit You</h1>
+
+        <p>
+
+            Enter your academic and financial information
+            to discover scholarship opportunities based
+            on your educational background.
+
+        </p>
+
+        <div class="hero-benefits">
+
+            <span>✓ Completely Free</span>
+
+            <span>✓ No Registration</span>
+
+            <span>✓ Privacy Friendly</span>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         MAIN CONTAINER
+    ====================================== -->
+
+    <main class="checker-container">
+
+
+        <!-- PRIVACY NOTICE -->
+
+        <div class="privacy-notice">
+
+            <strong>🔒 Your Privacy Matters</strong>
+
+            <p>
+
+                Your eligibility information is processed
+                within your browser. We do not require your
+                name, Aadhaar number, phone number or
+                bank account details.
+
+                Only the IDs of scholarships you choose
+                to save are stored locally in your browser.
+
+            </p>
+
+        </div>
+
+
+        <!-- =====================================
+             ELIGIBILITY FORM
+        ====================================== -->
+
+        <form id="eligibilityForm"
+              autocomplete="off">
+
+
+            <!-- =====================================
+                 SECTION 1: ACADEMIC INFORMATION
+            ====================================== -->
+
+            <section class="form-section">
+
+                <div class="section-heading">
+
+                    <span class="section-number">1</span>
+
+                    <div>
+
+                        <h2>Academic Information</h2>
+
+                        <p>
+
+                            Tell us about your current
+                            education and admission details.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-grid">
+
+
+                    <!-- EDUCATION LEVEL -->
+
+                    <div class="form-group">
+
+                        <label for="education">
+
+                            Education Level *
+
+                        </label>
+
+                        <select id="education" required>
+
+                            <option value="">
+                                Select education level
+                            </option>
+
+                            <option value="School">
+                                School (Class 1–10)
+                            </option>
+
+                            <option value="PUC">
+                                PUC / Class 11–12
+                            </option>
+
+                            <option value="ITI">
+                                ITI
+                            </option>
+
+                            <option value="Diploma">
+                                Diploma / Polytechnic
+                            </option>
+
+                            <option value="Undergraduate">
+                                Undergraduate (UG)
+                            </option>
+
+                            <option value="Postgraduate">
+                                Postgraduate (PG)
+                            </option>
+
+                            <option value="PhD">
+                                PhD / Research
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- COURSE TYPE -->
+
+                    <div class="form-group">
+
+                        <label for="course">
+
+                            Course / Stream *
+
+                        </label>
+
+                        <select id="course" required>
+
+                            <option value="">
+                                Select course or stream
+                            </option>
+
+                            <option value="School">
+                                School Education
+                            </option>
+
+                            <option value="Science">
+                                Science
+                            </option>
+
+                            <option value="Commerce">
+                                Commerce
+                            </option>
+
+                            <option value="Arts">
+                                Arts / Humanities
+                            </option>
+
+                            <option value="Engineering">
+                                Engineering / Technology
+                            </option>
+
+                            <option value="Technical">
+                                Technical Education / Polytechnic
+                            </option>
+
+                            <option value="Medical">
+                                Medical
+                            </option>
+
+                            <option value="AYUSH">
+                                AYUSH
+                            </option>
+
+                            <option value="Pharmacy">
+                                Pharmacy
+                            </option>
+
+                            <option value="Nursing">
+                                Nursing
+                            </option>
+
+                            <option value="Agriculture">
+                                Agriculture
+                            </option>
+
+                            <option value="Law">
+                                Law
+                            </option>
+
+                            <option value="Management">
+                                Management
+                            </option>
+
+                            <option value="Computer Applications">
+                                Computer Applications
+                            </option>
+
+                            <option value="Vocational">
+                                Vocational / ITI
+                            </option>
+
+                            <option value="Other">
+                                Other
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- CURRENT YEAR -->
+
+                    <div class="form-group">
+
+                        <label for="studyYear">
+
+                            Current Year / Class *
+
+                        </label>
+
+                        <select id="studyYear" required>
+
+                            <option value="">
+
+                                Select education level first
+
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- INSTITUTION TYPE -->
+
+                    <div class="form-group">
+
+                        <label for="institution">
+
+                            Institution Type *
+
+                        </label>
+
+                        <select id="institution" required>
+
+                            <option value="">
+                                Select institution type
+                            </option>
+
+                            <option value="Government">
+                                Government
+                            </option>
+
+                            <option value="Government Aided">
+                                Government Aided
+                            </option>
+
+                            <option value="Private">
+                                Private
+                            </option>
+
+                            <option value="Private Unaided">
+                                Private Unaided
+                            </option>
+
+                            <option value="Autonomous">
+                                Autonomous Institution
+                            </option>
+
+                            <option value="Deemed University">
+                                Deemed University
+                            </option>
+
+                            <option value="Central University">
+                                Central University
+                            </option>
+
+                            <option value="State University">
+                                State University
+                            </option>
+
+                            <option value="Other">
+                                Other
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- ADMISSION TYPE -->
+
+                    <div class="form-group">
+
+                        <label for="admission">
+
+                            Admission Type / Quota *
+
+                        </label>
+
+                        <select id="admission" required>
+
+                            <option value="">
+
+                                Select admission type
+
+                            </option>
+
+
+                            <optgroup label="Karnataka Admissions">
+
+                                <option value="KCET">
+                                    KCET
+                                </option>
+
+                                <option value="COMEDK">
+                                    COMEDK
+                                </option>
+
+                                <option value="Management Quota">
+                                    Management Quota
+                                </option>
+
+                                <option value="KEA Government Quota">
+                                    KEA Government Quota
+                                </option>
+
+                                <option value="DCET">
+                                    DCET / Diploma Lateral Entry
+                                </option>
+
+                                <option value="Diploma Merit">
+                                    Diploma Merit Admission
+                                </option>
+
+                                <option value="PGCET">
+                                    PGCET
+                                </option>
+
+                            </optgroup>
+
+
+                            <optgroup label="National Admissions">
+
+                                <option value="JEE">
+                                    JEE Main / Advanced
+                                </option>
+
+                                <option value="NEET">
+                                    NEET
+                                </option>
+
+                                <option value="CUET">
+                                    CUET
+                                </option>
+
+                                <option value="GATE">
+                                    GATE
+                                </option>
+
+                            </optgroup>
+
+
+                            <optgroup label="Other Admissions">
+
+                                <option value="Direct Admission">
+                                    Direct Admission
+                                </option>
+
+                                <option value="Merit Based">
+                                    Merit Based Admission
+                                </option>
+
+                                <option value="Institution Entrance Exam">
+                                    Institution Entrance Exam
+                                </option>
+
+                                <option value="NRI Quota">
+                                    NRI Quota
+                                </option>
+
+                                <option value="Other">
+                                    Other
+                                </option>
+
+                                <option value="Not Applicable">
+                                    Not Applicable
+                                </option>
+
+                                <option value="Not Sure">
+                                    Not Sure
+                                </option>
+
+                            </optgroup>
+
+                        </select>
+
+                        <small>
+
+                            Select the admission method
+                            through which you joined
+                            your current institution.
+
+                        </small>
+
+                    </div>
+
+
+                    <!-- ACADEMIC MARKS -->
+
+                    <div class="form-group">
+
+                        <label for="marks">
+
+                            Previous Examination Marks (%)
+
+                        </label>
+
+                        <input
+                            type="number"
+                            id="marks"
+                            min="0"
+                            max="100"
+                            step="0.01"
+                            placeholder="Example: 85"
+                        >
+
+                        <small>
+
+                            Enter your percentage if available.
+
+                        </small>
+
+                    </div>
+
+
+                    <!-- BOARD PERCENTILE -->
+
+                    <div class="form-group">
+
+                        <label for="percentile">
+
+                            Board Examination Percentile
+
+                        </label>
+
+                        <input
+                            type="number"
+                            id="percentile"
+                            min="0"
+                            max="100"
+                            step="0.01"
+                            placeholder="Example: 90"
+                        >
+
+                        <small>
+
+                            Optional. Percentile is different
+                            from percentage.
+
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =====================================
+                 SECTION 2: PERSONAL AND FINANCIAL
+            ====================================== -->
+
+            <section class="form-section">
+
+                <div class="section-heading">
+
+                    <span class="section-number">2</span>
+
+                    <div>
+
+                        <h2>Personal and Financial Information</h2>
+
+                        <p>
+
+                            Help us identify relevant
+                            government and financial
+                            assistance opportunities.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-grid">
+
+
+                    <!-- DOMICILE STATE -->
+
+                    <div class="form-group">
+
+                        <label for="state">
+
+                            Domicile State / Union Territory *
+
+                        </label>
+
+                        <select id="state" required>
+
+                            <option value="">
+                                Select your domicile state
+                            </option>
+
+                            <option value="Karnataka">
+                                Karnataka
+                            </option>
+
+                            <optgroup label="Other States">
+
+                                <option value="Andhra Pradesh">
+                                    Andhra Pradesh
+                                </option>
+
+                                <option value="Arunachal Pradesh">
+                                    Arunachal Pradesh
+                                </option>
+
+                                <option value="Assam">
+                                    Assam
+                                </option>
+
+                                <option value="Bihar">
+                                    Bihar
+                                </option>
+
+                                <option value="Chhattisgarh">
+                                    Chhattisgarh
+                                </option>
+
+                                <option value="Goa">
+                                    Goa
+                                </option>
+
+                                <option value="Gujarat">
+                                    Gujarat
+                                </option>
+
+                                <option value="Haryana">
+                                    Haryana
+                                </option>
+
+                                <option value="Himachal Pradesh">
+                                    Himachal Pradesh
+                                </option>
+
+                                <option value="Jharkhand">
+                                    Jharkhand
+                                </option>
+
+                                <option value="Kerala">
+                                    Kerala
+                                </option>
+
+                                <option value="Madhya Pradesh">
+                                    Madhya Pradesh
+                                </option>
+
+                                <option value="Maharashtra">
+                                    Maharashtra
+                                </option>
+
+                                <option value="Manipur">
+                                    Manipur
+                                </option>
+
+                                <option value="Meghalaya">
+                                    Meghalaya
+                                </option>
+
+                                <option value="Mizoram">
+                                    Mizoram
+                                </option>
+
+                                <option value="Nagaland">
+                                    Nagaland
+                                </option>
+
+                                <option value="Odisha">
+                                    Odisha
+                                </option>
+
+                                <option value="Punjab">
+                                    Punjab
+                                </option>
+
+                                <option value="Rajasthan">
+                                    Rajasthan
+                                </option>
+
+                                <option value="Sikkim">
+                                    Sikkim
+                                </option>
+
+                                <option value="Tamil Nadu">
+                                    Tamil Nadu
+                                </option>
+
+                                <option value="Telangana">
+                                    Telangana
+                                </option>
+
+                                <option value="Tripura">
+                                    Tripura
+                                </option>
+
+                                <option value="Uttar Pradesh">
+                                    Uttar Pradesh
+                                </option>
+
+                                <option value="Uttarakhand">
+                                    Uttarakhand
+                                </option>
+
+                                <option value="West Bengal">
+                                    West Bengal
+                                </option>
+
+                            </optgroup>
+
+
+                            <optgroup label="Union Territories">
+
+                                <option value="Andaman and Nicobar Islands">
+                                    Andaman and Nicobar Islands
+                                </option>
+
+                                <option value="Chandigarh">
+                                    Chandigarh
+                                </option>
+
+                                <option value="Dadra and Nagar Haveli and Daman and Diu">
+                                    Dadra and Nagar Haveli and Daman and Diu
+                                </option>
+
+                                <option value="Delhi">
+                                    Delhi
+                                </option>
+
+                                <option value="Jammu and Kashmir">
+                                    Jammu and Kashmir
+                                </option>
+
+                                <option value="Ladakh">
+                                    Ladakh
+                                </option>
+
+                                <option value="Lakshadweep">
+                                    Lakshadweep
+                                </option>
+
+                                <option value="Puducherry">
+                                    Puducherry
+                                </option>
+
+                            </optgroup>
+
+                            <option value="Other">
+                                Other
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- RESERVATION CATEGORY -->
+
+                    <div class="form-group">
+
+                        <label for="category">
+
+                            Reservation Category
+
+                        </label>
+
+                        <select id="category">
+
+                            <option value="">
+                                Select category (optional)
+                            </option>
+
+                            <option value="General">
+                                General
+                            </option>
+
+                            <option value="SC">
+                                Scheduled Caste (SC)
+                            </option>
+
+                            <option value="ST">
+                                Scheduled Tribe (ST)
+                            </option>
+
+                            <option value="Category 1">
+                                Category 1
+                            </option>
+
+                            <option value="2A">
+                                Category 2A
+                            </option>
+
+                            <option value="2B">
+                                Category 2B
+                            </option>
+
+                            <option value="3A">
+                                Category 3A
+                            </option>
+
+                            <option value="3B">
+                                Category 3B
+                            </option>
+
+                            <option value="OBC">
+                                Other Backward Classes (OBC)
+                            </option>
+
+                            <option value="EWS">
+                                Economically Weaker Section (EWS)
+                            </option>
+
+                            <option value="Other">
+                                Other
+                            </option>
+
+                        </select>
+
+                        <small>
+
+                            Select the category mentioned
+                            in your official certificate,
+                            if applicable.
+
+                        </small>
+
+                    </div>
+
+
+                    <!-- FAMILY INCOME -->
+
+                    <div class="form-group">
+
+                        <label for="income">
+
+                            Annual Family Income (₹) *
+
+                        </label>
+
+                        <input
+                            type="number"
+                            id="income"
+                            min="0"
+                            step="1"
+                            placeholder="Example: 150000"
+                            required
+                        >
+
+                        <small>
+
+                            Enter the total annual family
+                            income in Indian rupees.
+
+                        </small>
+
+                    </div>
+
+
+                    <!-- GENDER -->
+
+                    <div class="form-group">
+
+                        <label for="gender">
+
+                            Gender
+
+                        </label>
+
+                        <select id="gender">
+
+                            <option value="">
+                                Prefer not to specify
+                            </option>
+
+                            <option value="Male">
+                                Male
+                            </option>
+
+                            <option value="Female">
+                                Female
+                            </option>
+
+                            <option value="Other">
+                                Other
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =====================================
+                 SECTION 3: ADDITIONAL ELIGIBILITY
+            ====================================== -->
+
+            <section class="form-section">
+
+                <div class="section-heading">
+
+                    <span class="section-number">3</span>
+
+                    <div>
+
+                        <h2>Additional Eligibility Information</h2>
+
+                        <p>
+
+                            Select the conditions that
+                            apply to you. Leave the
+                            remaining options unchecked.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="checkbox-grid">
+
+
+                    <!-- FARMER FAMILY -->
+
+                    <label class="option-card">
+
+                        <input type="checkbox"
+                               id="farmer">
+
+                        <span>
+
+                            <strong>Farmer's Family</strong>
+
+                            <small>
+
+                                Parent or guardian belongs
+                                to a farming family.
+
+                            </small>
+
+                        </span>
+
+                    </label>
+
+
+                    <!-- REGISTERED WORKER -->
+
+                    <label class="option-card">
+
+                        <input type="checkbox"
+                               id="worker">
+
+                        <span>
+
+                            <strong>Registered Worker Family</strong>
+
+                            <small>
+
+                                Parent or guardian is a
+                                registered worker under
+                                an applicable welfare board.
+
+                            </small>
+
+                        </span>
+
+                    </label>
+
+
+                    <!-- DISABILITY -->
+
+                    <label class="option-card">
+
+                        <input type="checkbox"
+                               id="disability">
+
+                        <span>
+
+                            <strong>Person with Disability</strong>
+
+                            <small>
+
+                                Applicable disability status
+                                or disability certificate.
+
+                            </small>
+
+                        </span>
+
+                    </label>
+
+
+                    <!-- MINORITY COMMUNITY -->
+
+                    <label class="option-card">
+
+                        <input type="checkbox"
+                               id="minority">
+
+                        <span>
+
+                            <strong>Minority Community</strong>
+
+                            <small>
+
+                                Belongs to a notified
+                                minority community.
+
+                            </small>
+
+                        </span>
+
+                    </label>
+
+
+                    <!-- ORPHAN -->
+
+                    <label class="option-card">
+
+                        <input type="checkbox"
+                               id="orphan">
+
+                        <span>
+
+                            <strong>Orphan Student</strong>
+
+                            <small>
+
+                                May qualify for special
+                                educational assistance.
+
+                            </small>
+
+                        </span>
+
+                    </label>
+
+
+                    <!-- HOSTEL -->
+
+                    <label class="option-card">
+
+                        <input type="checkbox"
+                               id="hostel">
+
+                        <span>
+
+                            <strong>Government-Funded Hostel</strong>
+
+                            <small>
+
+                                Currently staying in a
+                                government-funded hostel.
+
+                            </small>
+
+                        </span>
+
+                    </label>
+
+
+                    <!-- EXISTING SCHOLARSHIP -->
+
+                    <label class="option-card">
+
+                        <input type="checkbox"
+                               id="otherScholarship">
+
+                        <span>
+
+                            <strong>Receiving Another Scholarship</strong>
+
+                            <small>
+
+                                Currently receiving another
+                                scholarship or educational
+                                financial assistance.
+
+                            </small>
+
+                        </span>
+
+                    </label>
+
+
+                    <!-- AICTE APPROVAL -->
+
+                    <label class="option-card">
+
+                        <input type="checkbox"
+                               id="aicte">
+
+                        <span>
+
+                            <strong>AICTE-Approved Institution</strong>
+
+                            <small>
+
+                                Studying in an institution
+                                approved by AICTE,
+                                where applicable.
+
+                            </small>
+
+                        </span>
+
+                    </label>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =====================================
+                 FORM ACTIONS
+            ====================================== -->
+
+<div class="checker-terms-notice">
+
+    <strong>Important Information</strong>
+
+    <p>
+
+        ScholarBridge is an independent educational
+        platform and is not an official government
+        scholarship portal.
+
+        Scholarship eligibility results are preliminary
+        recommendations and do not guarantee official
+        scholarship approval.
+
+    </p>
+
+    <p>
+
+        Always verify current eligibility requirements,
+        application deadlines and scholarship benefits
+        through official scholarship portals.
+
+    </p>
+
+    <p>
+
+        Please read our
+
+        <a href="terms.html"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            Terms of Use
+
+        </a>,
+
+        <a href="privacy.html"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            Privacy Policy
+
+        </a>
+
+        and
+
+        <a href="disclaimer.html"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            Disclaimer.
+
+        </a>
+        <a href="feedback.html">Feedback</a>
+
+    </p>
+
+</div>
+
+           
+            <div class="form-actions">
+
+                <button type="submit"
+                        class="find-btn">
+
+                    Find Matching Scholarships →
+
+                </button>
+
+                <button type="reset"
+                        class="reset-btn">
+
+                    Reset Form
+
+                </button>
+
+            </div>
+
+
+            <!-- DISCLAIMER -->
+
+            <p class="disclaimer">
+
+                * Required fields. Scholarship results are
+                preliminary recommendations based on
+                available records. Final eligibility and
+                approval depend on the official scholarship
+                provider.
+
+            </p>
+
+        </form>
+
+
+        <!-- =====================================
+             SCHOLARSHIP RESULTS
+        ====================================== -->
+
+        <section id="results"
+                 class="results-section"
+                 hidden>
+
+            <h2>Your Scholarship Results</h2>
+
+            <p id="resultMessage"
+               aria-live="polite">
+
+                Scholarships based on your information.
+
+            </p>
+
+
+            <!-- RESULT STATISTICS -->
+
+            <div class="result-stats">
+
+                <div class="stat-card potential-stat">
+
+                    <h3 id="potentialCount">0</h3>
+
+                    <p>Potential Matches</p>
+
+                </div>
+
+
+                <div class="stat-card review-stat">
+
+                    <h3 id="reviewCount">0</h3>
+
+                    <p>Needs Review</p>
+
+                </div>
+
+
+                <div class="stat-card mismatch-stat">
+
+                    <h3 id="mismatchCount">0</h3>
+
+                    <p>Criteria Mismatch</p>
+
+                </div>
+
+            </div>
+
+
+            <!-- VERIFICATION WARNING -->
+
+            <div class="result-warning">
+
+                <strong>Important:</strong>
+
+                These results do not guarantee scholarship
+                eligibility or approval. Verify the latest
+                income limits, admission requirements,
+                documents and application deadlines
+                through official portals.
+
+            </div>
+
+
+            <!-- BOOKMARK INFORMATION -->
+
+            <div class="privacy-notice">
+
+                <strong>☆ Save Your Scholarship Results</strong>
+
+                <p>
+
+                    Click the Save button on a scholarship
+                    card to add it to your personal
+                    scholarship collection.
+
+                    You can revisit saved scholarships
+                    without completing the eligibility
+                    form again.
+
+                </p>
+
+                <a href="saved.html"
+                   class="saved-nav-link">
+
+                    View Saved Scholarships
+
+                    <span class="bookmark-count"
+                          data-bookmark-count>0</span>
+
+                </a>
+
+            </div>
+
+
+<!-- DOWNLOAD SCHOLARSHIP REPORT -->
+
+<section class="report-panel">
+
+    <h2>Download Your Scholarship Report</h2>
+
+    <p>
+
+        Save your scholarship recommendations
+        for future reference, application
+        preparation or offline viewing.
+
+    </p>
+
+
+    <div class="report-options">
+
+        <label for="reportScope">
+
+            Select Scholarships to Export
+
+        </label>
+
+        <select id="reportScope">
+
+            <option value="recommended">
+
+                Recommended Scholarships
+
+            </option>
+
+            <option value="all">
+
+                All Scholarship Results
+
+            </option>
+
+            <option value="potential">
+
+                Potential Matches Only
+
+            </option>
+
+            <option value="review">
+
+                Needs Review Only
+
+            </option>
+
+        </select>
+
+    </div>
+
+
+    <div class="report-buttons">
+
+        <button
+            type="button"
+            id="downloadPDF"
+            class="report-btn report-pdf-btn">
+
+            📄 Download PDF
+
+        </button>
+
+        <button
+            type="button"
+            id="downloadCSV"
+            class="report-btn report-csv-btn">
+
+            📊 Download CSV
+
+        </button>
+
+        <button
+            type="button"
+            id="printResults"
+            class="report-btn report-print-btn">
+
+            🖨 Print Report
+
+        </button>
+
+    </div>
+
+
+    <div class="report-note">
+
+        Your report is generated directly
+        in your browser. No personal
+        information is uploaded to a server.
+
+        For PDF downloads, select Save as PDF
+        in the browser's print dialog.
+
+    </div>
+
+</section>
+
+            <!-- RESULT FILTER -->
+
+            <div class="result-toolbar">
+
+                <label for="resultFilter">
+
+                    Filter Results:
+
+                </label>
+
+                <select id="resultFilter">
+
+                    <option value="recommended">
+
+                        Recommended Scholarships
+
+                    </option>
+
+                    <option value="all">
+
+                        All Scholarship Records
+
+                    </option>
+
+                    <option value="potential">
+
+                        Potential Matches
+
+                    </option>
+
+                    <option value="review">
+
+                        Needs Review
+
+                    </option>
+
+                    <option value="mismatch">
+
+                        Criteria Mismatch
+
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- DYNAMIC SCHOLARSHIP CARDS -->
+
+            <div id="resultSummary"></div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="checker-footer">
+
+        <h3>🎓 ScholarBridge</h3>
+
+        <p>Education for Everyone.</p>
+
+        <p>
+
+            A free and independent community initiative.
+            Not affiliated with any government department.
+
+        </p>
+
+        <p>
+
+            © <span id="year"></span> ScholarBridge
+
+        </p>
+        <footer class="footer">
+
+    <!-- Your existing footer content -->
+
+    <div class="legal-footer-links">
+
+        <a href="privacy.html">Privacy Policy</a>
+
+    </div>
+
+</footer>
+<a href="terms.html">Terms of Use</a>
+<a href="disclaimer.html">Disclaimer</a>
+
+    </footer>
+
+</body>
+
+</html>

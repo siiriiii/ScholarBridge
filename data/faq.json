@@ -1,0 +1,393 @@
+
+[
+    {
+        "id": "FAQ001",
+        "category": "general",
+        "question": {
+            "en": "What is ScholarBridge?",
+            "kn": "ScholarBridge ಎಂದರೇನು?"
+        },
+        "answer": {
+            "en": "ScholarBridge is an independent educational guidance platform designed to help students discover scholarship opportunities, understand preliminary eligibility requirements, prepare documents and access official scholarship resources.",
+            "kn": "ScholarBridge ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ವಿದ್ಯಾರ್ಥಿವೇತನದ ಅವಕಾಶಗಳನ್ನು ಹುಡುಕಲು, ಪ್ರಾಥಮಿಕ ಅರ್ಹತಾ ನಿಯಮಗಳನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು, ದಾಖಲೆಗಳನ್ನು ಸಿದ್ಧಪಡಿಸಲು ಮತ್ತು ಅಧಿಕೃತ ಸಂಪನ್ಮೂಲಗಳನ್ನು ಪಡೆಯಲು ಸಹಾಯ ಮಾಡುವ ಸ್ವತಂತ್ರ ಶೈಕ್ಷಣಿಕ ಮಾರ್ಗದರ್ಶನ ವೇದಿಕೆಯಾಗಿದೆ."
+        },
+        "keywords": ["about", "platform", "purpose", "student"]
+    },
+    {
+        "id": "FAQ002",
+        "category": "general",
+        "question": {
+            "en": "Is ScholarBridge free to use?",
+            "kn": "ScholarBridge ಬಳಸುವುದು ಉಚಿತವೇ?"
+        },
+        "answer": {
+            "en": "Yes. ScholarBridge provides its eligibility checker, scholarship explorer, comparison tools, document checklist and application guidance without charging students.",
+            "kn": "ಹೌದು. ScholarBridge ಅರ್ಹತಾ ಪರಿಶೀಲನೆ, ವಿದ್ಯಾರ್ಥಿವೇತನ ಹುಡುಕಾಟ, ಹೋಲಿಕೆ, ದಾಖಲೆಗಳ ಪಟ್ಟಿ ಮತ್ತು ಅರ್ಜಿ ಮಾರ್ಗದರ್ಶನವನ್ನು ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಉಚಿತವಾಗಿ ಒದಗಿಸುತ್ತದೆ."
+        },
+        "keywords": ["free", "fees", "payment", "cost", "charges"]
+    },
+    {
+        "id": "FAQ003",
+        "category": "general",
+        "question": {
+            "en": "Is ScholarBridge an official government website?",
+            "kn": "ScholarBridge ಅಧಿಕೃತ ಸರ್ಕಾರಿ ವೆಬ್‌ಸೈಟ್ ಆಗಿದೆಯೇ?"
+        },
+        "answer": {
+            "en": "No. ScholarBridge is an independent community-focused project. It is not affiliated with the Government of India, Government of Karnataka or any scholarship authority.",
+            "kn": "ಇಲ್ಲ. ScholarBridge ಸ್ವತಂತ್ರ ಸಮುದಾಯ ಆಧಾರಿತ ಯೋಜನೆಯಾಗಿದೆ. ಇದು ಭಾರತ ಸರ್ಕಾರ, ಕರ್ನಾಟಕ ಸರ್ಕಾರ ಅಥವಾ ಯಾವುದೇ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪ್ರಾಧಿಕಾರದೊಂದಿಗೆ ಸಂಬಂಧ ಹೊಂದಿಲ್ಲ."
+        },
+        "keywords": ["government", "official", "affiliation", "authority"]
+    },
+    {
+        "id": "FAQ004",
+        "category": "general",
+        "question": {
+            "en": "Who can use ScholarBridge?",
+            "kn": "ScholarBridge ಅನ್ನು ಯಾರು ಬಳಸಬಹುದು?"
+        },
+        "answer": {
+            "en": "Students, parents, teachers and educational institutions can use ScholarBridge to explore scholarship information. The platform focuses on Indian students, particularly students from Karnataka.",
+            "kn": "ವಿದ್ಯಾರ್ಥಿಗಳು, ಪೋಷಕರು, ಶಿಕ್ಷಕರು ಮತ್ತು ಶಿಕ್ಷಣ ಸಂಸ್ಥೆಗಳು ವಿದ್ಯಾರ್ಥಿವೇತನ ಮಾಹಿತಿಗಾಗಿ ScholarBridge ಬಳಸಬಹುದು. ಈ ವೇದಿಕೆಯು ಭಾರತದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ, ವಿಶೇಷವಾಗಿ ಕರ್ನಾಟಕದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಆದ್ಯತೆ ನೀಡುತ್ತದೆ."
+        },
+        "keywords": ["students", "parents", "teachers", "india", "karnataka"]
+    },
+    {
+        "id": "FAQ005",
+        "category": "general",
+        "question": {
+            "en": "Does ScholarBridge provide scholarship money directly?",
+            "kn": "ScholarBridge ನೇರವಾಗಿ ವಿದ್ಯಾರ್ಥಿವೇತನ ಹಣವನ್ನು ನೀಡುತ್ತದೆಯೇ?"
+        },
+        "answer": {
+            "en": "No. ScholarBridge does not distribute scholarship funds or approve applications. Financial assistance is provided by the respective government department, institution or scholarship provider.",
+            "kn": "ಇಲ್ಲ. ScholarBridge ವಿದ್ಯಾರ್ಥಿವೇತನ ಹಣವನ್ನು ವಿತರಿಸುವುದಿಲ್ಲ ಅಥವಾ ಅರ್ಜಿಗಳನ್ನು ಅನುಮೋದಿಸುವುದಿಲ್ಲ. ಸಂಬಂಧಿತ ಸರ್ಕಾರಿ ಇಲಾಖೆ, ಸಂಸ್ಥೆ ಅಥವಾ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪೂರೈಕೆದಾರರು ಆರ್ಥಿಕ ನೆರವನ್ನು ನೀಡುತ್ತಾರೆ."
+        },
+        "keywords": ["money", "funds", "approval", "financial assistance"]
+    },
+    {
+        "id": "FAQ006",
+        "category": "eligibility",
+        "question": {
+            "en": "How does the scholarship eligibility checker work?",
+            "kn": "ವಿದ್ಯಾರ್ಥಿವೇತನ ಅರ್ಹತಾ ಪರಿಶೀಲಕ ಹೇಗೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ?"
+        },
+        "answer": {
+            "en": "The eligibility checker compares your educational level, state, family income, category, marks and other selected details with the scholarship requirements stored in the database. It provides preliminary results that must be verified using official scheme guidelines.",
+            "kn": "ಅರ್ಹತಾ ಪರಿಶೀಲಕವು ನಿಮ್ಮ ಶಿಕ್ಷಣದ ಮಟ್ಟ, ರಾಜ್ಯ, ಕುಟುಂಬದ ಆದಾಯ, ವರ್ಗ, ಅಂಕಗಳು ಮತ್ತು ಇತರ ವಿವರಗಳನ್ನು ಡೇಟಾಬೇಸ್‌ನಲ್ಲಿರುವ ವಿದ್ಯಾರ್ಥಿವೇತನ ನಿಯಮಗಳೊಂದಿಗೆ ಹೋಲಿಸುತ್ತದೆ. ಫಲಿತಾಂಶಗಳನ್ನು ಅಧಿಕೃತ ಯೋಜನೆಯ ನಿಯಮಗಳ ಮೂಲಕ ಪರಿಶೀಲಿಸಬೇಕು."
+        },
+        "keywords": ["checker", "algorithm", "matching", "profile"]
+    },
+    {
+        "id": "FAQ007",
+        "category": "eligibility",
+        "question": {
+            "en": "What is the income limit for scholarships?",
+            "kn": "ವಿದ್ಯಾರ್ಥಿವೇತನಕ್ಕೆ ಆದಾಯದ ಮಿತಿ ಎಷ್ಟು?"
+        },
+        "answer": {
+            "en": "There is no single income limit for all scholarships. Each scheme has its own income requirements, which may depend on the student's category, educational level and other conditions. Check the latest official guidelines for the specific scholarship.",
+            "kn": "ಎಲ್ಲಾ ವಿದ್ಯಾರ್ಥಿವೇತನಗಳಿಗೆ ಒಂದೇ ಆದಾಯ ಮಿತಿ ಇರುವುದಿಲ್ಲ. ಪ್ರತಿ ಯೋಜನೆಯ ಆದಾಯದ ನಿಯಮಗಳು ವಿದ್ಯಾರ್ಥಿಯ ವರ್ಗ, ಶಿಕ್ಷಣದ ಮಟ್ಟ ಮತ್ತು ಇತರ ಷರತ್ತುಗಳನ್ನು ಅವಲಂಬಿಸಿರಬಹುದು. ಸಂಬಂಧಿತ ಯೋಜನೆಯ ಇತ್ತೀಚಿನ ಅಧಿಕೃತ ನಿಯಮಗಳನ್ನು ಪರಿಶೀಲಿಸಿ."
+        },
+        "keywords": ["income", "salary", "annual income", "family income", "limit"]
+    },
+    {
+        "id": "FAQ008",
+        "category": "eligibility",
+        "question": {
+            "en": "Can General category students apply for scholarships?",
+            "kn": "ಸಾಮಾನ್ಯ ವರ್ಗದ ವಿದ್ಯಾರ್ಥಿಗಳು ವಿದ್ಯಾರ್ಥಿವೇತನಕ್ಕೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಬಹುದೇ?"
+        },
+        "answer": {
+            "en": "Yes. Some scholarships are open to students from all categories, while others are intended for specific communities or groups. General category students should explore merit-based, income-based and other scholarships for which they meet the official requirements.",
+            "kn": "ಹೌದು. ಕೆಲವು ವಿದ್ಯಾರ್ಥಿವೇತನಗಳು ಎಲ್ಲಾ ವರ್ಗದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಲಭ್ಯವಿರುತ್ತವೆ. ಇತರವು ನಿರ್ದಿಷ್ಟ ಸಮುದಾಯಗಳಿಗೆ ಮೀಸಲಾಗಿರುತ್ತವೆ. ಸಾಮಾನ್ಯ ವರ್ಗದ ವಿದ್ಯಾರ್ಥಿಗಳು ಅರ್ಹತೆಯ ಆಧಾರದ ಮೇಲೆ ಪ್ರತಿಭೆ ಮತ್ತು ಆದಾಯ ಆಧಾರಿತ ವಿದ್ಯಾರ್ಥಿವೇತನಗಳನ್ನು ಪರಿಶೀಲಿಸಬಹುದು."
+        },
+        "keywords": ["general", "category", "ews", "merit", "caste"]
+    },
+    {
+        "id": "FAQ009",
+        "category": "eligibility",
+        "question": {
+            "en": "Can management quota or COMEDK students receive scholarships?",
+            "kn": "ಮ್ಯಾನೇಜ್‌ಮೆಂಟ್ ಕೋಟಾ ಅಥವಾ COMEDK ವಿದ್ಯಾರ್ಥಿಗಳು ವಿದ್ಯಾರ್ಥಿವೇತನ ಪಡೆಯಬಹುದೇ?"
+        },
+        "answer": {
+            "en": "Eligibility depends on the individual scholarship scheme. Some schemes restrict admission types, while others may accept different admission routes. Students should verify the rules for their admission quota, institution and course before applying.",
+            "kn": "ಅರ್ಹತೆಯು ಪ್ರತ್ಯೇಕ ವಿದ್ಯಾರ್ಥಿವೇತನ ಯೋಜನೆಯ ನಿಯಮಗಳನ್ನು ಅವಲಂಬಿಸಿರುತ್ತದೆ. ಕೆಲವು ಯೋಜನೆಗಳು ಪ್ರವೇಶದ ವಿಧಕ್ಕೆ ನಿರ್ಬಂಧಗಳನ್ನು ಹೊಂದಿರುತ್ತವೆ. ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಮೊದಲು ಪ್ರವೇಶ ಕೋಟಾ, ಸಂಸ್ಥೆ ಮತ್ತು ಕೋರ್ಸ್‌ಗೆ ಸಂಬಂಧಿಸಿದ ಅಧಿಕೃತ ನಿಯಮಗಳನ್ನು ಪರಿಶೀಲಿಸಿ."
+        },
+        "keywords": ["management", "comedk", "kcet", "kea", "quota", "admission"]
+    },
+    {
+        "id": "FAQ010",
+        "category": "eligibility",
+        "question": {
+            "en": "What does Verify Official Data mean in the results?",
+            "kn": "ಫಲಿತಾಂಶದಲ್ಲಿರುವ ಅಧಿಕೃತ ಮಾಹಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ ಎಂಬುದರ ಅರ್ಥವೇನು?"
+        },
+        "answer": {
+            "en": "It means that one or more scholarship requirements, application dates or eligibility conditions have not been fully verified. This result is not a confirmation of eligibility. Visit the official scholarship source before making an application decision.",
+            "kn": "ವಿದ್ಯಾರ್ಥಿವೇತನದ ಕೆಲವು ನಿಯಮಗಳು, ಅರ್ಜಿ ದಿನಾಂಕಗಳು ಅಥವಾ ಅರ್ಹತಾ ಷರತ್ತುಗಳನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಪರಿಶೀಲಿಸಲಾಗಿಲ್ಲ ಎಂಬುದನ್ನು ಇದು ಸೂಚಿಸುತ್ತದೆ. ಇದು ಅರ್ಹತೆಯ ದೃಢೀಕರಣವಲ್ಲ. ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಮೊದಲು ಅಧಿಕೃತ ಮೂಲವನ್ನು ಪರಿಶೀಲಿಸಿ."
+        },
+        "keywords": ["verify", "official data", "review", "unverified", "results"]
+    },
+    {
+        "id": "FAQ011",
+        "category": "documents",
+        "question": {
+            "en": "What documents are commonly required for scholarships?",
+            "kn": "ವಿದ್ಯಾರ್ಥಿವೇತನಕ್ಕೆ ಸಾಮಾನ್ಯವಾಗಿ ಯಾವ ದಾಖಲೆಗಳು ಬೇಕಾಗುತ್ತವೆ?"
+        },
+        "answer": {
+            "en": "Depending on the scheme, commonly requested documents may include identity proof, income certificate, academic marks cards, admission proof, fee receipts, bank details and applicable category or residence certificates. The exact list must be checked on the official portal.",
+            "kn": "ಯೋಜನೆಯ ಆಧಾರದ ಮೇಲೆ ಗುರುತಿನ ಚೀಟಿ, ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ, ಅಂಕಪಟ್ಟಿ, ಪ್ರವೇಶದ ಪುರಾವೆ, ಶುಲ್ಕ ರಸೀದಿ, ಬ್ಯಾಂಕ್ ವಿವರಗಳು ಮತ್ತು ಅನ್ವಯಿಸುವ ವರ್ಗ ಅಥವಾ ನಿವಾಸ ಪ್ರಮಾಣಪತ್ರಗಳು ಬೇಕಾಗಬಹುದು. ನಿಖರವಾದ ಪಟ್ಟಿಯನ್ನು ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ."
+        },
+        "keywords": ["documents", "certificate", "marks card", "proof", "checklist"]
+    },
+    {
+        "id": "FAQ012",
+        "category": "documents",
+        "question": {
+            "en": "Is an Aadhaar card mandatory for every scholarship?",
+            "kn": "ಪ್ರತಿ ವಿದ್ಯಾರ್ಥಿವೇತನಕ್ಕೂ ಆಧಾರ್ ಕಾರ್ಡ್ ಕಡ್ಡಾಯವೇ?"
+        },
+        "answer": {
+            "en": "Identity verification requirements differ between schemes. Some government portals use Aadhaar-based verification. Check the current official requirements and any available alternative procedures. Never share Aadhaar numbers through the ScholarBridge contact form.",
+            "kn": "ಗುರುತಿನ ಪರಿಶೀಲನೆಯ ನಿಯಮಗಳು ಯೋಜನೆಗಳಿಗೆ ಅನುಗುಣವಾಗಿ ಬದಲಾಗುತ್ತವೆ. ಕೆಲವು ಸರ್ಕಾರಿ ಪೋರ್ಟಲ್‌ಗಳು ಆಧಾರ್ ಆಧಾರಿತ ಪರಿಶೀಲನೆಯನ್ನು ಬಳಸುತ್ತವೆ. ಅಧಿಕೃತ ನಿಯಮಗಳು ಮತ್ತು ಪರ್ಯಾಯ ವಿಧಾನಗಳನ್ನು ಪರಿಶೀಲಿಸಿ. ScholarBridge ಸಂಪರ್ಕ ಫಾರ್ಮ್‌ನಲ್ಲಿ ಆಧಾರ್ ಸಂಖ್ಯೆಯನ್ನು ಹಂಚಿಕೊಳ್ಳಬೇಡಿ."
+        },
+        "keywords": ["aadhaar", "aadhar", "identity", "verification"]
+    },
+    {
+        "id": "FAQ013",
+        "category": "documents",
+        "question": {
+            "en": "Where can I obtain an income certificate in Karnataka?",
+            "kn": "ಕರ್ನಾಟಕದಲ್ಲಿ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಎಲ್ಲಿ ಪಡೆಯಬಹುದು?"
+        },
+        "answer": {
+            "en": "Students can check the Karnataka government's authorised revenue department services, including Nadakacheri or the relevant service centre, for income certificate applications. Required documents, validity and processing procedures should be confirmed through official services.",
+            "kn": "ಆದಾಯ ಪ್ರಮಾಣಪತ್ರಕ್ಕಾಗಿ ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ಅಧಿಕೃತ ಕಂದಾಯ ಇಲಾಖೆಯ ಸೇವೆಗಳು, ನಾಡಕಚೇರಿ ಅಥವಾ ಸಂಬಂಧಿತ ಸೇವಾ ಕೇಂದ್ರವನ್ನು ಸಂಪರ್ಕಿಸಬಹುದು. ಅಗತ್ಯ ದಾಖಲೆಗಳು, ಮಾನ್ಯತೆ ಮತ್ತು ಅರ್ಜಿ ವಿಧಾನವನ್ನು ಅಧಿಕೃತ ಸೇವೆಗಳ ಮೂಲಕ ಪರಿಶೀಲಿಸಿ."
+        },
+        "keywords": ["income certificate", "nadakacheri", "revenue", "karnataka"]
+    },
+    {
+        "id": "FAQ014",
+        "category": "documents",
+        "question": {
+            "en": "Is a bank account required to receive scholarship money?",
+            "kn": "ವಿದ್ಯಾರ್ಥಿವೇತನ ಹಣ ಪಡೆಯಲು ಬ್ಯಾಂಕ್ ಖಾತೆ ಅಗತ್ಯವೇ?"
+        },
+        "answer": {
+            "en": "Many scholarship schemes transfer funds through bank accounts. Account ownership, Aadhaar linking and payment requirements vary by scheme. Confirm the official instructions and ensure the submitted bank details are correct.",
+            "kn": "ಅನೇಕ ವಿದ್ಯಾರ್ಥಿವೇತನ ಯೋಜನೆಗಳು ಬ್ಯಾಂಕ್ ಖಾತೆಯ ಮೂಲಕ ಹಣವನ್ನು ವರ್ಗಾಯಿಸುತ್ತವೆ. ಖಾತೆಯ ಮಾಲೀಕತ್ವ, ಆಧಾರ್ ಲಿಂಕ್ ಮತ್ತು ಪಾವತಿ ನಿಯಮಗಳು ಯೋಜನೆಯ ಪ್ರಕಾರ ಬದಲಾಗುತ್ತವೆ. ಅಧಿಕೃತ ಸೂಚನೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ ಮತ್ತು ಬ್ಯಾಂಕ್ ವಿವರಗಳು ಸರಿಯಾಗಿರುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ."
+        },
+        "keywords": ["bank", "account", "dbt", "payment", "aadhaar linking"]
+    },
+    {
+        "id": "FAQ015",
+        "category": "documents",
+        "question": {
+            "en": "Can I upload my personal documents to ScholarBridge?",
+            "kn": "ನನ್ನ ವೈಯಕ್ತಿಕ ದಾಖಲೆಗಳನ್ನು ScholarBridge ಗೆ ಅಪ್‌ಲೋಡ್ ಮಾಡಬಹುದೇ?"
+        },
+        "answer": {
+            "en": "No. ScholarBridge provides a document preparation checklist, not a document submission service. Upload personal documents only through authorised scholarship application portals when required.",
+            "kn": "ಇಲ್ಲ. ScholarBridge ದಾಖಲೆಗಳನ್ನು ಸಿದ್ಧಪಡಿಸಲು ಪರಿಶೀಲನಾ ಪಟ್ಟಿಯನ್ನು ಒದಗಿಸುತ್ತದೆ, ದಾಖಲೆ ಸಲ್ಲಿಕೆ ಸೇವೆಯನ್ನು ಅಲ್ಲ. ಅಗತ್ಯವಿದ್ದಾಗ ಅಧಿಕೃತ ವಿದ್ಯಾರ್ಥಿವೇತನ ಅರ್ಜಿ ಪೋರ್ಟಲ್‌ಗಳಲ್ಲಿ ಮಾತ್ರ ವೈಯಕ್ತಿಕ ದಾಖಲೆಗಳನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ."
+        },
+        "keywords": ["upload", "documents", "personal", "privacy", "checklist"]
+    },
+    {
+        "id": "FAQ016",
+        "category": "portals",
+        "question": {
+            "en": "What is the Karnataka State Scholarship Portal (SSP)?",
+            "kn": "ಕರ್ನಾಟಕ ರಾಜ್ಯ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪೋರ್ಟಲ್ (SSP) ಎಂದರೇನು?"
+        },
+        "answer": {
+            "en": "SSP is a Karnataka government platform used for scholarship-related services under participating departments. Students should visit the appropriate official SSP portal to check current schemes, eligibility and application procedures.",
+            "kn": "SSP ಕರ್ನಾಟಕ ಸರ್ಕಾರದ ವಿವಿಧ ಇಲಾಖೆಗಳ ವಿದ್ಯಾರ್ಥಿವೇತನ ಸೇವೆಗಳಿಗೆ ಬಳಸುವ ವೇದಿಕೆಯಾಗಿದೆ. ಪ್ರಸ್ತುತ ಯೋಜನೆಗಳು, ಅರ್ಹತೆ ಮತ್ತು ಅರ್ಜಿ ವಿಧಾನಗಳನ್ನು ತಿಳಿಯಲು ಸಂಬಂಧಿತ ಅಧಿಕೃತ SSP ಪೋರ್ಟಲ್‌ಗೆ ಭೇಟಿ ನೀಡಿ."
+        },
+        "keywords": ["ssp", "state scholarship portal", "karnataka", "post matric"]
+    },
+    {
+        "id": "FAQ017",
+        "category": "portals",
+        "question": {
+            "en": "What is the National Scholarship Portal (NSP)?",
+            "kn": "ರಾಷ್ಟ್ರೀಯ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪೋರ್ಟಲ್ (NSP) ಎಂದರೇನು?"
+        },
+        "answer": {
+            "en": "NSP is a Government of India platform that provides access to participating scholarship schemes and related application services. The official portal is scholarships.gov.in.",
+            "kn": "NSP ಭಾರತ ಸರ್ಕಾರದ ವಿದ್ಯಾರ್ಥಿವೇತನ ಯೋಜನೆಗಳು ಮತ್ತು ಸಂಬಂಧಿತ ಅರ್ಜಿ ಸೇವೆಗಳನ್ನು ಒದಗಿಸುವ ವೇದಿಕೆಯಾಗಿದೆ. ಇದರ ಅಧಿಕೃತ ಪೋರ್ಟಲ್ scholarships.gov.in ಆಗಿದೆ."
+        },
+        "keywords": ["nsp", "national scholarship portal", "central government"]
+    },
+    {
+        "id": "FAQ018",
+        "category": "portals",
+        "question": {
+            "en": "What is One Time Registration (OTR) in NSP?",
+            "kn": "NSP ಯಲ್ಲಿ ಒನ್ ಟೈಮ್ ರಿಜಿಸ್ಟ್ರೇಷನ್ (OTR) ಎಂದರೇನು?"
+        },
+        "answer": {
+            "en": "OTR is a registration mechanism used by NSP to identify students for scholarship services. Students should follow the current OTR registration and identity verification instructions available on the official NSP portal.",
+            "kn": "OTR ಎನ್ನುವುದು ವಿದ್ಯಾರ್ಥಿವೇತನ ಸೇವೆಗಳಿಗಾಗಿ ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ಗುರುತಿಸಲು NSP ಬಳಸುವ ನೋಂದಣಿ ವಿಧಾನವಾಗಿದೆ. ಅಧಿಕೃತ NSP ಪೋರ್ಟಲ್‌ನಲ್ಲಿರುವ ಪ್ರಸ್ತುತ OTR ನೋಂದಣಿ ಮತ್ತು ಗುರುತಿನ ಪರಿಶೀಲನೆಯ ಸೂಚನೆಗಳನ್ನು ಅನುಸರಿಸಿ."
+        },
+        "keywords": ["otr", "one time registration", "nsp", "registration"]
+    },
+    {
+        "id": "FAQ019",
+        "category": "portals",
+        "question": {
+            "en": "Can I apply for both SSP and NSP scholarships?",
+            "kn": "SSP ಮತ್ತು NSP ಎರಡರ ವಿದ್ಯಾರ್ಥಿವೇತನಕ್ಕೂ ಅರ್ಜಿ ಸಲ್ಲಿಸಬಹುದೇ?"
+        },
+        "answer": {
+            "en": "Applying for or receiving multiple scholarships depends on the rules of each scheme. Some schemes prohibit receiving another scholarship for the same purpose. Verify the conditions of both schemes before applying or accepting financial assistance.",
+            "kn": "ಒಂದಕ್ಕಿಂತ ಹೆಚ್ಚು ವಿದ್ಯಾರ್ಥಿವೇತನಕ್ಕೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವುದು ಅಥವಾ ಪಡೆಯುವುದು ಪ್ರತಿ ಯೋಜನೆಯ ನಿಯಮಗಳನ್ನು ಅವಲಂಬಿಸಿರುತ್ತದೆ. ಕೆಲವು ಯೋಜನೆಗಳು ಒಂದೇ ಉದ್ದೇಶಕ್ಕಾಗಿ ಮತ್ತೊಂದು ವಿದ್ಯಾರ್ಥಿವೇತನ ಪಡೆಯುವುದನ್ನು ನಿರ್ಬಂಧಿಸುತ್ತವೆ. ಎರಡೂ ಯೋಜನೆಗಳ ನಿಯಮಗಳನ್ನು ಪರಿಶೀಲಿಸಿ."
+        },
+        "keywords": ["ssp", "nsp", "both", "multiple", "double scholarship"]
+    },
+    {
+        "id": "FAQ020",
+        "category": "portals",
+        "question": {
+            "en": "How can I check my scholarship payment status?",
+            "kn": "ನನ್ನ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪಾವತಿಯ ಸ್ಥಿತಿಯನ್ನು ಹೇಗೆ ಪರಿಶೀಲಿಸಬಹುದು?"
+        },
+        "answer": {
+            "en": "Log in to the official portal where you submitted your application and check the available application or payment status section. If payment tracking is provided through another official service, follow the instructions given by the scholarship authority.",
+            "kn": "ನೀವು ಅರ್ಜಿ ಸಲ್ಲಿಸಿದ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ಗೆ ಲಾಗಿನ್ ಮಾಡಿ ಅರ್ಜಿ ಅಥವಾ ಪಾವತಿಯ ಸ್ಥಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ. ಪಾವತಿ ಪರಿಶೀಲನೆಗೆ ಮತ್ತೊಂದು ಅಧಿಕೃತ ಸೇವೆ ಇದ್ದರೆ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪ್ರಾಧಿಕಾರದ ಸೂಚನೆಗಳನ್ನು ಅನುಸರಿಸಿ."
+        },
+        "keywords": ["payment", "status", "tracking", "pfms", "dbt", "money"]
+    },
+    {
+        "id": "FAQ021",
+        "category": "application",
+        "question": {
+            "en": "How do I apply for a scholarship?",
+            "kn": "ವಿದ್ಯಾರ್ಥಿವೇತನಕ್ಕೆ ಹೇಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಬೇಕು?"
+        },
+        "answer": {
+            "en": "Identify a suitable scholarship, verify the official eligibility conditions, prepare the required documents, register on the authorised portal, complete the application and submit it before the deadline. Save your acknowledgement and track the application status.",
+            "kn": "ಸೂಕ್ತ ವಿದ್ಯಾರ್ಥಿವೇತನವನ್ನು ಗುರುತಿಸಿ, ಅಧಿಕೃತ ಅರ್ಹತಾ ನಿಯಮಗಳನ್ನು ಪರಿಶೀಲಿಸಿ, ಅಗತ್ಯ ದಾಖಲೆಗಳನ್ನು ಸಿದ್ಧಪಡಿಸಿ, ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನೋಂದಾಯಿಸಿ ಮತ್ತು ಗಡುವಿನ ಮೊದಲು ಅರ್ಜಿ ಸಲ್ಲಿಸಿ. ಸ್ವೀಕೃತಿ ಸಂಖ್ಯೆಯನ್ನು ಉಳಿಸಿ ಅರ್ಜಿಯ ಸ್ಥಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ."
+        },
+        "keywords": ["apply", "application", "steps", "procedure", "registration"]
+    },
+    {
+        "id": "FAQ022",
+        "category": "application",
+        "question": {
+            "en": "What is the difference between fresh and renewal applications?",
+            "kn": "ಹೊಸ ಅರ್ಜಿ ಮತ್ತು ನವೀಕರಣ ಅರ್ಜಿಯ ನಡುವಿನ ವ್ಯತ್ಯಾಸವೇನು?"
+        },
+        "answer": {
+            "en": "A fresh application generally refers to applying for a scholarship as a new applicant. A renewal application generally refers to continuing an existing scholarship in a subsequent academic year, subject to the scheme's renewal conditions.",
+            "kn": "ಹೊಸ ಅರ್ಜಿ ಎಂದರೆ ಸಾಮಾನ್ಯವಾಗಿ ಹೊಸ ಅರ್ಜಿದಾರರಾಗಿ ವಿದ್ಯಾರ್ಥಿವೇತನಕ್ಕೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವುದು. ನವೀಕರಣ ಅರ್ಜಿ ಎಂದರೆ ಯೋಜನೆಯ ನವೀಕರಣ ನಿಯಮಗಳಿಗೆ ಅನುಗುಣವಾಗಿ ಮುಂದಿನ ಶೈಕ್ಷಣಿಕ ವರ್ಷದಲ್ಲಿ ಈಗಾಗಲೇ ಪಡೆದ ವಿದ್ಯಾರ್ಥಿವೇತನವನ್ನು ಮುಂದುವರಿಸುವುದು."
+        },
+        "keywords": ["fresh", "renewal", "new", "continuation", "academic year"]
+    },
+    {
+        "id": "FAQ023",
+        "category": "application",
+        "question": {
+            "en": "What should I do if I miss a scholarship deadline?",
+            "kn": "ವಿದ್ಯಾರ್ಥಿವೇತನದ ಅರ್ಜಿ ಗಡುವು ತಪ್ಪಿದರೆ ಏನು ಮಾಡಬೇಕು?"
+        },
+        "answer": {
+            "en": "Check whether the official scholarship authority has announced an extension or reopened applications. If not, you may need to wait for the next eligible application cycle or explore other available scholarships.",
+            "kn": "ಅಧಿಕೃತ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪ್ರಾಧಿಕಾರವು ಗಡುವನ್ನು ವಿಸ್ತರಿಸಿದೆಯೇ ಅಥವಾ ಅರ್ಜಿಗಳನ್ನು ಮತ್ತೆ ತೆರೆದಿದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸಿ. ಇಲ್ಲದಿದ್ದರೆ ಮುಂದಿನ ಅರ್ಜಿ ಅವಧಿಗಾಗಿ ಕಾಯಬೇಕು ಅಥವಾ ಇತರ ವಿದ್ಯಾರ್ಥಿವೇತನಗಳನ್ನು ಹುಡುಕಬೇಕು."
+        },
+        "keywords": ["deadline", "last date", "extension", "closed", "missed"]
+    },
+    {
+        "id": "FAQ024",
+        "category": "application",
+        "question": {
+            "en": "Can I correct mistakes after submitting my application?",
+            "kn": "ಅರ್ಜಿ ಸಲ್ಲಿಸಿದ ನಂತರ ತಪ್ಪುಗಳನ್ನು ಸರಿಪಡಿಸಬಹುದೇ?"
+        },
+        "answer": {
+            "en": "Correction options depend on the scholarship portal and application stage. Some schemes provide correction windows or allow applications to be returned for correction. Contact the official helpdesk or institution if changes are required.",
+            "kn": "ತಿದ್ದುಪಡಿ ಅವಕಾಶಗಳು ವಿದ್ಯಾರ್ಥಿವೇತನ ಪೋರ್ಟಲ್ ಮತ್ತು ಅರ್ಜಿಯ ಹಂತವನ್ನು ಅವಲಂಬಿಸಿರುತ್ತವೆ. ಕೆಲವು ಯೋಜನೆಗಳು ತಿದ್ದುಪಡಿ ಅವಧಿಯನ್ನು ಒದಗಿಸುತ್ತವೆ. ಬದಲಾವಣೆ ಅಗತ್ಯವಿದ್ದರೆ ಅಧಿಕೃತ ಸಹಾಯ ಕೇಂದ್ರ ಅಥವಾ ಸಂಸ್ಥೆಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+        },
+        "keywords": ["correction", "mistake", "edit", "submitted", "application"]
+    },
+    {
+        "id": "FAQ025",
+        "category": "application",
+        "question": {
+            "en": "Why was my scholarship application rejected?",
+            "kn": "ನನ್ನ ವಿದ್ಯಾರ್ಥಿವೇತನ ಅರ್ಜಿಯನ್ನು ಏಕೆ ತಿರಸ್ಕರಿಸಲಾಗಿದೆ?"
+        },
+        "answer": {
+            "en": "Possible reasons include incomplete documents, incorrect information, unmet eligibility requirements or unsuccessful verification. Check the rejection reason on the official portal and follow the instructions of the scholarship authority.",
+            "kn": "ಅಪೂರ್ಣ ದಾಖಲೆಗಳು, ತಪ್ಪಾದ ಮಾಹಿತಿ, ಅರ್ಹತಾ ನಿಯಮಗಳನ್ನು ಪೂರೈಸದಿರುವುದು ಅಥವಾ ಪರಿಶೀಲನೆ ವಿಫಲವಾಗಿರುವುದು ಸಂಭವನೀಯ ಕಾರಣಗಳಾಗಿವೆ. ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ತಿರಸ್ಕಾರದ ಕಾರಣವನ್ನು ಪರಿಶೀಲಿಸಿ ಮತ್ತು ಪ್ರಾಧಿಕಾರದ ಸೂಚನೆಗಳನ್ನು ಅನುಸರಿಸಿ."
+        },
+        "keywords": ["rejected", "rejection", "failed", "verification", "reason"]
+    },
+    {
+        "id": "FAQ026",
+        "category": "website",
+        "question": {
+            "en": "Do I need to create an account on ScholarBridge?",
+            "kn": "ScholarBridge ನಲ್ಲಿ ಖಾತೆಯನ್ನು ರಚಿಸಬೇಕೇ?"
+        },
+        "answer": {
+            "en": "No. The current ScholarBridge platform does not require a student account to access its eligibility checker, scholarship explorer, saved scholarships, comparison tools or document checklist.",
+            "kn": "ಇಲ್ಲ. ಪ್ರಸ್ತುತ ScholarBridge ವೇದಿಕೆಯಲ್ಲಿ ಅರ್ಹತಾ ಪರಿಶೀಲನೆ, ವಿದ್ಯಾರ್ಥಿವೇತನ ಹುಡುಕಾಟ, ಉಳಿಸಿದ ವಿದ್ಯಾರ್ಥಿವೇತನಗಳು, ಹೋಲಿಕೆ ಮತ್ತು ದಾಖಲೆಗಳ ಪಟ್ಟಿಯನ್ನು ಬಳಸಲು ವಿದ್ಯಾರ್ಥಿ ಖಾತೆಯ ಅಗತ್ಯವಿಲ್ಲ."
+        },
+        "keywords": ["account", "login", "signup", "registration"]
+    },
+    {
+        "id": "FAQ027",
+        "category": "website",
+        "question": {
+            "en": "Does ScholarBridge store my personal information?",
+            "kn": "ScholarBridge ನನ್ನ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿಯನ್ನು ಸಂಗ್ರಹಿಸುತ್ತದೆಯೇ?"
+        },
+        "answer": {
+            "en": "The current eligibility checker is designed to process student details in the browser. Saved scholarships, comparison selections and checklist progress use browser storage. Contact form submissions are sent through Formspree and contain the information you choose to submit.",
+            "kn": "ಪ್ರಸ್ತುತ ಅರ್ಹತಾ ಪರಿಶೀಲಕವು ವಿದ್ಯಾರ್ಥಿಯ ವಿವರಗಳನ್ನು ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಸಂಸ್ಕರಿಸುವಂತೆ ವಿನ್ಯಾಸಗೊಳಿಸಲಾಗಿದೆ. ಉಳಿಸಿದ ವಿದ್ಯಾರ್ಥಿವೇತನಗಳು, ಹೋಲಿಕೆ ಮತ್ತು ಪರಿಶೀಲನಾ ಪಟ್ಟಿಯ ಪ್ರಗತಿಯನ್ನು ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಸಂಗ್ರಹಿಸಲಾಗುತ್ತದೆ. ಸಂಪರ್ಕ ಫಾರ್ಮ್ ಮೂಲಕ ಸಲ್ಲಿಸಿದ ಮಾಹಿತಿಯನ್ನು Formspree ಮೂಲಕ ಕಳುಹಿಸಲಾಗುತ್ತದೆ."
+        },
+        "keywords": ["privacy", "personal data", "storage", "formspree", "security"]
+    },
+    {
+        "id": "FAQ028",
+        "category": "website",
+        "question": {
+            "en": "Can I access saved scholarships from another device?",
+            "kn": "ಉಳಿಸಿದ ವಿದ್ಯಾರ್ಥಿವೇತನಗಳನ್ನು ಮತ್ತೊಂದು ಸಾಧನದಲ್ಲಿ ನೋಡಬಹುದೇ?"
+        },
+        "answer": {
+            "en": "Currently, saved scholarships are stored locally in your browser. They are not automatically synchronised between devices or browsers. Clearing browser storage may remove your saved information. You can export a report for future reference.",
+            "kn": "ಪ್ರಸ್ತುತ ಉಳಿಸಿದ ವಿದ್ಯಾರ್ಥಿವೇತನಗಳನ್ನು ನಿಮ್ಮ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಸ್ಥಳೀಯವಾಗಿ ಸಂಗ್ರಹಿಸಲಾಗುತ್ತದೆ. ಅವು ಸಾಧನಗಳು ಅಥವಾ ಬ್ರೌಸರ್‌ಗಳ ನಡುವೆ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಸಿಂಕ್ ಆಗುವುದಿಲ್ಲ. ಬ್ರೌಸರ್ ಸಂಗ್ರಹಣೆಯನ್ನು ತೆರವುಗೊಳಿಸಿದರೆ ಮಾಹಿತಿ ಅಳಿಸಬಹುದು. ಭವಿಷ್ಯದ ಉಲ್ಲೇಖಕ್ಕಾಗಿ ವರದಿಯನ್ನು ರಫ್ತು ಮಾಡಬಹುದು."
+        },
+        "keywords": ["saved", "bookmark", "device", "sync", "local storage", "report"]
+    },
+    {
+        "id": "FAQ029",
+        "category": "website",
+        "question": {
+            "en": "Can I use ScholarBridge in Kannada and on mobile phones?",
+            "kn": "ScholarBridge ಅನ್ನು ಕನ್ನಡದಲ್ಲಿ ಮತ್ತು ಮೊಬೈಲ್‌ನಲ್ಲಿ ಬಳಸಬಹುದೇ?"
+        },
+        "answer": {
+            "en": "Yes. ScholarBridge supports English and Kannada for translated interface content and is designed for mobile, tablet and desktop screens. Some official scholarship names and external resources may remain in their original language.",
+            "kn": "ಹೌದು. ScholarBridge ಅನುವಾದಿಸಲಾದ ಇಂಟರ್ಫೇಸ್ ವಿಷಯಗಳಿಗೆ ಇಂಗ್ಲಿಷ್ ಮತ್ತು ಕನ್ನಡವನ್ನು ಬೆಂಬಲಿಸುತ್ತದೆ. ಮೊಬೈಲ್, ಟ್ಯಾಬ್ಲೆಟ್ ಮತ್ತು ಕಂಪ್ಯೂಟರ್ ಪರದೆಗಳಿಗೆ ಹೊಂದುವಂತೆ ವಿನ್ಯಾಸಗೊಳಿಸಲಾಗಿದೆ. ಕೆಲವು ಅಧಿಕೃತ ವಿದ್ಯಾರ್ಥಿವೇತನ ಹೆಸರುಗಳು ಮತ್ತು ಬಾಹ್ಯ ಸಂಪನ್ಮೂಲಗಳು ಮೂಲ ಭಾಷೆಯಲ್ಲಿರಬಹುದು."
+        },
+        "keywords": ["kannada", "english", "language", "mobile", "responsive", "accessibility"]
+    },
+    {
+        "id": "FAQ030",
+        "category": "website",
+        "question": {
+            "en": "How can I report incorrect scholarship information or website errors?",
+            "kn": "ತಪ್ಪಾದ ವಿದ್ಯಾರ್ಥಿವೇತನ ಮಾಹಿತಿ ಅಥವಾ ವೆಬ್‌ಸೈಟ್ ದೋಷಗಳನ್ನು ಹೇಗೆ ವರದಿ ಮಾಡಬಹುದು?"
+        },
+        "answer": {
+            "en": "Visit the ScholarBridge Contact Us page and select the appropriate enquiry category. Include the scholarship name, the incorrect information or error and an official reference link if available. Do not include confidential personal information.",
+            "kn": "ScholarBridge ಸಂಪರ್ಕ ಪುಟಕ್ಕೆ ಭೇಟಿ ನೀಡಿ ಸೂಕ್ತ ವಿಚಾರಣೆಯ ವರ್ಗವನ್ನು ಆಯ್ಕೆಮಾಡಿ. ವಿದ್ಯಾರ್ಥಿವೇತನದ ಹೆಸರು, ತಪ್ಪಾದ ಮಾಹಿತಿ ಅಥವಾ ದೋಷ ಮತ್ತು ಲಭ್ಯವಿದ್ದರೆ ಅಧಿಕೃತ ಉಲ್ಲೇಖದ ಲಿಂಕ್ ಅನ್ನು ಸೇರಿಸಿ. ಗೌಪ್ಯ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿಯನ್ನು ಸೇರಿಸಬೇಡಿ."
+        },
+        "keywords": ["contact", "feedback", "report", "error", "incorrect", "support"]
+    }
+]

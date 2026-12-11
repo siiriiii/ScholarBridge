@@ -1,0 +1,450 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Compare scholarship opportunities, requirements and available benefits.">
+
+    <title>Compare Scholarships | ScholarBridge</title>
+
+    <!-- STYLESHEETS -->
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/explorer.css">
+
+    <link rel="stylesheet" href="css/bookmarks.css">
+
+    <link rel="stylesheet" href="css/compare.css">
+
+    <!-- JAVASCRIPT -->
+
+    <script src="js/bookmarks.js" defer></script>
+
+    <script src="js/compare.js" defer></script>
+
+    <link rel="stylesheet" href="css/language.css">
+<script src="js/language.js" defer></script>
+<link rel="stylesheet" href="css/theme.css">
+<script src="js/theme.js" defer></script>
+<a href="guide.html">Application Guide</a>
+<a href="about.html">About Us</a>
+<a href="contact.html">Contact</a>
+<a href="faq.html">FAQ</a>
+<link rel="stylesheet" href="css/accessibility.css">
+<script src="js/accessibility.js" defer></script>
+
+    <meta name="author" content="ScholarBridge">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta property="og:title" content="Compare Scholarships | ScholarBridge">
+    <meta property="og:description" content="Compare scholarship opportunities, requirements and available benefits.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ScholarBridge">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Compare Scholarships | ScholarBridge">
+    <meta name="twitter:description" content="Compare scholarship opportunities, requirements and available benefits.">
+    <meta name="robots" content="index, follow">
+</head>
+
+<body class="explorer-page compare-page">
+
+    <!-- ===================================
+         NAVIGATION
+         =================================== -->
+
+    <header class="explorer-nav">
+
+        <a href="index.html" class="explorer-logo">
+
+            Scholar<span>Bridge</span>
+
+        </a>
+
+        <nav aria-label="Main navigation">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="scholarships.html">
+                Scholarships
+            </a>
+
+            <a href="saved.html"
+               class="saved-nav-link">
+
+                ☆ Saved
+
+                <span
+                    class="bookmark-count"
+                    data-bookmark-count>0</span>
+
+            </a>
+
+            <a href="documents.html">
+                Documents
+            </a>
+
+            <a href="compare.html"
+               class="compare-nav-link"
+               aria-current="page">
+
+                Compare
+
+                <span
+                    class="compare-count"
+                    data-compare-count>0</span>
+
+            </a>
+
+            <a href="checker.html"
+               class="nav-check">
+
+                Check Eligibility
+
+            </a>
+
+        </nav>
+        <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+    </header>
+
+
+    <!-- ===================================
+         HERO SECTION
+         =================================== -->
+
+    <section class="explorer-hero">
+
+        <span class="explorer-tag">
+
+            MAKE INFORMED EDUCATION DECISIONS
+
+        </span>
+
+        <h1>Compare Scholarships</h1>
+
+        <p>
+
+            Compare scholarship benefits, academic
+            requirements, income limits and required
+            documents to better understand your
+            educational funding opportunities.
+
+        </p>
+
+    </section>
+
+
+    <!-- ===================================
+         MAIN CONTENT
+         =================================== -->
+
+    <main class="compare-container">
+
+
+        <!-- IMPORTANT NOTICE -->
+
+        <div class="explorer-notice">
+
+            <strong>Important:</strong>
+
+            Scholarship comparison is based on the
+            information available in our database.
+
+            Comparing scholarships does not confirm
+            your eligibility. Always verify the latest
+            requirements through official portals.
+
+        </div>
+
+
+        <!-- STORAGE WARNING -->
+
+        <div
+            id="compareStorageWarning"
+            class="explorer-notice"
+            hidden>
+
+            Browser storage is unavailable.
+            Your comparison selections may be lost
+            when you leave or refresh this page.
+
+        </div>
+
+
+        <!-- ===================================
+             SELECT SCHOLARSHIPS
+             =================================== -->
+
+        <section class="compare-selection">
+
+            <div class="compare-selection-heading">
+
+                <h2>Select Scholarships to Compare</h2>
+
+                <span id="compareSelectionCount"
+                      aria-live="polite">
+
+                    0 of 3 selected
+
+                </span>
+
+            </div>
+
+            <p>
+
+                Select a minimum of two and a maximum
+                of three scholarships for side-by-side
+                comparison.
+
+            </p>
+
+
+            <!-- SCHOLARSHIP DROPDOWN -->
+
+            <div class="compare-picker">
+
+                <div class="compare-picker-field">
+
+                    <label for="compareScholarshipSelect">
+
+                        Choose a Scholarship
+
+                    </label>
+
+                    <select
+                        id="compareScholarshipSelect"
+                        disabled>
+
+                        <option value="">
+
+                            Loading scholarships...
+
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <button
+                    type="button"
+                    id="addCompareScholarship"
+                    class="compare-primary-btn"
+                    disabled>
+
+                    ＋ Add Scholarship
+
+                </button>
+
+            </div>
+
+
+            <!-- SELECTED SCHOLARSHIPS -->
+
+            <div id="selectedScholarships">
+
+                <p>Loading comparison selections...</p>
+
+            </div>
+
+
+            <!-- ACTION BUTTONS -->
+
+            <div class="compare-actions">
+
+                <button
+                    type="button"
+                    id="clearComparison"
+                    class="compare-danger-btn"
+                    disabled>
+
+                    Clear Comparison
+
+                </button>
+
+                <a href="scholarships.html"
+                   class="reference-btn">
+
+                    Explore More Scholarships →
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ===================================
+             COMPARISON RESULTS
+             =================================== -->
+
+        <section class="compare-results">
+
+            <h2>Side-by-Side Comparison</h2>
+
+            <p class="compare-screen-only">
+
+                On smaller screens, scroll the table
+                horizontally to view all scholarships.
+
+            </p>
+
+
+            <div class="compare-actions">
+
+                <button
+                    type="button"
+                    id="printComparison"
+                    class="compare-primary-btn"
+                    disabled>
+
+                    🖨 Print / Save as PDF
+
+                </button>
+
+            </div>
+
+
+            <div id="comparisonTable">
+
+                <div class="compare-empty">
+
+                    <p>
+
+                        Loading scholarship comparison...
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ===================================
+             APPLICATION GUIDANCE
+             =================================== -->
+
+        <section class="compare-selection">
+
+            <h2>Things to Consider Before Applying</h2>
+
+            <ul>
+
+                <li>
+
+                    Verify the latest application deadline.
+
+                </li>
+
+                <li>
+
+                    Check whether your admission type
+                    and institution are eligible.
+
+                </li>
+
+                <li>
+
+                    Confirm the annual family income limit.
+
+                </li>
+
+                <li>
+
+                    Prepare all required certificates
+                    and supporting documents.
+
+                </li>
+
+                <li>
+
+                    Check whether receiving another
+                    scholarship affects your eligibility.
+
+                </li>
+
+                <li>
+
+                    Apply only through official
+                    scholarship portals.
+
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- ELIGIBILITY CHECKER -->
+
+        <section class="explorer-cta">
+
+            <h2>Find Scholarships Based on Your Profile</h2>
+
+            <p>
+
+                Use the ScholarBridge eligibility checker
+                to discover scholarship opportunities
+                based on your academic and financial
+                information.
+
+            </p>
+
+            <a href="checker.html">
+
+                Check My Eligibility →
+
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="explorer-footer">
+
+        <p>
+
+            © <span id="year"></span> ScholarBridge.
+
+            Education for Everyone.
+
+        </p>
+
+        <p>
+
+            Free and independent community initiative.
+
+        </p>
+        <footer class="footer">
+
+    <!-- Your existing footer content -->
+
+    <div class="legal-footer-links">
+
+        <a href="privacy.html">Privacy Policy</a>
+
+    </div>
+
+</footer>
+<a href="terms.html">Terms of Use</a>
+<a href="disclaimer.html">Disclaimer</a>
+<a href="feedback.html">Feedback</a>
+
+    </footer>
+
+</body>
+
+</html>

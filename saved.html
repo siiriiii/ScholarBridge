@@ -1,0 +1,1942 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Manage your saved scholarship opportunities.">
+
+    <title>Saved Scholarships | ScholarBridge</title>
+
+    <!-- STYLESHEETS -->
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/explorer.css">
+    <link rel="stylesheet" href="css/bookmarks.css">
+    <link rel="stylesheet" href="css/report.css">
+
+    <!-- JAVASCRIPT -->
+
+    <script src="js/bookmarks.js" defer></script>
+    <script src="js/report.js" defer></script>
+
+    <link rel="stylesheet" href="css/language.css">
+<script src="js/language.js" defer></script>
+<link rel="stylesheet" href="css/theme.css">
+<script src="js/theme.js" defer></script>
+<a href="guide.html">Application Guide</a>
+<a href="about.html">About Us</a>
+<a href="contact.html">Contact</a>
+<a href="faq.html">FAQ</a>
+<link rel="stylesheet" href="css/accessibility.css">
+<script src="js/accessibility.js" defer></script>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+    <meta name="author" content="ScholarBridge">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta property="og:title" content="Saved Scholarships | ScholarBridge">
+    <meta property="og:description" content="Manage your saved scholarship opportunities.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ScholarBridge">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Saved Scholarships | ScholarBridge">
+    <meta name="twitter:description" content="Manage your saved scholarship opportunities.">
+    <meta name="robots" content="noindex, follow">
+</head>
+
+<body class="explorer-page">
+
+    <!-- ===================================
+         NAVIGATION
+         =================================== -->
+
+    <header class="explorer-nav">
+
+        <a href="index.html" class="explorer-logo">
+            Scholar<span>Bridge</span>
+        </a>
+
+        <nav aria-label="Main navigation">
+
+            <a href="index.html">Home</a>
+
+            <a href="scholarships.html">
+                Scholarships
+            </a>
+
+            <a href="saved.html"
+               class="saved-nav-link active"
+               aria-current="page">
+
+                ☆ Saved
+
+                <span class="bookmark-count"
+                      data-bookmark-count>0</span>
+
+            </a>
+
+            <a href="documents.html">
+                Documents
+            </a>
+
+            <a href="checker.html" class="nav-check">
+                Check Eligibility
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ===================================
+         HERO SECTION
+         =================================== -->
+
+    <section class="explorer-hero">
+
+        <span class="explorer-tag">
+            YOUR PERSONAL SCHOLARSHIP COLLECTION
+        </span>
+
+        <h1>Saved Scholarships</h1>
+
+        <p>
+            Keep track of your favourite scholarships,
+            prepare your documents and manage your
+            educational funding opportunities in one place.
+        </p>
+
+    </section>
+
+
+    <!-- ===================================
+         MAIN CONTENT
+         =================================== -->
+
+    <main class="saved-container">
+
+        <!-- PRIVACY NOTICE -->
+
+        <div class="explorer-notice">
+
+            <strong>Your collection stays with you.</strong>
+
+            Saved scholarships are stored locally
+            in your browser. No account or registration
+            is required.
+
+            Clearing your browser's website data may
+            remove your saved collection.
+
+        </div>
+
+
+        <!-- SCHOLARSHIP STATISTICS -->
+
+        <section class="explorer-stats"
+                 aria-label="Saved scholarship statistics">
+
+            <div class="explorer-stat">
+
+                <h2 id="savedTotal">0</h2>
+
+                <p>Total Saved Scholarships</p>
+
+            </div>
+
+            <div class="explorer-stat">
+
+                <h2 id="savedKarnataka">0</h2>
+
+                <p>Karnataka Scholarships</p>
+
+            </div>
+
+            <div class="explorer-stat">
+
+                <h2 id="savedNational">0</h2>
+
+                <p>National Scholarships</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ===================================
+             DOCUMENT CHECKLIST
+             =================================== -->
+
+        <section class="explorer-cta"
+                 style="margin: 25px 0;">
+
+            <h2>Prepare Your Scholarship Documents</h2>
+
+            <p>
+                Generate a personalised document checklist
+                based on your saved scholarships and track
+                your application preparation progress.
+            </p>
+
+            <a href="documents.html">
+                Open My Document Checklist →
+            </a>
+
+        </section>
+
+
+        <!-- IMPORTANT NOTICE -->
+
+        <div class="explorer-notice">
+
+            <strong>Important:</strong>
+
+            Saving a scholarship does not confirm
+            your eligibility.
+
+            Always verify the latest eligibility
+            requirements, application deadlines,
+            admission rules and required documents
+            through the official scholarship portal.
+
+        </div>
+
+
+        <!-- ===================================
+             SEARCH AND FILTERS
+             =================================== -->
+
+        <section class="filter-panel">
+
+            <h2>Manage Your Collection</h2>
+
+            <p class="filter-description">
+
+                Search, filter and organise your saved
+                scholarship opportunities.
+
+            </p>
+
+
+            <div class="search-group">
+
+                <label for="savedSearch">
+                    Search Saved Scholarships
+                </label>
+
+                <input
+                    type="search"
+                    id="savedSearch"
+                    placeholder="Search by scholarship, provider or category..."
+                    autocomplete="off">
+
+            </div>
+
+
+            <div class="filter-grid">
+
+                <div class="filter-group">
+
+                    <label for="savedStateFilter">
+                        Scholarship Location
+                    </label>
+
+                    <select id="savedStateFilter">
+
+                        <option value="all">
+                            All Locations
+                        </option>
+
+                        <option value="Karnataka">
+                            Karnataka
+                        </option>
+
+                        <option value="All India">
+                            All India
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="filter-group">
+
+                    <label for="savedSort">
+                        Sort Scholarships
+                    </label>
+
+                    <select id="savedSort">
+
+                        <option value="recent">
+                            Recently Saved
+                        </option>
+
+                        <option value="az">
+                            Name: A to Z
+                        </option>
+
+                        <option value="za">
+                            Name: Z to A
+                        </option>
+
+                        <option value="karnataka">
+                            Karnataka First
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <button
+                type="button"
+                id="clearSavedFilters"
+                class="clear-btn">
+
+                Clear Filters
+
+            </button>
+
+        </section>
+
+
+        <!-- ===================================
+             SCHOLARSHIP REPORT EXPORT
+             =================================== -->
+
+        <section class="report-panel">
+
+            <h2>Download Saved Scholarships</h2>
+
+            <p>
+                Download your personal scholarship
+                collection along with eligibility
+                requirements, benefits and documents.
+            </p>
+
+
+            <div class="report-buttons">
+
+                <button
+                    type="button"
+                    id="savedDownloadPDF"
+                    class="report-btn report-pdf-btn"
+                    disabled>
+
+                    📄 Download PDF
+
+                </button>
+
+
+                <button
+                    type="button"
+                    id="savedDownloadCSV"
+                    class="report-btn report-csv-btn"
+                    disabled>
+
+                    📊 Download CSV
+
+                </button>
+
+
+                <button
+                    type="button"
+                    id="savedPrintReport"
+                    class="report-btn report-print-btn"
+                    disabled>
+
+                    🖨 Print Report
+
+                </button>
+
+            </div>
+
+
+            <div class="report-note">
+
+                Reports include all saved scholarships,
+                regardless of your current search filters.
+
+                For PDF downloads, select Save as PDF
+                in your browser's print dialog.
+
+                Saved scholarships are not confirmed
+                eligibility matches.
+
+            </div>
+
+        </section>
+
+
+        <!-- ===================================
+             SAVED SCHOLARSHIP RESULTS
+             =================================== -->
+
+        <section>
+
+            <div class="saved-page-heading">
+
+                <h2 id="savedResultCount"
+                    aria-live="polite">
+
+                    Loading saved scholarships...
+
+                </h2>
+
+                <a href="scholarships.html"
+                   class="reference-btn">
+
+                    Explore More Scholarships →
+
+                </a>
+
+            </div>
+
+
+            <div id="savedScholarshipGrid">
+
+                <div class="saved-empty">
+
+                    <p>
+                        Loading your scholarship collection...
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ===================================
+             ELIGIBILITY CHECKER CTA
+             =================================== -->
+
+        <section class="explorer-cta">
+
+            <h2>
+                Not Sure Which Scholarships Suit You?
+            </h2>
+
+            <p>
+                Use our free eligibility checker to discover
+                scholarship opportunities based on your
+                academic background, financial situation
+                and admission details.
+            </p>
+
+            <a href="checker.html">
+
+                Check My Eligibility →
+
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- ===================================
+         FOOTER
+         =================================== -->
+
+    <footer class="explorer-footer">
+
+        <p>
+
+            © <span id="year"></span> ScholarBridge.
+
+            Education for Everyone.
+
+        </p>
+
+        <p>
+
+            Free and independent community initiative.
+
+        </p>
+        <footer class="footer">
+
+    <!-- Your existing footer content -->
+
+    <div class="legal-footer-links">
+
+        <a href="privacy.html">Privacy Policy</a>
+
+    </div>
+
+</footer>
+<a href="terms.html">Terms of Use</a>
+<a href="disclaimer.html">Disclaimer</a>
+<a href="feedback.html">Feedback</a>
+
+    </footer>
+
+
+    <!-- ===================================
+         SAVED SCHOLARSHIP ENGINE
+         =================================== -->
+
+    <script>
+
+        document.addEventListener(
+            "DOMContentLoaded",
+            async function () {
+
+                "use strict";
+
+
+                // ==============================
+                // 1. DOM ELEMENTS
+                // ==============================
+
+                const grid = document.getElementById(
+                    "savedScholarshipGrid"
+                );
+
+                const resultCount = document.getElementById(
+                    "savedResultCount"
+                );
+
+                const searchInput = document.getElementById(
+                    "savedSearch"
+                );
+
+                const stateFilter = document.getElementById(
+                    "savedStateFilter"
+                );
+
+                const sortFilter = document.getElementById(
+                    "savedSort"
+                );
+
+                const clearFilters = document.getElementById(
+                    "clearSavedFilters"
+                );
+
+                const pdfButton = document.getElementById(
+                    "savedDownloadPDF"
+                );
+
+                const csvButton = document.getElementById(
+                    "savedDownloadCSV"
+                );
+
+                const printButton = document.getElementById(
+                    "savedPrintReport"
+                );
+
+
+                let database = [];
+
+
+                // ==============================
+                // 2. HELPER FUNCTIONS
+                // ==============================
+
+                function normalize(value) {
+
+                    return String(value ?? "")
+
+                        .trim()
+
+                        .toLowerCase();
+
+                }
+
+
+                function asArray(value) {
+
+                    return Array.isArray(value)
+
+                        ? value
+
+                        : [];
+
+                }
+
+
+                function escapeText(value) {
+
+                    return String(value ?? "").replace(
+
+                        /[&<>"']/g,
+
+                        character => ({
+
+                            "&": "&amp;",
+
+                            "<": "&lt;",
+
+                            ">": "&gt;",
+
+                            '"': "&quot;",
+
+                            "'": "&#39;"
+
+                        })[character]
+
+                    );
+
+                }
+
+
+                function safeURL(value) {
+
+                    try {
+
+                        const url = new URL(value);
+
+                        return url.protocol === "https:"
+
+                            ? url.href
+
+                            : "";
+
+                    } catch {
+
+                        return "";
+
+                    }
+
+                }
+
+
+                function formatIncome(value) {
+
+                    if (value == null) {
+
+                        return "Verify official criteria";
+
+                    }
+
+                    const amount = Number(value);
+
+                    if (!Number.isFinite(amount)) {
+
+                        return "Verify official criteria";
+
+                    }
+
+                    return "₹" +
+
+                        amount.toLocaleString("en-IN");
+
+                }
+
+
+                // ==============================
+                // 3. LOCATION CHECKING
+                // ==============================
+
+                function isNational(item) {
+
+                    const nationalValues = [
+
+                        "all india",
+
+                        "india",
+
+                        "all states",
+
+                        "nationwide",
+
+                        "all states and union territories"
+
+                    ];
+
+
+                    return asArray(item.states).some(
+
+                        state => nationalValues.includes(
+
+                            normalize(state)
+
+                        )
+
+                    );
+
+                }
+
+
+                function isKarnataka(item) {
+
+                    return !isNational(item) &&
+
+                        asArray(item.states).some(
+
+                            state =>
+
+                                normalize(state) === "karnataka"
+
+                        );
+
+                }
+
+
+                // ==============================
+                // 4. GET SAVED SCHOLARSHIPS
+                // ==============================
+
+                function getSavedScholarships() {
+
+                    if (!window.ScholarBookmarks) {
+
+                        return [];
+
+                    }
+
+
+                    const savedIds =
+
+                        window.ScholarBookmarks.getSavedIds();
+
+
+                    const recordsById = new Map(
+
+                        database.map(item => [
+
+                            item.id,
+
+                            item
+
+                        ])
+
+                    );
+
+
+                    return savedIds
+
+                        .map(id => recordsById.get(id))
+
+                        .filter(Boolean)
+
+                        .reverse();
+
+                }
+
+
+                // ==============================
+                // 5. UPDATE STATISTICS
+                // ==============================
+
+                function updateStatistics(items) {
+
+                    document.getElementById(
+
+                        "savedTotal"
+
+                    ).textContent = items.length;
+
+
+                    document.getElementById(
+
+                        "savedKarnataka"
+
+                    ).textContent = items.filter(
+
+                        isKarnataka
+
+                    ).length;
+
+
+                    document.getElementById(
+
+                        "savedNational"
+
+                    ).textContent = items.filter(
+
+                        isNational
+
+                    ).length;
+
+
+                    const exportAvailable =
+
+                        items.length > 0 &&
+
+                        Boolean(window.ScholarReports);
+
+
+                    pdfButton.disabled = !exportAvailable;
+
+                    csvButton.disabled = !exportAvailable;
+
+                    printButton.disabled = !exportAvailable;
+
+                }
+
+
+                // ==============================
+                // 6. GENERATE INFORMATION LIST
+                // ==============================
+
+                function createList(items) {
+
+                    const values = asArray(items);
+
+
+                    if (!values.length) {
+
+                        return `
+
+                            <p>
+
+                                Check the official scholarship
+                                guidelines for details.
+
+                            </p>
+
+                        `;
+
+                    }
+
+
+                    return `
+
+                        <ul>
+
+                            ${values.map(item => `
+
+                                <li>
+
+                                    ${escapeText(item)}
+
+                                </li>
+
+                            `).join("")}
+
+                        </ul>
+
+                    `;
+
+                }
+
+
+                // ==============================
+                // 7. ADMISSION INFORMATION
+                // ==============================
+
+                function getAdmissionInformation(item) {
+
+                    const admissions = asArray(
+
+                        item.eligibleAdmissions
+
+                    );
+
+
+                    if (!admissions.length) {
+
+                        return "Verify official admission and quota rules";
+
+                    }
+
+
+                    const information = admissions.join(", ");
+
+
+                    if (item.reviewStatus !== "Verified") {
+
+                        return information +
+
+                            " (Current rules require verification)";
+
+                    }
+
+
+                    return information;
+
+                }
+
+
+                // ==============================
+                // 8. RECORD TYPE
+                // ==============================
+
+                function getRecordType(item) {
+
+                    const portalRecords = [
+
+                        "SCH006",
+
+                        "SCH014",
+
+                        "SCH015",
+
+                        "SCH016",
+
+                        "SCH017",
+
+                        "SCH019"
+
+                    ];
+
+
+                    return portalRecords.includes(item.id)
+
+                        ? "Portal / Department Listing"
+
+                        : "Scholarship / Assistance Scheme";
+
+                }
+
+
+                // ==============================
+                // 9. CREATE SCHOLARSHIP CARD
+                // ==============================
+
+                function createSavedCard(item) {
+
+                    const officialURL = safeURL(
+
+                        item.officialUrl
+
+                    );
+
+                    const sourceURL = safeURL(
+
+                        item.sourceUrl
+
+                    );
+
+
+                    const location = isNational(item)
+
+                        ? "All India"
+
+                        : asArray(item.states).join(", ") ||
+
+                          "Check Official Portal";
+
+
+                    const applicationStatus =
+
+                        item.reviewStatus === "Verified"
+
+                            ? item.applicationStatus ||
+
+                              "Not confirmed"
+
+                            : "Current application status not verified";
+
+
+                    const marks = item.minimumMarks != null
+
+                        ? item.minimumMarks + "%"
+
+                        : "Verify official criteria";
+
+
+                    const percentile =
+
+                        item.minimumPercentile != null
+
+                            ? (
+
+                                item.percentileExclusive
+
+                                    ? "Above "
+
+                                    : "At least "
+
+                              ) + item.minimumPercentile
+
+                            : "Verify official criteria";
+
+
+                    const eligibleCategories =
+
+                        asArray(item.eligibleCategories)
+
+                            .join(", ") ||
+
+                        "Verify official criteria";
+
+
+                    return `
+
+                        <article
+                            class="explorer-card"
+                            data-scholarship-id="${escapeText(item.id)}">
+
+                            <div class="explorer-card-top">
+
+                                <span
+                                    class="scholarship-icon"
+                                    aria-hidden="true">
+
+                                    🎓
+
+                                </span>
+
+                                <span class="location-tag">
+
+                                    ${escapeText(location)}
+
+                                </span>
+
+                            </div>
+
+
+                            <h3>
+
+                                ${escapeText(item.name)}
+
+                            </h3>
+
+
+                            <p class="card-provider">
+
+                                ${escapeText(
+
+                                    item.provider ||
+
+                                    "Provider not specified"
+
+                                )}
+
+                            </p>
+
+
+                            <p class="card-description">
+
+                                ${escapeText(
+
+                                    item.description ||
+
+                                    "Check the official scholarship portal for complete information."
+
+                                )}
+
+                            </p>
+
+
+                            <div class="card-info">
+
+                                <div>
+
+                                    <strong>Record Type</strong>
+
+                                    <p>
+
+                                        ${escapeText(
+
+                                            getRecordType(item)
+
+                                        )}
+
+                                    </p>
+
+                                </div>
+
+
+                                <div>
+
+                                    <strong>Category</strong>
+
+                                    <p>
+
+                                        ${escapeText(
+
+                                            item.category ||
+
+                                            "Not specified"
+
+                                        )}
+
+                                    </p>
+
+                                </div>
+
+
+                                <div>
+
+                                    <strong>Education Level</strong>
+
+                                    <p>
+
+                                        ${escapeText(
+
+                                            asArray(item.education)
+
+                                                .join(", ") ||
+
+                                            "Verify official criteria"
+
+                                        )}
+
+                                    </p>
+
+                                </div>
+
+
+                                <div>
+
+                                    <strong>Scholarship Benefits</strong>
+
+                                    <p>
+
+                                        ${escapeText(
+
+                                            item.benefits ||
+
+                                            "Check official guidelines"
+
+                                        )}
+
+                                    </p>
+
+                                </div>
+
+
+                                <div>
+
+                                    <strong>Stored Income Limit</strong>
+
+                                    <p>
+
+                                        ${escapeText(
+
+                                            formatIncome(
+
+                                                item.maximumIncome
+
+                                            )
+
+                                        )}
+
+                                    </p>
+
+                                </div>
+
+
+                                <div>
+
+                                    <strong>Admission Requirements</strong>
+
+                                    <p>
+
+                                        ${escapeText(
+
+                                            getAdmissionInformation(item)
+
+                                        )}
+
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="card-status">
+
+                                <strong>Application Status:</strong>
+
+                                ${escapeText(applicationStatus)}
+
+                            </div>
+
+
+                            <details class="card-details">
+
+                                <summary>
+
+                                    View Eligibility and Documents
+
+                                </summary>
+
+
+                                <h4>Academic Requirements</h4>
+
+                                <p>
+
+                                    <strong>Minimum Marks:</strong>
+
+                                    ${escapeText(marks)}
+
+                                </p>
+
+                                <p>
+
+                                    <strong>Minimum Percentile:</strong>
+
+                                    ${escapeText(percentile)}
+
+                                </p>
+
+
+                                <h4>Personal Eligibility</h4>
+
+                                <p>
+
+                                    <strong>Gender:</strong>
+
+                                    ${escapeText(
+
+                                        item.gender ||
+
+                                        "Verify official criteria"
+
+                                    )}
+
+                                </p>
+
+                                <p>
+
+                                    <strong>Eligible Categories:</strong>
+
+                                    ${escapeText(eligibleCategories)}
+
+                                </p>
+
+
+                                <h4>Admission Requirements</h4>
+
+                                <p>
+
+                                    ${escapeText(
+
+                                        getAdmissionInformation(item)
+
+                                    )}
+
+                                </p>
+
+
+                                <h4>Eligibility Conditions</h4>
+
+                                ${createList(item.requirements)}
+
+
+                                <h4>Required Documents</h4>
+
+                                ${createList(item.documents)}
+
+
+                                <h4>Application Information</h4>
+
+                                <p>
+
+                                    <strong>Stored Deadline:</strong>
+
+                                    ${escapeText(
+
+                                        item.deadline ||
+
+                                        "Check official portal"
+
+                                    )}
+
+                                </p>
+
+                                <p>
+
+                                    <strong>Reference Year:</strong>
+
+                                    ${escapeText(
+
+                                        item.sourceYear ||
+
+                                        "Not specified"
+
+                                    )}
+
+                                </p>
+
+                                <p>
+
+                                    <strong>Verification Status:</strong>
+
+                                    ${escapeText(
+
+                                        item.reviewStatus ||
+
+                                        "Verification required"
+
+                                    )}
+
+                                </p>
+
+                            </details>
+
+
+                            <div class="card-actions">
+
+                                ${officialURL ? `
+
+                                    <a
+                                        href="${escapeText(officialURL)}"
+                                        class="portal-btn"
+                                        target="_blank"
+                                        rel="noopener noreferrer">
+
+                                        Official Portal ↗
+
+                                    </a>
+
+                                ` : ""}
+
+
+                                ${sourceURL ? `
+
+                                    <a
+                                        href="${escapeText(sourceURL)}"
+                                        class="reference-btn"
+                                        target="_blank"
+                                        rel="noopener noreferrer">
+
+                                        Reference Source ↗
+
+                                    </a>
+
+                                ` : ""}
+
+                            </div>
+
+                        </article>
+
+                    `;
+
+                }
+
+
+                // ==============================
+                // 10. EMPTY COLLECTION
+                // ==============================
+
+                function displayEmptyCollection() {
+
+                    grid.innerHTML = `
+
+                        <div class="saved-empty">
+
+                            <div
+                                class="saved-empty-icon"
+                                aria-hidden="true">
+
+                                ☆
+
+                            </div>
+
+                            <h2>No Saved Scholarships Yet</h2>
+
+                            <p>
+
+                                Explore scholarship opportunities
+                                and click the Save button to add
+                                them to your personal collection.
+
+                            </p>
+
+                            <a
+                                href="scholarships.html"
+                                class="portal-btn">
+
+                                Explore Scholarships →
+
+                            </a>
+
+                        </div>
+
+                    `;
+
+                }
+
+
+                // ==============================
+                // 11. NO FILTER RESULTS
+                // ==============================
+
+                function displayNoResults() {
+
+                    grid.innerHTML = `
+
+                        <div class="saved-empty">
+
+                            <div
+                                class="saved-empty-icon"
+                                aria-hidden="true">
+
+                                🔍
+
+                            </div>
+
+                            <h2>No Matching Scholarships</h2>
+
+                            <p>
+
+                                No saved scholarships match
+                                your current search or filters.
+
+                                Try changing your search criteria.
+
+                            </p>
+
+                        </div>
+
+                    `;
+
+                }
+
+
+                // ==============================
+                // 12. RENDER SAVED SCHOLARSHIPS
+                // ==============================
+
+                function renderSavedScholarships() {
+
+                    const allSaved = getSavedScholarships();
+
+
+                    updateStatistics(allSaved);
+
+
+                    const searchTerms = normalize(
+
+                        searchInput.value
+
+                    )
+
+                        .split(/\s+/)
+
+                        .filter(Boolean);
+
+
+                    const selectedState = stateFilter.value;
+
+                    const selectedSort = sortFilter.value;
+
+
+                    let results = allSaved.filter(item => {
+
+                        const searchableText = normalize([
+
+                            item.name,
+
+                            item.provider,
+
+                            item.category,
+
+                            item.description,
+
+                            item.benefits,
+
+                            item.type,
+
+                            ...asArray(item.states),
+
+                            ...asArray(item.education),
+
+                            ...asArray(item.eligibleCategories),
+
+                            ...asArray(item.eligibleAdmissions),
+
+                            ...asArray(item.requirements),
+
+                            ...asArray(item.documents)
+
+                        ].join(" "));
+
+
+                        const matchesSearch = searchTerms.every(
+
+                            term => searchableText.includes(term)
+
+                        );
+
+
+                        let matchesState = true;
+
+
+                        if (selectedState === "Karnataka") {
+
+                            matchesState = isKarnataka(item);
+
+                        }
+
+
+                        if (selectedState === "All India") {
+
+                            matchesState = isNational(item);
+
+                        }
+
+
+                        return matchesSearch && matchesState;
+
+                    });
+
+
+                    // SORT A TO Z
+
+                    if (selectedSort === "az") {
+
+                        results.sort((a, b) =>
+
+                            a.name.localeCompare(b.name)
+
+                        );
+
+                    }
+
+
+                    // SORT Z TO A
+
+                    if (selectedSort === "za") {
+
+                        results.sort((a, b) =>
+
+                            b.name.localeCompare(a.name)
+
+                        );
+
+                    }
+
+
+                    // KARNATAKA FIRST
+
+                    if (selectedSort === "karnataka") {
+
+                        results.sort((a, b) =>
+
+                            Number(isKarnataka(b)) -
+
+                            Number(isKarnataka(a))
+
+                        );
+
+                    }
+
+
+                    resultCount.textContent =
+
+                        `${results.length} of ${allSaved.length} Saved Scholarships`;
+
+
+                    if (!allSaved.length) {
+
+                        displayEmptyCollection();
+
+                        return;
+
+                    }
+
+
+                    if (!results.length) {
+
+                        displayNoResults();
+
+                        return;
+
+                    }
+
+
+                    grid.innerHTML = results
+
+                        .map(createSavedCard)
+
+                        .join("");
+
+
+                    window.ScholarBookmarks
+
+                        .enhanceScholarshipCards();
+
+                }
+
+
+                // ==============================
+                // 13. REPORT EXPORT FUNCTIONS
+                // ==============================
+
+                function canExportReports() {
+
+                    if (!window.ScholarReports) {
+
+                        alert("Report engine is not loaded.");
+
+                        return false;
+
+                    }
+
+
+                    if (!getSavedScholarships().length) {
+
+                        window.ScholarReports.notify(
+
+                            "Save at least one scholarship before exporting."
+
+                        );
+
+                        return false;
+
+                    }
+
+
+                    return true;
+
+                }
+
+
+                function exportSavedPDF() {
+
+                    if (!canExportReports()) return;
+
+
+                    window.ScholarReports.openReport(
+
+                        getSavedScholarships(),
+
+                        "all",
+
+                        "My Saved Scholarship Report",
+
+                        true
+
+                    );
+
+                }
+
+
+                function exportSavedCSV() {
+
+                    if (!canExportReports()) return;
+
+
+                    window.ScholarReports.exportCSV(
+
+                        getSavedScholarships(),
+
+                        "all"
+
+                    );
+
+                }
+
+
+                function printSavedReport() {
+
+                    if (!canExportReports()) return;
+
+
+                    window.ScholarReports.openReport(
+
+                        getSavedScholarships(),
+
+                        "all",
+
+                        "My Saved Scholarship Report",
+
+                        true
+
+                    );
+
+                }
+
+
+                // ==============================
+                // 14. EVENT LISTENERS
+                // ==============================
+
+                function initializeEvents() {
+
+                    searchInput.addEventListener(
+
+                        "input",
+
+                        renderSavedScholarships
+
+                    );
+
+
+                    stateFilter.addEventListener(
+
+                        "change",
+
+                        renderSavedScholarships
+
+                    );
+
+
+                    sortFilter.addEventListener(
+
+                        "change",
+
+                        renderSavedScholarships
+
+                    );
+
+
+                    clearFilters.addEventListener(
+
+                        "click",
+
+                        function () {
+
+                            searchInput.value = "";
+
+                            stateFilter.value = "all";
+
+                            sortFilter.value = "recent";
+
+                            renderSavedScholarships();
+
+                        }
+
+                    );
+
+
+                    document.addEventListener(
+
+                        "scholarbridge:bookmarks-changed",
+
+                        renderSavedScholarships
+
+                    );
+
+
+                    pdfButton.addEventListener(
+
+                        "click",
+
+                        exportSavedPDF
+
+                    );
+
+
+                    csvButton.addEventListener(
+
+                        "click",
+
+                        exportSavedCSV
+
+                    );
+
+
+                    printButton.addEventListener(
+
+                        "click",
+
+                        printSavedReport
+
+                    );
+
+
+                    console.log(
+
+                        "Saved scholarship export enabled!"
+
+                    );
+
+                }
+
+
+                // ==============================
+                // 15. LOAD SCHOLARSHIP DATABASE
+                // ==============================
+
+                async function loadDatabase() {
+
+                    try {
+
+                        if (!window.ScholarBookmarks) {
+
+                            throw new Error(
+
+                                "Bookmark system is not loaded."
+
+                            );
+
+                        }
+
+
+                        const response = await fetch(
+
+                            "data/scholarships.json",
+
+                            {
+
+                                cache: "no-store"
+
+                            }
+
+                        );
+
+
+                        if (!response.ok) {
+
+                            throw new Error(
+
+                                "Unable to load scholarship database."
+
+                            );
+
+                        }
+
+
+                        const data = await response.json();
+
+
+                        if (!Array.isArray(data)) {
+
+                            throw new Error(
+
+                                "Invalid scholarship database format."
+
+                            );
+
+                        }
+
+
+                        database = data.filter(item =>
+
+                            item &&
+
+                            typeof item.id === "string" &&
+
+                            typeof item.name === "string" &&
+
+                            Array.isArray(item.states) &&
+
+                            Array.isArray(item.education)
+
+                        );
+
+
+                        // INITIAL RENDER
+
+                        renderSavedScholarships();
+
+
+                        // INITIALIZE ALL EVENTS
+
+                        initializeEvents();
+
+
+                        if (!window.ScholarReports) {
+
+                            console.warn(
+
+                                "Report engine is unavailable. Export buttons are disabled."
+
+                            );
+
+                        }
+
+
+                        console.log(
+
+                            "Saved scholarships page loaded successfully!"
+
+                        );
+
+
+                        console.log(
+
+                            "Saved scholarship records:",
+
+                            getSavedScholarships().length
+
+                        );
+
+
+                    } catch (error) {
+
+                        console.error(
+
+                            "Saved scholarship error:",
+
+                            error
+
+                        );
+
+
+                        resultCount.textContent =
+
+                            "Unable to load saved scholarships";
+
+
+                        pdfButton.disabled = true;
+
+                        csvButton.disabled = true;
+
+                        printButton.disabled = true;
+
+
+                        grid.innerHTML = `
+
+                            <div class="saved-empty">
+
+                                <h2>Unable to Load Scholarships</h2>
+
+                                <p>
+
+                                    Please check your connection,
+                                    verify the scholarship database
+                                    and refresh the page.
+
+                                </p>
+
+                                <button
+                                    type="button"
+                                    id="retrySavedPage"
+                                    class="clear-btn">
+
+                                    Try Again
+
+                                </button>
+
+                            </div>
+
+                        `;
+
+
+                        document.getElementById(
+
+                            "retrySavedPage"
+
+                        ).addEventListener(
+
+                            "click",
+
+                            () => window.location.reload()
+
+                        );
+
+                    }
+
+                }
+
+
+                // ==============================
+                // 16. INITIALIZE PAGE
+                // ==============================
+
+                document.getElementById(
+
+                    "year"
+
+                ).textContent = new Date().getFullYear();
+
+
+                await loadDatabase();
+
+            }
+
+        );
+
+    </script>
+
+</body>
+
+</html>

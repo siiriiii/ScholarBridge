@@ -1,0 +1,848 @@
+
+/* =========================================
+   SCHOLARBRIDGE
+   MOBILE OPTIMISATION AND ACCESSIBILITY
+   ========================================= */
+
+/* 1. GENERAL RESPONSIVE SETTINGS */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    scroll-padding-top: 100px;
+}
+
+body {
+    margin: 0;
+    min-width: 0;
+}
+
+img,
+video,
+canvas {
+    max-width: 100%;
+    height: auto;
+}
+
+input,
+select,
+textarea {
+    max-width: 100%;
+}
+
+main,
+section,
+article,
+nav {
+    min-width: 0;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+li,
+td,
+th {
+    overflow-wrap: anywhere;
+}
+
+
+/* 2. KEYBOARD ACCESSIBILITY */
+
+:focus-visible {
+    outline: 3px solid #0d9488 !important;
+    outline-offset: 4px;
+}
+
+html[data-theme="dark"] :focus-visible {
+    outline-color: #5eead4 !important;
+}
+
+
+/* 3. SKIP TO MAIN CONTENT */
+
+.scholar-skip-link {
+    position: fixed;
+    top: 10px;
+    left: 12px;
+    z-index: 12000;
+    padding: 14px 20px;
+    background: #0f766e;
+    color: #ffffff !important;
+    border-radius: 8px;
+    font-weight: 700;
+    text-decoration: none;
+    transform: translateY(-200%);
+}
+
+.scholar-skip-link:focus {
+    transform: translateY(0);
+}
+
+
+/* 4. HEADER CONTROLS */
+
+.scholar-header-controls {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 8px;
+    min-width: 0;
+}
+
+.scholar-mobile-toggle,
+.scholar-accessibility-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 9px 12px;
+    background: #ffffff;
+    color: #14283e;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.scholar-mobile-toggle {
+    display: none;
+}
+
+.scholar-mobile-toggle:hover,
+.scholar-accessibility-toggle:hover {
+    border-color: #0f766e;
+    color: #0f766e;
+}
+
+.scholar-control-icon {
+    font-size: 20px;
+    line-height: 1;
+}
+
+
+/* 5. ACCESSIBILITY PANEL */
+
+.scholar-accessibility-panel {
+    position: fixed;
+    top: 90px;
+    right: 20px;
+    z-index: 11000;
+    width: 340px;
+    max-width: calc(100vw - 32px);
+    max-height: calc(100dvh - 110px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 22px;
+    background: #ffffff;
+    color: #334155;
+    border: 1px solid #cbd5e1;
+    border-radius: 14px;
+    box-shadow: 0 12px 40px rgba(15, 23, 42, 0.18);
+}
+
+.scholar-accessibility-panel[hidden] {
+    display: none !important;
+}
+
+.scholar-accessibility-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.scholar-accessibility-heading h2 {
+    font-size: 19px;
+    color: #14283e;
+    margin: 0;
+}
+
+.scholar-accessibility-close {
+    min-width: 44px;
+    min-height: 44px;
+    border: 0;
+    border-radius: 8px;
+    background: #f1f5f9;
+    color: #334155;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.scholar-accessibility-group {
+    margin: 18px 0;
+}
+
+.scholar-accessibility-group h3 {
+    margin: 0 0 12px;
+    font-size: 15px;
+    color: #14283e;
+}
+
+.scholar-font-buttons {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.scholar-font-btn {
+    min-height: 46px;
+    padding: 8px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #f8fafc;
+    color: #334155;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.scholar-font-btn[aria-pressed="true"] {
+    background: #0f766e;
+    color: #ffffff;
+    border-color: #0f766e;
+}
+
+.scholar-accessibility-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 48px;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid #dbe3eb;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.scholar-accessibility-option input {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    accent-color: #0f766e;
+}
+
+.scholar-accessibility-reset {
+    width: 100%;
+    min-height: 44px;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #f1f5f9;
+    color: #334155;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.scholar-accessibility-note {
+    font-size: 12px;
+    line-height: 1.7;
+    margin: 15px 0 0;
+}
+
+
+/* 6. ADJUSTABLE TEXT SIZE */
+
+html[data-font-size="large"] {
+    font-size: 112.5%;
+}
+
+html[data-font-size="extra-large"] {
+    font-size: 125%;
+}
+
+/* Support existing styles using fixed pixel sizes */
+
+html[data-font-size="large"] :is(
+    main, .hero, .checker-hero, .explorer-hero
+) :is(p, li, label, input, select, textarea, summary, td, th) {
+    font-size: 1.125rem;
+    line-height: 1.8;
+}
+
+html[data-font-size="extra-large"] :is(
+    main, .hero, .checker-hero, .explorer-hero
+) :is(p, li, label, input, select, textarea, summary, td, th) {
+    font-size: 1.2rem;
+    line-height: 1.8;
+}
+
+html[data-font-size="large"] main h2 {
+    font-size: 1.6rem;
+}
+
+html[data-font-size="extra-large"] main h2 {
+    font-size: 1.8rem;
+}
+
+
+/* 7. HIGH CONTRAST MODE */
+
+html[data-high-contrast="true"] {
+    --access-bg: #ffffff;
+    --access-text: #000000;
+    --access-link: #0000aa;
+    --access-border: #000000;
+}
+
+html[data-theme="dark"][data-high-contrast="true"] {
+    --access-bg: #000000;
+    --access-text: #ffffff;
+    --access-link: #ffff00;
+    --access-border: #ffffff;
+}
+
+html[data-high-contrast="true"] body,
+html[data-high-contrast="true"] header,
+html[data-high-contrast="true"] main,
+html[data-high-contrast="true"] section,
+html[data-high-contrast="true"] article,
+html[data-high-contrast="true"] footer,
+html[data-high-contrast="true"] nav,
+html[data-high-contrast="true"] details {
+    background: var(--access-bg) !important;
+    color: var(--access-text) !important;
+    border-color: var(--access-border) !important;
+    box-shadow: none !important;
+}
+
+html[data-high-contrast="true"] :is(
+    p, h1, h2, h3, h4, h5,
+    li, label, small, strong, summary
+) {
+    color: var(--access-text) !important;
+}
+
+html[data-high-contrast="true"] a {
+    background: var(--access-bg) !important;
+    color: var(--access-link) !important;
+    text-decoration: underline !important;
+}
+
+html[data-high-contrast="true"] :is(
+    input, select, textarea, button, td, th
+) {
+    background: var(--access-bg) !important;
+    color: var(--access-text) !important;
+    border: 1px solid var(--access-border) !important;
+}
+
+html[data-high-contrast="true"] input[type="checkbox"] {
+    accent-color: var(--access-text);
+}
+
+html[data-high-contrast="true"] button[aria-pressed="true"] {
+    background: var(--access-text) !important;
+    color: var(--access-bg) !important;
+}
+
+html[data-high-contrast="true"] :focus-visible {
+    outline: 4px solid var(--access-link) !important;
+}
+
+
+/* 8. REDUCED MOTION */
+
+html[data-reduced-motion="true"] *,
+html[data-reduced-motion="true"] *::before,
+html[data-reduced-motion="true"] *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+
+/* 9. BACK TO TOP BUTTON */
+
+.scholar-back-top {
+    position: fixed;
+    right: 20px;
+    bottom: 90px;
+    z-index: 8000;
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    background: #0f766e;
+    color: #ffffff;
+    border: 1px solid #0f766e;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.18);
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.scholar-back-top[hidden] {
+    display: none !important;
+}
+
+.scholar-back-top:hover {
+    background: #115e59;
+}
+
+
+/* 10. RESPONSIVE TABLES */
+
+.compare-table-wrapper,
+.scholar-responsive-table {
+    max-width: 100%;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+}
+
+.compare-table-wrapper:focus-visible,
+.scholar-responsive-table:focus-visible {
+    outline-offset: 2px;
+}
+
+
+/* 11. DARK MODE COMPATIBILITY */
+
+html[data-theme="dark"] :is(
+    .scholar-mobile-toggle,
+    .scholar-accessibility-toggle,
+    .scholar-accessibility-panel,
+    .scholar-accessibility-close,
+    .scholar-font-btn,
+    .scholar-accessibility-option,
+    .scholar-accessibility-reset
+) {
+    background: #1e293b;
+    color: #f1f5f9;
+    border-color: #475569;
+}
+
+html[data-theme="dark"] .scholar-accessibility-heading h2,
+html[data-theme="dark"] .scholar-accessibility-group h3 {
+    color: #f1f5f9;
+}
+
+html[data-theme="dark"] .scholar-font-btn[aria-pressed="true"] {
+    background: #0f766e;
+    color: #ffffff;
+}
+
+html[data-theme="dark"] .scholar-accessibility-note {
+    color: #cbd5e1;
+}
+
+
+/* 12. TABLET AND MOBILE NAVIGATION */
+
+@media (max-width: 1100px) {
+
+    .scholar-enhanced-header {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        gap: 12px !important;
+    }
+
+    .scholar-header-controls {
+        margin-left: auto;
+    }
+
+    .scholar-mobile-toggle {
+        display: inline-flex;
+    }
+
+    .scholar-enhanced-header .scholar-mobile-navigation {
+        display: none !important;
+        position: static !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        flex-basis: 100% !important;
+        height: auto !important;
+        margin: 0 !important;
+        padding: 10px 0 !important;
+        transform: none !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        box-shadow: none !important;
+    }
+
+    .scholar-enhanced-header
+    .scholar-mobile-navigation.scholar-menu-open {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 8px !important;
+    }
+
+    .scholar-mobile-navigation li {
+        list-style: none;
+        width: 100%;
+    }
+
+    .scholar-mobile-navigation ul {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        width: 100%;
+        padding: 0;
+        margin: 0;
+        gap: 8px;
+    }
+
+    .scholar-mobile-navigation a {
+        display: flex !important;
+        align-items: center;
+        min-height: 46px;
+        padding: 12px 15px !important;
+        border-radius: 8px;
+        white-space: normal !important;
+    }
+
+    .scholar-enhanced-header #menuToggle {
+        display: none !important;
+    }
+
+    .scholar-enhanced-header .language-switcher,
+    .scholar-enhanced-header .theme-switcher {
+        margin: 0;
+    }
+
+    .scholar-enhanced-header .scholar-header-controls {
+        order: 2;
+    }
+
+    .scholar-enhanced-header .scholar-mobile-navigation {
+        order: 3;
+    }
+}
+
+
+/* 13. SMARTPHONE OPTIMISATION */
+
+@media (max-width: 768px) {
+
+    html {
+        scroll-padding-top: 70px;
+    }
+
+    body {
+        width: 100%;
+    }
+
+    :is(
+        .checker-container,
+        .explorer-container,
+        .saved-container,
+        .document-container,
+        .compare-container,
+        .guide-container
+    ) {
+        width: 100%;
+        max-width: 100%;
+        padding-left: 16px !important;
+        padding-right: 16px !important;
+    }
+
+    :is(
+        .form-grid,
+        .checkbox-grid,
+        .filter-grid,
+        .guide-portal-grid,
+        .guide-two-column,
+        .guide-mistake-grid,
+        .features-grid,
+        .steps-grid
+    ) {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
+
+    #scholarshipGrid,
+    #savedScholarshipGrid {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
+
+    :is(
+        .explorer-stats,
+        .result-stats,
+        .document-stats
+    ) {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    :is(
+        .explorer-stat,
+        .stat-card,
+        .document-stat
+    ) {
+        min-width: 0;
+        padding: 12px 8px !important;
+    }
+
+    :is(
+        .explorer-stat,
+        .stat-card,
+        .document-stat
+    ) p {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    :is(
+        .explorer-card,
+        .scholarship-card,
+        .form-section,
+        .filter-panel,
+        .report-panel,
+        .compare-selection,
+        .guide-panel
+    ) {
+        min-width: 0;
+        padding: 18px !important;
+    }
+
+    :is(
+        .hero,
+        .checker-hero,
+        .explorer-hero
+    ) h1 {
+        font-size: clamp(25px, 6vw, 38px);
+        line-height: 1.4;
+    }
+
+    :is(
+        .hero,
+        .checker-hero,
+        .explorer-hero
+    ) p {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    :is(
+        .card-actions,
+        .scholarship-actions,
+        .result-actions,
+        .report-buttons,
+        .compare-actions,
+        .form-actions,
+        .guide-button-group
+    ) {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    :is(
+        .card-actions,
+        .scholarship-actions,
+        .report-buttons,
+        .form-actions
+    ) > :is(a, button) {
+        flex: 1 1 135px;
+        min-width: 0;
+        min-height: 44px;
+        text-align: center;
+        white-space: normal;
+    }
+
+    input:not([type="checkbox"]):not([type="radio"]),
+    select,
+    textarea {
+        font-size: 16px;
+        min-height: 44px;
+    }
+
+    button {
+        min-height: 44px;
+    }
+
+    input[type="checkbox"],
+    input[type="radio"] {
+        min-width: 20px;
+        min-height: 20px;
+    }
+
+    .compare-floating-bar {
+        width: calc(100% - 24px) !important;
+        max-width: 500px;
+        bottom: 12px !important;
+        flex-wrap: wrap;
+    }
+
+    .scholar-back-top {
+        right: 14px;
+        bottom: 105px;
+    }
+
+    .scholar-accessibility-panel {
+        top: 75px;
+        right: 16px;
+        max-height: calc(100dvh - 95px);
+    }
+}
+
+
+/* 14. SMALL SMARTPHONES */
+
+@media (max-width: 420px) {
+
+    .scholar-header-controls {
+        width: 100%;
+        justify-content: space-between;
+        margin-left: 0;
+    }
+
+    .scholar-header-controls .theme-switcher {
+        padding: 8px;
+    }
+
+    .scholar-header-controls .theme-label {
+        display: none;
+    }
+
+    .scholar-accessibility-toggle {
+        padding: 8px;
+    }
+
+    .scholar-accessibility-toggle .scholar-control-label {
+        display: none;
+    }
+
+    :is(
+        .explorer-stats,
+        .result-stats,
+        .document-stats
+    ) {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
+
+    :is(
+        .card-actions,
+        .scholarship-actions,
+        .report-buttons,
+        .form-actions
+    ) > :is(a, button) {
+        flex-basis: 100%;
+    }
+
+    .guide-document-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .document-item {
+        flex-wrap: wrap;
+    }
+
+    .scholar-accessibility-panel {
+        padding: 16px;
+    }
+}
+
+
+/* 15. PRINT OPTIMISATION */
+
+@media print {
+
+    .scholar-skip-link,
+    .scholar-header-controls,
+    .scholar-accessibility-panel,
+    .scholar-back-top {
+        display: none !important;
+    }
+
+    html[data-high-contrast="true"] body,
+    html[data-high-contrast="true"] body * {
+        color: #000000 !important;
+        background-color: transparent !important;
+        background-image: none !important;
+        box-shadow: none !important;
+    }
+}
+
+
+/* =========================================
+   16. HOMEPAGE STATISTICS VISIBILITY FIX
+   ========================================= */
+
+@media screen {
+
+    /* DARK MODE */
+
+    html[data-theme="dark"] .highlights {
+        background: #1e293b !important;
+        border-bottom: 1px solid #334155 !important;
+    }
+
+    html[data-theme="dark"] .highlights-grid,
+    html[data-theme="dark"] .highlights .highlight {
+        background: transparent !important;
+    }
+
+    html[data-theme="dark"] .highlights .highlight h2 {
+        color: #5eead4 !important;
+        opacity: 1 !important;
+    }
+
+    html[data-theme="dark"] .highlights .highlight p {
+        color: #cbd5e1 !important;
+        opacity: 1 !important;
+    }
+
+
+    /* LIGHT MODE */
+
+    html[data-theme="light"] .highlights {
+        background: #f0fdfa !important;
+        border-bottom: 1px solid #ccfbf1 !important;
+    }
+
+    html[data-theme="light"] .highlights .highlight h2 {
+        color: #0f766e !important;
+    }
+
+    html[data-theme="light"] .highlights .highlight p {
+        color: #475569 !important;
+    }
+
+
+    /* HIGH CONTRAST MODE */
+
+    html[data-high-contrast="true"][data-theme] .highlights {
+        background: var(--access-bg) !important;
+        border-color: var(--access-border) !important;
+    }
+
+    html[data-high-contrast="true"][data-theme]
+    .highlights .highlight h2,
+
+    html[data-high-contrast="true"][data-theme]
+    .highlights .highlight p {
+        color: var(--access-text) !important;
+    }
+}

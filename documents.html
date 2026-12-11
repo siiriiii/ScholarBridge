@@ -1,0 +1,478 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Organize available scholarship document requirements and track your preparation progress.">
+
+    <title>Scholarship Document Checklist | ScholarBridge</title>
+
+    <!-- STYLESHEETS -->
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/explorer.css">
+    <link rel="stylesheet" href="css/bookmarks.css">
+    <link rel="stylesheet" href="css/documents.css">
+
+    <!-- JAVASCRIPT -->
+
+    <script src="js/bookmarks.js" defer></script>
+    <script src="js/documents.js" defer></script>
+
+    <link rel="stylesheet" href="css/language.css">
+<script src="js/language.js" defer></script>
+<link rel="stylesheet" href="css/theme.css">
+<script src="js/theme.js" defer></script>
+<a href="guide.html">Application Guide</a>
+<a href="about.html">About Us</a>
+<a href="contact.html">Contact</a>
+<a href="faq.html">FAQ</a>
+<link rel="stylesheet" href="css/accessibility.css">
+<script src="js/accessibility.js" defer></script>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+    <meta name="author" content="ScholarBridge">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta property="og:title" content="Scholarship Document Checklist | ScholarBridge">
+    <meta property="og:description" content="Organize available scholarship document requirements and track your preparation progress.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ScholarBridge">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Scholarship Document Checklist | ScholarBridge">
+    <meta name="twitter:description" content="Organize available scholarship document requirements and track your preparation progress.">
+    <meta name="robots" content="noindex, follow">
+</head>
+
+<body class="explorer-page">
+
+    <!-- NAVIGATION -->
+
+    <header class="explorer-nav">
+
+        <a href="index.html" class="explorer-logo">
+            🎓 Scholar<span>Bridge</span>
+        </a>
+
+        <nav>
+
+            <a href="index.html">Home</a>
+
+            <a href="scholarships.html">
+                Scholarships
+            </a>
+
+            <a href="saved.html" class="saved-nav-link">
+
+                ☆ Saved
+
+                <span class="bookmark-count"
+                      data-bookmark-count>0</span>
+
+            </a>
+
+            <a href="documents.html"
+               class="active"
+               aria-current="page">
+
+                Documents
+
+            </a>
+
+            <a href="checker.html" class="nav-check">
+                Check Eligibility
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="explorer-hero">
+
+        <span class="explorer-tag">
+            SMART SCHOLARSHIP PREPARATION
+        </span>
+
+        <h1>My Document Checklist</h1>
+
+        <p>
+
+            Automatically organise the documents
+            required for your saved scholarships
+            and track your application preparation.
+
+        </p>
+
+    </section>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main class="document-container">
+
+
+        <!-- PRIVACY NOTICE -->
+
+        <div class="explorer-notice">
+
+            <strong>🔒 Your Privacy Matters:</strong>
+
+            This checklist only tracks whether a
+            document is ready. We do not collect
+            document files, Aadhaar numbers,
+            certificate numbers or bank details.
+
+        </div>
+
+
+        <!-- SAVED SCHOLARSHIP INFORMATION -->
+
+        <section class="document-source">
+
+            <div>
+
+                <h2>Your Personalised Checklist</h2>
+
+                <p id="scholarshipSource">
+
+                    Loading saved scholarships...
+
+                </p>
+
+            </div>
+
+            <a href="saved.html" class="saved-nav-link">
+
+                Manage Saved Scholarships →
+
+            </a>
+
+        </section>
+
+
+        <!-- STATISTICS -->
+
+        <section class="document-stats">
+
+            <div class="document-stat">
+
+                <span class="document-stat-icon">📄</span>
+
+                <h2 id="totalDocuments">0</h2>
+
+                <p>Total Documents</p>
+
+            </div>
+
+            <div class="document-stat ready-stat">
+
+                <span class="document-stat-icon">✓</span>
+
+                <h2 id="readyDocuments">0</h2>
+
+                <p>Documents Ready</p>
+
+            </div>
+
+            <div class="document-stat pending-stat">
+
+                <span class="document-stat-icon">◷</span>
+
+                <h2 id="pendingDocuments">0</h2>
+
+                <p>Documents Pending</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PREPARATION PROGRESS -->
+
+        <section class="document-progress-card">
+
+            <div class="document-progress-heading">
+
+                <div>
+
+                    <h2>Preparation Progress</h2>
+
+                    <p id="progressMessage">
+
+                        Save scholarships to begin.
+
+                    </p>
+
+                </div>
+
+                <strong id="progressPercentage">
+                    0%
+                </strong>
+
+            </div>
+
+            <div class="document-progress-track"
+                 id="documentProgress"
+                 role="progressbar"
+                 aria-label="Document preparation progress"
+                 aria-valuemin="0"
+                 aria-valuemax="100"
+                 aria-valuenow="0">
+
+                <div id="progressFill"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- IMPORTANT NOTICE -->
+
+        <div class="explorer-notice">
+
+            <strong>Important:</strong>
+
+            Document requirements are generated from
+            available scholarship records and may not
+            reflect the latest official requirements.
+
+            A completed checklist does not guarantee
+            eligibility or application approval.
+
+        </div>
+
+
+        <!-- STORAGE WARNING -->
+
+        <p id="storageWarning"
+           class="explorer-notice"
+           role="status"
+           hidden>
+
+            Browser storage is unavailable.
+            Your checklist changes may not be saved
+            after refreshing the page.
+
+        </p>
+
+
+        <!-- DOCUMENT FILTERS -->
+
+        <section class="document-controls">
+
+            <div>
+
+                <label for="documentSearch">
+
+                    Search Documents
+
+                </label>
+
+                <input
+                    type="search"
+                    id="documentSearch"
+                    placeholder="Search income certificate..."
+                    autocomplete="off"
+                >
+
+            </div>
+
+            <div>
+
+                <label for="documentFilter">
+
+                    Document Status
+
+                </label>
+
+                <select id="documentFilter">
+
+                    <option value="all">
+                        All Documents
+                    </option>
+
+                    <option value="pending">
+                        Pending Documents
+                    </option>
+
+                    <option value="ready">
+                        Ready Documents
+                    </option>
+
+                </select>
+
+            </div>
+
+        </section>
+
+
+        <!-- CHECKLIST HEADING -->
+
+        <div class="document-list-heading">
+
+            <h2 id="documentResultCount"
+                aria-live="polite">
+
+                Loading documents...
+
+            </h2>
+
+            <div class="document-actions">
+
+                <button
+                    type="button"
+                    id="printChecklist"
+                    class="document-print-btn">
+
+                    Print Checklist
+
+                </button>
+
+                <button
+                    type="button"
+                    id="resetChecklist"
+                    class="document-reset-btn">
+
+                    Reset Checklist
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- DYNAMIC DOCUMENT CHECKLIST -->
+
+        <section id="documentList"></section>
+
+
+        <!-- APPLICATION TIPS -->
+
+        <section class="document-tips">
+
+            <h2>Document Preparation Tips</h2>
+
+            <ul>
+
+                <li>
+
+                    Check that your certificates
+                    are valid for the required
+                    academic year.
+
+                </li>
+
+                <li>
+
+                    Make sure your personal details
+                    are consistent across documents.
+
+                </li>
+
+                <li>
+
+                    Keep clear scanned copies
+                    of required documents.
+
+                </li>
+
+                <li>
+
+                    Verify the accepted file format
+                    and file size on official portals.
+
+                </li>
+
+                <li>
+
+                    Never share OTPs, passwords
+                    or banking PINs with anyone.
+
+                </li>
+
+                <li>
+
+                    Submit documents only through
+                    official scholarship portals
+                    or authorised institutions.
+
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- CALL TO ACTION -->
+
+        <section class="explorer-cta">
+
+            <h2>Discover More Opportunities</h2>
+
+            <p>
+
+                Save additional scholarships to
+                automatically update your
+                personalised document checklist.
+
+            </p>
+
+            <a href="scholarships.html">
+
+                Explore Scholarships →
+
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="explorer-footer">
+
+        <h3>🎓 ScholarBridge</h3>
+
+        <p>Education for Everyone.</p>
+
+        <p>
+
+            An independent, free community initiative.
+
+        </p>
+
+        <p>
+
+            © <span id="year"></span> ScholarBridge
+
+        </p>
+        <footer class="footer">
+
+    <!-- Your existing footer content -->
+
+    <div class="legal-footer-links">
+
+        <a href="privacy.html">Privacy Policy</a>
+
+    </div>
+
+</footer>
+<a href="terms.html">Terms of Use</a>
+<a href="disclaimer.html">Disclaimer</a>
+<a href="feedback.html">Feedback</a>
+
+    </footer>
+
+</body>
+
+</html>

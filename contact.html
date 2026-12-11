@@ -1,0 +1,906 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Contact the ScholarBridge project team.">
+
+    <title>Contact Us | ScholarBridge</title>
+
+    <!-- Existing stylesheets -->
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/explorer.css">
+    <link rel="stylesheet" href="css/bookmarks.css">
+    <link rel="stylesheet" href="css/compare.css">
+    <link rel="stylesheet" href="css/language.css">
+    <link rel="stylesheet" href="css/theme.css">
+    <link rel="stylesheet" href="css/accessibility.css">
+
+    <!-- Contact page stylesheet -->
+
+    <link rel="stylesheet" href="css/contact.css">
+
+    <!-- JavaScript files -->
+
+    <script src="js/bookmarks.js" defer></script>
+    <script src="js/compare.js" defer></script>
+    <script src="js/contact.js" defer></script>
+    <script src="js/language.js" defer></script>
+    <script src="js/theme.js" defer></script>
+    <script src="js/accessibility.js" defer></script>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+    <meta name="author" content="ScholarBridge">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta property="og:title" content="Contact Us | ScholarBridge">
+    <meta property="og:description" content="Contact the ScholarBridge project team.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ScholarBridge">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Contact Us | ScholarBridge">
+    <meta name="twitter:description" content="Contact the ScholarBridge project team.">
+    <meta name="robots" content="index, follow">
+</head>
+
+<body class="explorer-page contact-page">
+
+    <!-- NAVIGATION -->
+
+    <header class="explorer-nav">
+
+        <a href="index.html" class="explorer-logo">
+            Scholar<span>Bridge</span>
+        </a>
+
+        <nav aria-label="Main navigation">
+
+            <a href="index.html">Home</a>
+
+            <a href="scholarships.html">
+                Scholarships
+            </a>
+
+            <a href="saved.html" class="saved-nav-link">
+                Saved
+                <span class="bookmark-count"
+                      data-bookmark-count>0</span>
+            </a>
+
+            <a href="documents.html">
+                Documents
+            </a>
+
+            <a href="compare.html"
+               class="compare-nav-link">
+                Compare
+                <span class="compare-count"
+                      data-compare-count>0</span>
+            </a>
+
+            <a href="guide.html">
+                Application Guide
+            </a>
+
+            <a href="about.html">
+                About Us
+            </a>
+
+            <a href="contact.html"
+               class="active"
+               aria-current="page">
+                Contact
+            </a>
+
+            <a href="checker.html" class="nav-check">
+                Check Eligibility
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <main id="contactMain">
+
+        <!-- HERO SECTION -->
+
+        <section class="contact-hero">
+
+            <div class="contact-hero-content">
+
+                <span class="contact-hero-tag"
+                      data-contact-key="heroTag">
+                    WE ARE HERE TO HELP
+                </span>
+
+                <h1 data-contact-key="heroTitle">
+                    Get in Touch
+                </h1>
+
+                <p data-contact-key="heroDescription">
+                    Have a question, suggestion or feedback?
+                    Connect with ScholarBridge and help us
+                    make scholarship information more accessible.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <div class="contact-container">
+
+            <!-- INTRODUCTION -->
+
+            <section class="contact-introduction">
+
+                <h2 data-contact-key="introTitle">
+                    How Can We Help You?
+                </h2>
+
+                <p data-contact-key="introDescription">
+                    Whether you need scholarship guidance,
+                    want to report incorrect information,
+                    or have suggestions for improving our
+                    platform, you can reach us using the
+                    contact form below.
+                </p>
+
+            </section>
+
+
+            <!-- CONTACT GRID -->
+
+            <div class="contact-layout">
+
+                <!-- CONTACT FORM -->
+
+                <section class="contact-form-card">
+
+                    <h2 data-contact-key="formTitle">
+                        Send Us a Message
+                    </h2>
+
+                    <p class="contact-form-description"
+                       data-contact-key="formDescription">
+                        Complete the following details.
+                        All fields marked with an asterisk
+                        are required.
+                    </p>
+
+                    <noscript>
+                        JavaScript is required to use
+                        this contact form.
+                    </noscript>
+
+                    <form id="contactForm"
+                          method="POST"
+                          autocomplete="on">
+
+                        <!-- FULL NAME -->
+
+                        <div class="contact-field">
+
+                            <label for="contactName">
+
+                                <span data-contact-key="fullName">
+                                    Full Name
+                                </span>
+
+                                <span aria-hidden="true">*</span>
+
+                            </label>
+
+                            <input type="text"
+                                   id="contactName"
+                                   name="name"
+                                   autocomplete="name"
+                                   minlength="2"
+                                   maxlength="80"
+                                   placeholder="Enter your full name"
+                                   data-contact-placeholder="namePlaceholder"
+                                   required>
+
+                        </div>
+
+
+                        <!-- EMAIL -->
+
+                        <div class="contact-field">
+
+                            <label for="contactEmail">
+
+                                <span data-contact-key="email">
+                                    Email Address
+                                </span>
+
+                                <span aria-hidden="true">*</span>
+
+                            </label>
+
+                            <input type="email"
+                                   id="contactEmail"
+                                   name="email"
+                                   autocomplete="email"
+                                   maxlength="254"
+                                   placeholder="Enter your email address"
+                                   data-contact-placeholder="emailPlaceholder"
+                                   required>
+
+                        </div>
+
+
+                        <!-- CATEGORY -->
+
+                        <div class="contact-field">
+
+                            <label for="contactCategory">
+
+                                <span data-contact-key="category">
+                                    Enquiry Category
+                                </span>
+
+                                <span aria-hidden="true">*</span>
+
+                            </label>
+
+                            <select id="contactCategory"
+                                    name="category"
+                                    required>
+
+                                <option value=""
+                                        data-contact-key="selectCategory">
+                                    Select a category
+                                </option>
+
+                                <option value="Scholarship Assistance"
+                                        data-contact-key="category1">
+                                    Scholarship Assistance
+                                </option>
+
+                                <option value="Incorrect Scholarship Information"
+                                        data-contact-key="category2">
+                                    Incorrect Scholarship Information
+                                </option>
+
+                                <option value="Technical Issue"
+                                        data-contact-key="category3">
+                                    Technical Issue
+                                </option>
+
+                                <option value="Feedback and Suggestions"
+                                        data-contact-key="category4">
+                                    Feedback and Suggestions
+                                </option>
+
+                                <option value="Collaboration"
+                                        data-contact-key="category5">
+                                    Collaboration
+                                </option>
+
+                                <option value="General Enquiry"
+                                        data-contact-key="category6">
+                                    General Enquiry
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- SUBJECT -->
+
+                        <div class="contact-field">
+
+                            <label for="contactSubject">
+
+                                <span data-contact-key="subject">
+                                    Subject
+                                </span>
+
+                                <span aria-hidden="true">*</span>
+
+                            </label>
+
+                            <input type="text"
+                                   id="contactSubject"
+                                   name="subject"
+                                   minlength="5"
+                                   maxlength="120"
+                                   placeholder="Enter a short subject"
+                                   data-contact-placeholder="subjectPlaceholder"
+                                   required>
+
+                        </div>
+
+
+                        <!-- MESSAGE -->
+
+                        <div class="contact-field">
+
+                            <label for="contactMessage">
+
+                                <span data-contact-key="message">
+                                    Message
+                                </span>
+
+                                <span aria-hidden="true">*</span>
+
+                            </label>
+
+                            <textarea id="contactMessage"
+                                      name="message"
+                                      rows="7"
+                                      minlength="10"
+                                      maxlength="2000"
+                                      placeholder="Describe your enquiry in detail"
+                                      data-contact-placeholder="messagePlaceholder"
+                                      aria-describedby="contactCharacterCount"
+                                      required></textarea>
+
+                            <div class="contact-character-count"
+                                 id="contactCharacterCount"
+                                 data-no-translate>
+                                0 / 2000 characters
+                            </div>
+
+                        </div>
+
+
+                        <!-- PRIVACY NOTICE -->
+
+                        <div class="contact-privacy-notice">
+
+                            <h3 data-contact-key="privacyTitle">
+                                Protect Your Personal Information
+                            </h3>
+
+                            <p data-contact-key="privacyDescription">
+                                Do not include Aadhaar numbers,
+                                passwords, OTPs, bank account
+                                details or confidential documents
+                                in your message.
+                            </p>
+
+                        </div>
+
+
+                        <!-- CONSENT -->
+
+                        <label class="contact-consent">
+
+                            <input type="checkbox"
+                                   id="contactConsent"
+                                   name="consent"
+                                   value="Agreed"
+                                   required>
+
+                            <span data-contact-key="consentText">
+                                I agree that my name, email address
+                                and message will be sent through
+                                Formspree to ScholarBridge for
+                                responding to my enquiry.
+                            </span>
+
+                        </label>
+
+                        <p class="contact-service-note">
+
+                            <span data-contact-key="serviceNote">
+                                This form uses a third-party
+                                submission service.
+                            </span>
+
+                            <a href="https://formspree.io/legal/privacy-policy/"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               data-contact-key="servicePrivacy">
+                                Formspree Privacy Policy
+                            </a>
+
+                        </p>
+
+
+                        <!-- SUBMISSION BUTTONS -->
+
+                        <div class="contact-form-actions">
+                            <p class="contact-privacy-note">
+
+    Your submitted information may be processed
+    by Formspree to deliver your enquiry.
+
+    Please read our
+
+    <a href="privacy.html"
+       target="_blank"
+       rel="noopener noreferrer">
+
+        Privacy Policy
+
+    </a>
+
+    before submitting this form.
+
+    Do not include confidential personal information.
+
+</p>
+<p class="contact-privacy-note">
+
+    Please read our
+
+    <a href="terms.html"
+       target="_blank"
+       rel="noopener noreferrer">
+
+        Terms of Use
+
+    </a>
+
+    and
+
+    <a href="privacy.html"
+       target="_blank"
+       rel="noopener noreferrer">
+
+        Privacy Policy
+
+    </a>
+    <p class="contact-privacy-note">
+
+    Please read our
+
+    <a href="terms.html"
+       target="_blank"
+       rel="noopener noreferrer">
+
+        Terms of Use
+
+    </a>
+
+    and
+
+    <a href="privacy.html"
+       target="_blank"
+       rel="noopener noreferrer">
+
+        Privacy Policy
+
+    </a>
+
+    before submitting your enquiry.
+
+    Do not include confidential personal information.
+
+</p>
+
+    before submitting your enquiry.
+
+    Do not include confidential personal information.
+
+</p>
+
+                            <button type="submit"
+                                    id="contactSubmit"
+                                    class="contact-btn contact-btn-primary"
+                                    disabled
+                                    data-no-translate>
+                                Send Message
+                            </button>
+
+                            <button type="reset"
+                                    id="contactReset"
+                                    class="contact-btn contact-btn-secondary"
+                                    data-contact-key="reset">
+                                Clear Form
+                            </button>
+
+                        </div>
+
+
+                        <!-- FORM STATUS -->
+
+                        <div id="contactStatus"
+                             class="contact-status"
+                             role="status"
+                             aria-live="polite"
+                             data-no-translate
+                             hidden>
+                        </div>
+
+                    </form>
+
+                </section>
+
+
+                <!-- SUPPORT INFORMATION -->
+
+                <aside class="contact-support">
+
+                    <article class="contact-support-card">
+
+                        <span class="contact-icon"
+                              aria-hidden="true">01</span>
+
+                        <h3 data-contact-key="support1Title">
+                            Scholarship Assistance
+                        </h3>
+
+                        <p data-contact-key="support1Description">
+                            Explore scholarship opportunities
+                            and understand preliminary
+                            eligibility requirements.
+                        </p>
+
+                        <a href="checker.html"
+                           data-contact-key="checkEligibility">
+                            Check Eligibility
+                        </a>
+
+                    </article>
+
+
+                    <article class="contact-support-card">
+
+                        <span class="contact-icon"
+                              aria-hidden="true">02</span>
+
+                        <h3 data-contact-key="support2Title">
+                            Technical Support
+                        </h3>
+
+                        <p data-contact-key="support2Description">
+                            Report broken links, display
+                            problems, incorrect results or
+                            other website-related issues.
+                        </p>
+
+                        <button type="button"
+                                class="contact-text-button"
+                                data-category-select="Technical Issue"
+                                data-contact-key="reportIssue">
+                            Report a Technical Issue
+                        </button>
+
+                    </article>
+
+
+                    <article class="contact-support-card">
+
+                        <span class="contact-icon"
+                              aria-hidden="true">03</span>
+
+                        <h3 data-contact-key="support3Title">
+                            Feedback and Suggestions
+                        </h3>
+
+                        <p data-contact-key="support3Description">
+                            Share your ideas and suggestions
+                            to help us improve ScholarBridge
+                            for all students.
+                        </p>
+
+                        <button type="button"
+                                class="contact-text-button"
+                                data-category-select="Feedback and Suggestions"
+                                data-contact-key="shareFeedback">
+                            Share Feedback
+                        </button>
+
+                    </article>
+
+
+                    <article class="contact-support-card">
+
+                        <span class="contact-icon"
+                              aria-hidden="true">04</span>
+
+                        <h3 data-contact-key="support4Title">
+                            Scholarship Information Corrections
+                        </h3>
+
+                        <p data-contact-key="support4Description">
+                            Found an incorrect deadline,
+                            eligibility condition or scholarship
+                            detail? Help us correct it.
+                        </p>
+
+                        <button type="button"
+                                class="contact-text-button"
+                                data-category-select="Incorrect Scholarship Information"
+                                data-contact-key="reportCorrection">
+                            Report Incorrect Information
+                        </button>
+
+                    </article>
+
+
+                    <article class="contact-support-card">
+
+                        <h3 data-contact-key="responseTitle">
+                            Response Information
+                        </h3>
+
+                        <p data-contact-key="responseDescription">
+                            ScholarBridge is a community-focused
+                            project. Responses depend on team
+                            availability and are not guaranteed
+                            within a specific time.
+                        </p>
+
+                    </article>
+
+                </aside>
+
+            </div>
+
+
+            <!-- OFFICIAL SCHOLARSHIP SUPPORT -->
+
+            <section class="contact-official-section">
+
+                <div class="contact-section-heading">
+
+                    <span class="contact-section-tag"
+                          data-contact-key="officialTag">
+                        OFFICIAL RESOURCES
+                    </span>
+
+                    <h2 data-contact-key="officialTitle">
+                        Official Scholarship Support
+                    </h2>
+
+                    <p data-contact-key="officialDescription">
+                        For application status, payment delays,
+                        official eligibility decisions and
+                        government scholarship grievances,
+                        contact the respective official portal.
+                    </p>
+
+                </div>
+
+                <div class="contact-portal-grid">
+
+                    <article class="contact-portal-card">
+
+                        <span class="contact-portal-tag">
+                            SSP
+                        </span>
+
+                        <h3 data-contact-key="sspTitle">
+                            Karnataka State Scholarship Portal
+                        </h3>
+
+                        <p data-contact-key="sspDescription">
+                            Official Karnataka post-matric
+                            scholarship portal for applications
+                            and scheme-related information.
+                        </p>
+
+                        <a href="https://ssp.postmatric.karnataka.gov.in/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="contact-btn contact-btn-primary"
+                           data-contact-key="visitSSP">
+                            Visit SSP Portal
+                        </a>
+
+                    </article>
+
+
+                    <article class="contact-portal-card">
+
+                        <span class="contact-portal-tag">
+                            NSP
+                        </span>
+
+                        <h3 data-contact-key="nspTitle">
+                            National Scholarship Portal
+                        </h3>
+
+                        <p data-contact-key="nspDescription">
+                            Official national portal for
+                            scholarship applications,
+                            registration and related services.
+                        </p>
+
+                        <a href="https://scholarships.gov.in/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="contact-btn contact-btn-primary"
+                           data-contact-key="visitNSP">
+                            Visit NSP Portal
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- COMMON QUESTIONS -->
+
+            <section class="contact-questions">
+
+                <div class="contact-section-heading">
+
+                    <h2 data-contact-key="questionsTitle">
+                        Before Contacting Us
+                    </h2>
+
+                </div>
+
+                <details class="contact-question">
+
+                    <summary data-contact-key="question1">
+                        Is ScholarBridge a government website?
+                    </summary>
+
+                    <p data-contact-key="answer1">
+                        No. ScholarBridge is an independent
+                        educational guidance project and is
+                        not affiliated with the government.
+                    </p>
+
+                </details>
+
+
+                <details class="contact-question">
+
+                    <summary data-contact-key="question2">
+                        Can ScholarBridge approve my scholarship?
+                    </summary>
+
+                    <p data-contact-key="answer2">
+                        No. Scholarship approval is handled
+                        by the respective scholarship authority.
+                        ScholarBridge only provides guidance.
+                    </p>
+
+                </details>
+
+
+                <details class="contact-question">
+
+                    <summary data-contact-key="question3">
+                        Is there a fee for using ScholarBridge?
+                    </summary>
+
+                    <p data-contact-key="answer3">
+                        No. ScholarBridge does not charge
+                        students for using its features.
+                    </p>
+
+                </details>
+
+
+                <details class="contact-question">
+
+                    <summary data-contact-key="question4">
+                        Can I send my scholarship documents here?
+                    </summary>
+
+                    <p data-contact-key="answer4">
+                        No. Do not send personal documents
+                        through this contact form. Submit
+                        required documents only through
+                        authorised application channels.
+                    </p>
+
+                </details>
+
+            </section>
+
+
+            <!-- IMPORTANT NOTICE -->
+
+            <section class="contact-disclaimer">
+
+                <h2 data-contact-key="noticeTitle">
+                    Important Notice
+                </h2>
+
+                <p data-contact-key="noticeDescription">
+                    ScholarBridge cannot approve scholarships,
+                    process government payments or guarantee
+                    scholarship eligibility. Always verify
+                    scholarship information through official
+                    sources before applying.
+                </p>
+
+            </section>
+
+
+            <!-- CALL TO ACTION -->
+
+            <section class="contact-cta">
+
+                <h2 data-contact-key="ctaTitle">
+                    Looking for a Scholarship?
+                </h2>
+
+                <p data-contact-key="ctaDescription">
+                    Discover available scholarship information
+                    and explore potential educational
+                    financial assistance opportunities.
+                </p>
+
+                <div class="contact-cta-actions">
+
+                    <a href="checker.html"
+                       class="contact-btn contact-btn-primary"
+                       data-contact-key="checkEligibility">
+                        Check Eligibility
+                    </a>
+
+                    <a href="guide.html"
+                       class="contact-btn contact-btn-secondary"
+                       data-contact-key="applicationGuide">
+                        Application Guide
+                    </a>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="explorer-footer contact-footer">
+
+        <p>
+            &copy; <span id="year"></span> ScholarBridge.
+        </p>
+
+        <p data-contact-key="footerText">
+            An independent educational guidance initiative.
+        </p>
+
+        <div class="contact-footer-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="about.html">About Us</a>
+
+            <a href="contact.html"
+               aria-current="page">
+                Contact
+            </a>
+
+            <a href="guide.html">
+                Application Guide
+            </a>
+            <a href="faq.html">FAQ</a>
+
+        </div>
+        <footer class="footer">
+
+    <!-- Your existing footer content -->
+
+    <div class="legal-footer-links">
+
+        <a href="privacy.html">Privacy Policy</a>
+
+    </div>
+
+</footer>
+<a href="terms.html">Terms of Use</a>
+<a href="disclaimer.html">Disclaimer</a>
+<a href="feedback.html">Feedback</a>
+
+    </footer>
+
+</body>
+
+</html>

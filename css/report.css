@@ -1,0 +1,187 @@
+
+/* =========================================
+   SCHOLARBRIDGE - REPORT EXPORT STYLES
+   ========================================= */
+
+.report-panel {
+    background: #ffffff;
+    border: 1px solid #dbe3eb;
+    border-radius: 14px;
+    padding: 25px;
+    margin: 25px 0;
+    box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
+}
+
+.report-panel h2 {
+    color: #14283e;
+    font-size: 23px;
+    margin: 0 0 12px;
+}
+
+.report-panel p {
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+/* REPORT OPTIONS */
+
+.report-options {
+    margin: 18px 0;
+}
+
+.report-options label {
+    display: block;
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.report-options select {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #334155;
+    font-size: 14px;
+}
+
+/* BUTTONS */
+
+.report-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.report-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 45px;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.report-pdf-btn {
+    background: #0f766e;
+    color: #ffffff;
+    border: 1px solid #0f766e;
+}
+
+.report-pdf-btn:hover {
+    background: #115e59;
+}
+
+.report-csv-btn {
+    background: #166534;
+    color: #ffffff;
+    border: 1px solid #166534;
+}
+
+.report-csv-btn:hover {
+    background: #14532d;
+}
+
+.report-print-btn {
+    background: #ffffff;
+    color: #334155;
+    border: 1px solid #cbd5e1;
+}
+
+.report-print-btn:hover {
+    background: #f1f5f9;
+}
+
+.report-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.report-btn:focus-visible,
+.report-options select:focus-visible {
+    outline: 2px solid #0f766e;
+    outline-offset: 3px;
+}
+
+/* INFORMATION NOTICE */
+
+.report-note {
+    padding: 14px 16px;
+    background: #f0fdfa;
+    border-left: 4px solid #0f766e;
+    border-radius: 6px;
+    color: #115e59;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* NOTIFICATION */
+
+#reportNotification {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    max-width: 380px;
+    padding: 15px 20px;
+    background: #14283e;
+    color: #ffffff;
+    border-radius: 10px;
+    font-size: 14px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    z-index: 99999;
+}
+
+#reportNotification[hidden] {
+    display: none !important;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 650px) {
+
+    .report-panel {
+        padding: 18px;
+    }
+
+    .report-panel h2 {
+        font-size: 20px;
+    }
+
+    .report-buttons {
+        flex-direction: column;
+    }
+
+    .report-btn {
+        width: 100%;
+    }
+
+    .report-options select {
+        max-width: 100%;
+    }
+
+    #reportNotification {
+        left: 15px;
+        right: 15px;
+        bottom: 15px;
+        max-width: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .report-btn {
+        transition: none;
+    }
+}

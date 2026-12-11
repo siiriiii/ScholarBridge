@@ -1,0 +1,544 @@
+
+/* =========================================
+   SCHOLARBRIDGE - SCHOLARSHIP COMPARISON
+   ========================================= */
+
+.compare-container {
+    max-width: 1250px;
+    margin: 35px auto 60px;
+    padding: 0 24px;
+}
+
+/* COMPARE BUTTONS */
+
+.compare-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 10px 16px;
+    min-height: 42px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #334155;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.compare-btn:hover {
+    background: #f0fdfa;
+    border-color: #0f766e;
+    color: #0f766e;
+}
+
+.compare-btn.is-compared {
+    background: #f0fdfa;
+    border-color: #0f766e;
+    color: #0f766e;
+}
+
+/* NAVIGATION */
+
+.compare-nav-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: #0f766e;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.compare-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 23px;
+    height: 23px;
+    padding: 0 5px;
+    background: #0f766e;
+    color: white;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* SELECTION PANEL */
+
+.compare-selection {
+    background: #ffffff;
+    border: 1px solid #dbe3eb;
+    border-radius: 14px;
+    padding: 25px;
+    margin: 25px 0;
+}
+
+.compare-selection h2 {
+    color: #14283e;
+    font-size: 23px;
+    margin: 0 0 10px;
+}
+
+.compare-selection p {
+    color: #64748b;
+    line-height: 1.7;
+}
+
+.compare-selection-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+#compareSelectionCount {
+    color: #0f766e;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* SCHOLARSHIP SELECTOR */
+
+.compare-picker {
+    display: flex;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 22px 0;
+}
+
+.compare-picker-field {
+    flex: 1;
+    min-width: 220px;
+}
+
+.compare-picker label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.compare-picker select {
+    width: 100%;
+    padding: 12px;
+    min-height: 45px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #334155;
+    font-size: 14px;
+}
+
+/* SELECTED SCHOLARSHIPS */
+
+#selectedScholarships {
+    display: grid;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.selected-scholarship {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #f0fdfa;
+    border: 1px solid #ccfbf1;
+    border-radius: 9px;
+    padding: 15px;
+}
+
+.selected-scholarship-icon {
+    font-size: 24px;
+}
+
+.selected-scholarship-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.selected-scholarship-info h3 {
+    color: #14283e;
+    font-size: 16px;
+    margin: 0 0 5px;
+    overflow-wrap: anywhere;
+}
+
+.selected-scholarship-info p {
+    font-size: 13px;
+    margin: 0;
+    color: #64748b;
+}
+
+.compare-remove-btn {
+    border: 1px solid #fecaca;
+    background: #ffffff;
+    color: #b91c1c;
+    border-radius: 7px;
+    padding: 8px 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.compare-remove-btn:hover {
+    background: #fef2f2;
+}
+
+/* ACTION BUTTONS */
+
+.compare-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 22px 0;
+}
+
+.compare-primary-btn,
+.compare-secondary-btn,
+.compare-danger-btn {
+    padding: 12px 18px;
+    min-height: 44px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.compare-primary-btn {
+    background: #0f766e;
+    border: 1px solid #0f766e;
+    color: #ffffff;
+}
+
+.compare-primary-btn:hover {
+    background: #115e59;
+}
+
+.compare-secondary-btn {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    color: #334155;
+}
+
+.compare-danger-btn {
+    background: #ffffff;
+    border: 1px solid #fecaca;
+    color: #b91c1c;
+}
+
+.compare-danger-btn:hover {
+    background: #fef2f2;
+}
+
+.compare-container button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* COMPARISON TABLE */
+
+.compare-results {
+    margin: 30px 0;
+}
+
+.compare-results h2 {
+    color: #14283e;
+    margin-bottom: 15px;
+}
+
+.compare-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid #dbe3eb;
+    border-radius: 12px;
+    background: #ffffff;
+}
+
+.compare-table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.compare-table th,
+.compare-table td {
+    padding: 17px;
+    border-bottom: 1px solid #e2e8f0;
+    border-right: 1px solid #e2e8f0;
+    text-align: left;
+    vertical-align: top;
+    font-size: 14px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.compare-table thead th {
+    background: #14283e;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.compare-table thead th:first-child {
+    width: 190px;
+}
+
+.compare-table tbody th {
+    background: #f8fafc;
+    color: #14283e;
+    font-weight: 600;
+}
+
+.compare-table tbody tr:nth-child(even) td {
+    background: #f8fafc;
+}
+
+.compare-table td {
+    color: #334155;
+}
+
+.compare-table ul {
+    padding-left: 18px;
+    margin: 0;
+}
+
+.compare-table li {
+    margin-bottom: 7px;
+}
+
+.compare-table a {
+    color: #0f766e;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+/* EMPTY STATE */
+
+.compare-empty {
+    background: #ffffff;
+    border: 1px dashed #cbd5e1;
+    border-radius: 12px;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.compare-empty h3 {
+    color: #14283e;
+    margin: 12px 0;
+}
+
+.compare-empty p {
+    color: #64748b;
+    line-height: 1.7;
+}
+
+.compare-empty-icon {
+    font-size: 38px;
+    color: #0f766e;
+}
+
+.compare-empty a {
+    display: inline-block;
+    margin-top: 12px;
+    color: #0f766e;
+    font-weight: 600;
+}
+
+/* FLOATING COMPARISON BAR */
+
+.compare-floating-bar {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 13px 20px;
+    max-width: calc(100% - 30px);
+    background: #14283e;
+    color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    z-index: 9000;
+}
+
+.compare-floating-bar a {
+    background: #0f766e;
+    color: #ffffff;
+    padding: 10px 15px;
+    border-radius: 7px;
+    text-decoration: none;
+    white-space: nowrap;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.compare-floating-bar span {
+    font-size: 13px;
+}
+
+/* NOTIFICATION */
+
+.compare-toast {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: #14283e;
+    color: #ffffff;
+    padding: 15px 20px;
+    border-radius: 9px;
+    max-width: 350px;
+    font-size: 14px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    z-index: 99999;
+}
+
+.compare-floating-bar[hidden],
+.compare-toast[hidden],
+.compare-container [hidden] {
+    display: none !important;
+}
+
+/* ACCESSIBILITY */
+
+.compare-btn:focus-visible,
+.compare-container button:focus-visible,
+.compare-container select:focus-visible,
+.compare-table-wrapper:focus-visible {
+    outline: 3px solid #0f766e;
+    outline-offset: 3px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 650px) {
+
+    .compare-container {
+        padding: 0 15px;
+        margin-top: 20px;
+    }
+
+    .compare-selection {
+        padding: 17px;
+    }
+
+    .compare-picker {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .compare-picker-field {
+        min-width: 0;
+    }
+
+    .compare-actions {
+        flex-direction: column;
+    }
+
+    .compare-actions button {
+        width: 100%;
+    }
+
+    .compare-table th,
+    .compare-table td {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+    .compare-table thead th:first-child {
+        width: 145px;
+    }
+
+    .compare-floating-bar {
+        bottom: 12px;
+        padding: 10px 12px;
+        gap: 10px;
+    }
+
+    .compare-toast {
+        left: 15px;
+        right: 15px;
+        max-width: none;
+    }
+
+    .selected-scholarship {
+        flex-wrap: wrap;
+    }
+}
+
+/* PRINT AND PDF SUPPORT */
+
+@page {
+    size: A4 landscape;
+    margin: 12mm;
+}
+
+@media print {
+
+    body.compare-page {
+        background: #ffffff;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    .compare-page .explorer-nav,
+    .compare-page .explorer-footer,
+    .compare-page .compare-selection,
+    .compare-page .compare-actions,
+    .compare-page .compare-floating-bar,
+    .compare-page .compare-toast,
+    .compare-page .explorer-cta,
+    .compare-page .compare-screen-only {
+        display: none !important;
+    }
+
+    .compare-container {
+        max-width: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .compare-table-wrapper {
+        overflow: visible;
+        border-radius: 0;
+    }
+
+    .compare-table {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .compare-table th,
+    .compare-table td {
+        font-size: 9pt;
+        padding: 8px;
+    }
+
+    .compare-table thead th:first-child {
+        width: 20%;
+    }
+
+    .compare-table thead {
+        display: table-header-group;
+    }
+
+    .compare-table tr {
+        break-inside: avoid;
+    }
+
+    .compare-page .explorer-hero {
+        padding: 18px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .compare-btn {
+        transition: none;
+    }
+}

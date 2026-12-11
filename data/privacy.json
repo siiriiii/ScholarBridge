@@ -1,0 +1,393 @@
+
+{
+    "lastUpdated": "2026-12-11",
+    "sections": [
+        {
+            "id": "introduction",
+            "title": {
+                "en": "Introduction",
+                "kn": "ಪರಿಚಯ"
+            },
+            "paragraphs": {
+                "en": [
+                    "ScholarBridge is an independent educational guidance initiative designed to help students discover scholarship opportunities, understand preliminary eligibility requirements and prepare for scholarship applications.",
+                    "This Privacy Policy explains how information is processed when you use ScholarBridge, how browser storage is used and how information may be handled by external services.",
+                    "ScholarBridge is not an official government website and does not approve scholarship applications or distribute scholarship funds."
+                ],
+                "kn": [
+                    "ScholarBridge ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ವಿದ್ಯಾರ್ಥಿವೇತನ ಅವಕಾಶಗಳನ್ನು ಹುಡುಕಲು, ಪ್ರಾಥಮಿಕ ಅರ್ಹತಾ ನಿಯಮಗಳನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಮತ್ತು ಅರ್ಜಿಗಳನ್ನು ಸಿದ್ಧಪಡಿಸಲು ಸಹಾಯ ಮಾಡುವ ಸ್ವತಂತ್ರ ಶೈಕ್ಷಣಿಕ ಮಾರ್ಗದರ್ಶನ ಉಪಕ್ರಮವಾಗಿದೆ.",
+                    "ಈ ಗೌಪ್ಯತಾ ನೀತಿಯು ScholarBridge ಬಳಸುವಾಗ ಮಾಹಿತಿಯನ್ನು ಹೇಗೆ ಸಂಸ್ಕರಿಸಲಾಗುತ್ತದೆ, ಬ್ರೌಸರ್ ಸಂಗ್ರಹಣೆಯನ್ನು ಹೇಗೆ ಬಳಸಲಾಗುತ್ತದೆ ಮತ್ತು ಬಾಹ್ಯ ಸೇವೆಗಳು ಮಾಹಿತಿಯನ್ನು ಹೇಗೆ ನಿರ್ವಹಿಸಬಹುದು ಎಂಬುದನ್ನು ವಿವರಿಸುತ್ತದೆ.",
+                    "ScholarBridge ಅಧಿಕೃತ ಸರ್ಕಾರಿ ವೆಬ್‌ಸೈಟ್ ಅಲ್ಲ. ಇದು ವಿದ್ಯಾರ್ಥಿವೇತನ ಅರ್ಜಿಗಳನ್ನು ಅನುಮೋದಿಸುವುದಿಲ್ಲ ಅಥವಾ ಹಣವನ್ನು ವಿತರಿಸುವುದಿಲ್ಲ."
+                ]
+            }
+        },
+        {
+            "id": "scope",
+            "title": {
+                "en": "Scope of This Policy",
+                "kn": "ಈ ನೀತಿಯ ವ್ಯಾಪ್ತಿ"
+            },
+            "paragraphs": {
+                "en": [
+                    "This policy applies to the ScholarBridge website and its student tools, including the eligibility checker, scholarship explorer, saved scholarships, comparison tool, document checklist, application guide and contact page.",
+                    "This policy does not govern external government portals or other third-party websites. Those services have their own privacy practices and terms."
+                ],
+                "kn": [
+                    "ಈ ನೀತಿಯು ScholarBridge ವೆಬ್‌ಸೈಟ್ ಮತ್ತು ಅರ್ಹತಾ ಪರಿಶೀಲಕ, ವಿದ್ಯಾರ್ಥಿವೇತನ ಹುಡುಕಾಟ, ಉಳಿಸಿದ ವಿದ್ಯಾರ್ಥಿವೇತನಗಳು, ಹೋಲಿಕೆ, ದಾಖಲೆಗಳ ಪಟ್ಟಿ, ಅರ್ಜಿ ಮಾರ್ಗದರ್ಶಿ ಮತ್ತು ಸಂಪರ್ಕ ಪುಟಕ್ಕೆ ಅನ್ವಯಿಸುತ್ತದೆ.",
+                    "ಈ ನೀತಿಯು ಬಾಹ್ಯ ಸರ್ಕಾರಿ ಪೋರ್ಟಲ್‌ಗಳು ಅಥವಾ ಇತರ ವೆಬ್‌ಸೈಟ್‌ಗಳಿಗೆ ಅನ್ವಯಿಸುವುದಿಲ್ಲ. ಅವುಗಳು ತಮ್ಮದೇ ಆದ ಗೌಪ್ಯತಾ ನೀತಿಗಳನ್ನು ಹೊಂದಿರುತ್ತವೆ."
+                ]
+            }
+        },
+        {
+            "id": "information",
+            "title": {
+                "en": "Information We Process",
+                "kn": "ನಾವು ಸಂಸ್ಕರಿಸುವ ಮಾಹಿತಿ"
+            },
+            "paragraphs": {
+                "en": [
+                    "The eligibility checker may process information that you voluntarily enter to identify relevant scholarship opportunities.",
+                    "Depending on the options selected, this information may include:"
+                ],
+                "kn": [
+                    "ಸಂಬಂಧಿತ ವಿದ್ಯಾರ್ಥಿವೇತನ ಅವಕಾಶಗಳನ್ನು ಗುರುತಿಸಲು ನೀವು ಸ್ವಯಂಪ್ರೇರಿತವಾಗಿ ನಮೂದಿಸುವ ಮಾಹಿತಿಯನ್ನು ಅರ್ಹತಾ ಪರಿಶೀಲಕ ಸಂಸ್ಕರಿಸಬಹುದು.",
+                    "ನೀವು ಆಯ್ಕೆಮಾಡುವ ಆಯ್ಕೆಗಳಿಗೆ ಅನುಗುಣವಾಗಿ ಈ ಮಾಹಿತಿ ಕೆಳಗಿನ ವಿವರಗಳನ್ನು ಒಳಗೊಂಡಿರಬಹುದು:"
+                ]
+            },
+            "bullets": {
+                "en": [
+                    "Educational qualification, course and year of study.",
+                    "State, institution type and admission category.",
+                    "Academic marks or percentile.",
+                    "Annual family income.",
+                    "Social category and gender, where provided.",
+                    "Optional scholarship-related circumstances, such as disability, minority status, orphan status or family occupation.",
+                    "Contact information and enquiry details that you voluntarily submit through the contact form."
+                ],
+                "kn": [
+                    "ಶೈಕ್ಷಣಿಕ ಅರ್ಹತೆ, ಕೋರ್ಸ್ ಮತ್ತು ಅಧ್ಯಯನದ ವರ್ಷ.",
+                    "ರಾಜ್ಯ, ಸಂಸ್ಥೆಯ ವಿಧ ಮತ್ತು ಪ್ರವೇಶದ ವರ್ಗ.",
+                    "ಶೈಕ್ಷಣಿಕ ಅಂಕಗಳು ಅಥವಾ ಪರ್ಸೆಂಟೈಲ್.",
+                    "ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ.",
+                    "ನೀಡಿದಲ್ಲಿ ಸಾಮಾಜಿಕ ವರ್ಗ ಮತ್ತು ಲಿಂಗ.",
+                    "ಅಂಗವೈಕಲ್ಯ, ಅಲ್ಪಸಂಖ್ಯಾತ ಸ್ಥಿತಿ, ಅನಾಥ ಸ್ಥಿತಿ ಅಥವಾ ಕುಟುಂಬದ ಉದ್ಯೋಗದಂತಹ ಐಚ್ಛಿಕ ವಿವರಗಳು.",
+                    "ಸಂಪರ್ಕ ಫಾರ್ಮ್ ಮೂಲಕ ಸ್ವಯಂಪ್ರೇರಿತವಾಗಿ ಸಲ್ಲಿಸುವ ಸಂಪರ್ಕ ಮಾಹಿತಿ ಮತ್ತು ವಿಚಾರಣೆಯ ವಿವರಗಳು."
+                ]
+            }
+        },
+        {
+            "id": "information-use",
+            "title": {
+                "en": "How Information Is Used",
+                "kn": "ಮಾಹಿತಿಯನ್ನು ಹೇಗೆ ಬಳಸಲಾಗುತ್ತದೆ"
+            },
+            "paragraphs": {
+                "en": [
+                    "Information entered into ScholarBridge is intended to support the educational features requested by the user."
+                ],
+                "kn": [
+                    "ScholarBridge ನಲ್ಲಿ ನಮೂದಿಸುವ ಮಾಹಿತಿಯನ್ನು ಬಳಕೆದಾರರು ಆಯ್ಕೆಮಾಡಿದ ಶೈಕ್ಷಣಿಕ ವೈಶಿಷ್ಟ್ಯಗಳನ್ನು ಒದಗಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ."
+                ]
+            },
+            "bullets": {
+                "en": [
+                    "Compare student profiles with stored scholarship requirements.",
+                    "Display preliminary eligibility results.",
+                    "Generate scholarship reports and document checklists.",
+                    "Remember saved scholarships and comparison selections.",
+                    "Remember language, theme and accessibility preferences.",
+                    "Respond to contact enquiries and investigate reported website errors."
+                ],
+                "kn": [
+                    "ವಿದ್ಯಾರ್ಥಿಗಳ ವಿವರಗಳನ್ನು ವಿದ್ಯಾರ್ಥಿವೇತನ ನಿಯಮಗಳೊಂದಿಗೆ ಹೋಲಿಸುವುದು.",
+                    "ಪ್ರಾಥಮಿಕ ಅರ್ಹತಾ ಫಲಿತಾಂಶಗಳನ್ನು ತೋರಿಸುವುದು.",
+                    "ವಿದ್ಯಾರ್ಥಿವೇತನ ವರದಿಗಳು ಮತ್ತು ದಾಖಲೆಗಳ ಪಟ್ಟಿಗಳನ್ನು ಸಿದ್ಧಪಡಿಸುವುದು.",
+                    "ಉಳಿಸಿದ ವಿದ್ಯಾರ್ಥಿವೇತನಗಳು ಮತ್ತು ಹೋಲಿಕೆಯ ಆಯ್ಕೆಗಳನ್ನು ನೆನಪಿಟ್ಟುಕೊಳ್ಳುವುದು.",
+                    "ಭಾಷೆ, ಥೀಮ್ ಮತ್ತು ಪ್ರವೇಶಸೌಲಭ್ಯ ಆದ್ಯತೆಗಳನ್ನು ನೆನಪಿಟ್ಟುಕೊಳ್ಳುವುದು.",
+                    "ಸಂಪರ್ಕ ವಿಚಾರಣೆಗಳಿಗೆ ಉತ್ತರಿಸುವುದು ಮತ್ತು ವರದಿಯಾದ ವೆಬ್‌ಸೈಟ್ ದೋಷಗಳನ್ನು ಪರಿಶೀಲಿಸುವುದು."
+                ]
+            }
+        },
+        {
+            "id": "eligibility-privacy",
+            "title": {
+                "en": "Eligibility Checker Privacy",
+                "kn": "ಅರ್ಹತಾ ಪರಿಶೀಲಕದ ಗೌಪ್ಯತೆ"
+            },
+            "paragraphs": {
+                "en": [
+                    "The current eligibility checker is designed to perform scholarship matching using JavaScript within your browser.",
+                    "The matching process does not require a ScholarBridge account or the submission of Aadhaar numbers, bank account numbers, passwords or personal identity documents.",
+                    "Student profile inputs are intended to remain within the browser during eligibility calculations rather than being submitted to a ScholarBridge student database.",
+                    "If you download or print a report, the resulting file may remain on your device. You are responsible for protecting and deleting downloaded reports when they are no longer required.",
+                    "Browser autofill, extensions and device-level services may handle information independently of ScholarBridge."
+                ],
+                "kn": [
+                    "ಪ್ರಸ್ತುತ ಅರ್ಹತಾ ಪರಿಶೀಲಕವು ನಿಮ್ಮ ಬ್ರೌಸರ್‌ನಲ್ಲಿರುವ JavaScript ಮೂಲಕ ವಿದ್ಯಾರ್ಥಿವೇತನ ಹೋಲಿಕೆಯನ್ನು ನಿರ್ವಹಿಸುವಂತೆ ವಿನ್ಯಾಸಗೊಳಿಸಲಾಗಿದೆ.",
+                    "ಈ ಪ್ರಕ್ರಿಯೆಗೆ ScholarBridge ಖಾತೆ, ಆಧಾರ್ ಸಂಖ್ಯೆ, ಬ್ಯಾಂಕ್ ಖಾತೆ ಸಂಖ್ಯೆ, ಪಾಸ್‌ವರ್ಡ್ ಅಥವಾ ವೈಯಕ್ತಿಕ ಗುರುತಿನ ದಾಖಲೆಗಳ ಸಲ್ಲಿಕೆ ಅಗತ್ಯವಿಲ್ಲ.",
+                    "ಅರ್ಹತಾ ಲೆಕ್ಕಾಚಾರದ ಸಮಯದಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿಗಳ ವಿವರಗಳು ಬ್ರೌಸರ್‌ನಲ್ಲಿಯೇ ಉಳಿಯುವಂತೆ ವಿನ್ಯಾಸಗೊಳಿಸಲಾಗಿದೆ.",
+                    "ನೀವು ವರದಿಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಅಥವಾ ಮುದ್ರಿಸಿದರೆ ಆ ಕಡತವು ನಿಮ್ಮ ಸಾಧನದಲ್ಲಿ ಉಳಿಯಬಹುದು. ಅದನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ಇಡುವುದು ಮತ್ತು ಅಗತ್ಯವಿಲ್ಲದಾಗ ಅಳಿಸುವುದು ನಿಮ್ಮ ಜವಾಬ್ದಾರಿಯಾಗಿದೆ.",
+                    "ಬ್ರೌಸರ್ ಸ್ವಯಂ ಭರ್ತಿ, ವಿಸ್ತರಣೆಗಳು ಮತ್ತು ಸಾಧನದ ಸೇವೆಗಳು ಮಾಹಿತಿಯನ್ನು ಸ್ವತಂತ್ರವಾಗಿ ನಿರ್ವಹಿಸಬಹುದು."
+                ]
+            }
+        },
+        {
+            "id": "browser-storage",
+            "title": {
+                "en": "Browser Storage and Cookies",
+                "kn": "ಬ್ರೌಸರ್ ಸಂಗ್ರಹಣೆ ಮತ್ತು ಕುಕೀಗಳು"
+            },
+            "paragraphs": {
+                "en": [
+                    "ScholarBridge uses browser localStorage to remember selected features and preferences between visits.",
+                    "Local storage is associated with the website origin and browser profile. It is not automatically synchronised across different devices.",
+                    "The current application is designed to use localStorage for its own preferences rather than advertising cookies. Hosting providers and external services may use cookies or other technologies under their own policies."
+                ],
+                "kn": [
+                    "ScholarBridge ಆಯ್ಕೆಮಾಡಿದ ವೈಶಿಷ್ಟ್ಯಗಳು ಮತ್ತು ಆದ್ಯತೆಗಳನ್ನು ಮುಂದಿನ ಭೇಟಿಗಳಿಗಾಗಿ ನೆನಪಿಟ್ಟುಕೊಳ್ಳಲು ಬ್ರೌಸರ್ localStorage ಬಳಸುತ್ತದೆ.",
+                    "ಸ್ಥಳೀಯ ಸಂಗ್ರಹಣೆಯು ವೆಬ್‌ಸೈಟ್ ಮತ್ತು ಬ್ರೌಸರ್ ಪ್ರೊಫೈಲ್‌ಗೆ ಸಂಬಂಧಿಸಿದೆ. ಇದು ವಿವಿಧ ಸಾಧನಗಳ ನಡುವೆ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಸಿಂಕ್ ಆಗುವುದಿಲ್ಲ.",
+                    "ಪ್ರಸ್ತುತ ಅಪ್ಲಿಕೇಶನ್ ತನ್ನ ಆದ್ಯತೆಗಳಿಗಾಗಿ localStorage ಬಳಸುವಂತೆ ವಿನ್ಯಾಸಗೊಳಿಸಲಾಗಿದೆ. ಹೋಸ್ಟಿಂಗ್ ಮತ್ತು ಬಾಹ್ಯ ಸೇವೆಗಳು ತಮ್ಮ ನೀತಿಗಳ ಪ್ರಕಾರ ಕುಕೀಗಳು ಅಥವಾ ಇತರ ತಂತ್ರಜ್ಞಾನಗಳನ್ನು ಬಳಸಬಹುದು."
+                ]
+            },
+            "bullets": {
+                "en": [
+                    "Saved scholarship identifiers.",
+                    "Scholarship comparison selections.",
+                    "Document checklist completion progress.",
+                    "Application guide completion progress.",
+                    "English or Kannada language preference.",
+                    "Light or dark theme preference.",
+                    "Accessibility settings."
+                ],
+                "kn": [
+                    "ಉಳಿಸಿದ ವಿದ್ಯಾರ್ಥಿವೇತನಗಳ ಗುರುತುಗಳು.",
+                    "ವಿದ್ಯಾರ್ಥಿವೇತನ ಹೋಲಿಕೆಯ ಆಯ್ಕೆಗಳು.",
+                    "ದಾಖಲೆಗಳ ಪರಿಶೀಲನಾ ಪಟ್ಟಿಯ ಪ್ರಗತಿ.",
+                    "ಅರ್ಜಿ ಮಾರ್ಗದರ್ಶಿಯ ಪ್ರಗತಿ.",
+                    "ಇಂಗ್ಲಿಷ್ ಅಥವಾ ಕನ್ನಡ ಭಾಷೆಯ ಆದ್ಯತೆ.",
+                    "ಬೆಳಕು ಅಥವಾ ಕತ್ತಲೆ ಥೀಮ್ ಆದ್ಯತೆ.",
+                    "ಪ್ರವೇಶಸೌಲಭ್ಯ ಸೆಟ್ಟಿಂಗ್‌ಗಳು."
+                ]
+            }
+        },
+        {
+            "id": "contact-forms",
+            "title": {
+                "en": "Contact Form Submissions",
+                "kn": "ಸಂಪರ್ಕ ಫಾರ್ಮ್ ಸಲ್ಲಿಕೆಗಳು"
+            },
+            "paragraphs": {
+                "en": [
+                    "The ScholarBridge contact page is designed to use Formspree as a third-party form submission service when a valid form endpoint is configured.",
+                    "When you submit a configured contact form, information such as your name, email address, enquiry category, subject and message may be transmitted to Formspree and made available to the project operator.",
+                    "Formspree and associated email services may process technical information required to deliver messages, prevent abuse and operate their services.",
+                    "Contact information is intended to be used to respond to enquiries, investigate reported errors and improve educational guidance.",
+                    "Do not include Aadhaar numbers, bank details, passwords, OTPs, medical records or confidential certificates in your message.",
+                    "Removing browser storage does not delete contact submissions already received by Formspree or the project operator."
+                ],
+                "kn": [
+                    "ಮಾನ್ಯ ಫಾರ್ಮ್ ಎಂಡ್‌ಪಾಯಿಂಟ್ ಅನ್ನು ಸಂರಚಿಸಿದಾಗ ScholarBridge ಸಂಪರ್ಕ ಪುಟವು Formspree ಎಂಬ ತೃತೀಯ ಪಕ್ಷದ ಸೇವೆಯನ್ನು ಬಳಸುವಂತೆ ವಿನ್ಯಾಸಗೊಳಿಸಲಾಗಿದೆ.",
+                    "ಸಂರಚಿಸಿದ ಸಂಪರ್ಕ ಫಾರ್ಮ್ ಅನ್ನು ಸಲ್ಲಿಸಿದಾಗ ಹೆಸರು, ಇಮೇಲ್ ವಿಳಾಸ, ವಿಚಾರಣೆಯ ವರ್ಗ, ವಿಷಯ ಮತ್ತು ಸಂದೇಶವನ್ನು Formspree ಗೆ ಕಳುಹಿಸಬಹುದು ಮತ್ತು ಯೋಜನೆಯ ನಿರ್ವಾಹಕರಿಗೆ ಲಭ್ಯವಾಗಬಹುದು.",
+                    "ಸಂದೇಶಗಳನ್ನು ತಲುಪಿಸಲು, ದುರುಪಯೋಗವನ್ನು ತಡೆಯಲು ಮತ್ತು ಸೇವೆಯನ್ನು ನಿರ್ವಹಿಸಲು Formspree ಹಾಗೂ ಸಂಬಂಧಿತ ಇಮೇಲ್ ಸೇವೆಗಳು ತಾಂತ್ರಿಕ ಮಾಹಿತಿಯನ್ನು ಸಂಸ್ಕರಿಸಬಹುದು.",
+                    "ಸಂಪರ್ಕ ಮಾಹಿತಿಯನ್ನು ವಿಚಾರಣೆಗಳಿಗೆ ಉತ್ತರಿಸಲು, ವರದಿಯಾದ ದೋಷಗಳನ್ನು ಪರಿಶೀಲಿಸಲು ಮತ್ತು ಶೈಕ್ಷಣಿಕ ಮಾರ್ಗದರ್ಶನವನ್ನು ಸುಧಾರಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ.",
+                    "ನಿಮ್ಮ ಸಂದೇಶದಲ್ಲಿ ಆಧಾರ್ ಸಂಖ್ಯೆ, ಬ್ಯಾಂಕ್ ವಿವರಗಳು, ಪಾಸ್‌ವರ್ಡ್, OTP, ವೈದ್ಯಕೀಯ ದಾಖಲೆಗಳು ಅಥವಾ ಗೌಪ್ಯ ಪ್ರಮಾಣಪತ್ರಗಳನ್ನು ಸೇರಿಸಬೇಡಿ.",
+                    "ಬ್ರೌಸರ್ ಸಂಗ್ರಹಣೆಯನ್ನು ಅಳಿಸುವುದರಿಂದ Formspree ಅಥವಾ ಯೋಜನೆಯ ನಿರ್ವಾಹಕರು ಈಗಾಗಲೇ ಸ್ವೀಕರಿಸಿದ ಸಂದೇಶಗಳು ಅಳಿಯುವುದಿಲ್ಲ."
+                ]
+            }
+        },
+        {
+            "id": "third-party-services",
+            "title": {
+                "en": "Third-Party Services and External Links",
+                "kn": "ತೃತೀಯ ಪಕ್ಷದ ಸೇವೆಗಳು ಮತ್ತು ಬಾಹ್ಯ ಲಿಂಕ್‌ಗಳು"
+            },
+            "paragraphs": {
+                "en": [
+                    "ScholarBridge provides links to official scholarship portals and educational resources, including Karnataka SSP and the National Scholarship Portal.",
+                    "When you open an external website, that website may collect information under its own privacy policy. ScholarBridge does not control the information handling practices of external services.",
+                    "The website hosting provider may process technical information such as IP addresses, browser details, request timestamps and access logs to deliver and protect the website.",
+                    "Any additional analytics, advertising or third-party services introduced in the future must be reviewed and disclosed through an updated policy."
+                ],
+                "kn": [
+                    "ScholarBridge ಕರ್ನಾಟಕ SSP ಮತ್ತು ರಾಷ್ಟ್ರೀಯ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪೋರ್ಟಲ್ ಸೇರಿದಂತೆ ಅಧಿಕೃತ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪೋರ್ಟಲ್‌ಗಳು ಮತ್ತು ಶೈಕ್ಷಣಿಕ ಸಂಪನ್ಮೂಲಗಳಿಗೆ ಲಿಂಕ್‌ಗಳನ್ನು ಒದಗಿಸುತ್ತದೆ.",
+                    "ನೀವು ಬಾಹ್ಯ ವೆಬ್‌ಸೈಟ್ ತೆರೆಯುವಾಗ ಆ ವೆಬ್‌ಸೈಟ್ ತನ್ನ ಗೌಪ್ಯತಾ ನೀತಿಯ ಪ್ರಕಾರ ಮಾಹಿತಿಯನ್ನು ಸಂಗ್ರಹಿಸಬಹುದು. ಬಾಹ್ಯ ಸೇವೆಗಳ ಮಾಹಿತಿ ನಿರ್ವಹಣೆಯನ್ನು ScholarBridge ನಿಯಂತ್ರಿಸುವುದಿಲ್ಲ.",
+                    "ವೆಬ್‌ಸೈಟ್ ಅನ್ನು ಒದಗಿಸಲು ಮತ್ತು ರಕ್ಷಿಸಲು ಹೋಸ್ಟಿಂಗ್ ಸೇವೆಯು IP ವಿಳಾಸ, ಬ್ರೌಸರ್ ವಿವರಗಳು, ವಿನಂತಿಯ ಸಮಯ ಮತ್ತು ಪ್ರವೇಶ ದಾಖಲೆಗಳಂತಹ ತಾಂತ್ರಿಕ ಮಾಹಿತಿಯನ್ನು ಸಂಸ್ಕರಿಸಬಹುದು.",
+                    "ಭವಿಷ್ಯದಲ್ಲಿ ಸೇರಿಸುವ ವಿಶ್ಲೇಷಣೆ, ಜಾಹೀರಾತು ಅಥವಾ ತೃತೀಯ ಪಕ್ಷದ ಸೇವೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ ನವೀಕರಿಸಿದ ನೀತಿಯಲ್ಲಿ ತಿಳಿಸಬೇಕು."
+                ]
+            }
+        },
+        {
+            "id": "data-sharing",
+            "title": {
+                "en": "Data Sharing and Disclosure",
+                "kn": "ಮಾಹಿತಿ ಹಂಚಿಕೆ ಮತ್ತು ಬಹಿರಂಗಪಡಿಸುವಿಕೆ"
+            },
+            "paragraphs": {
+                "en": [
+                    "ScholarBridge is intended to operate as a free educational guidance project, not as a business that sells student profile information.",
+                    "Information may be processed by necessary service providers, such as website hosting and contact form services, when those services are used.",
+                    "Information may also need to be disclosed when required by applicable law or to respond to legitimate security or legal obligations.",
+                    "ScholarBridge does not automatically submit student eligibility profiles to scholarship authorities as part of its current matching feature."
+                ],
+                "kn": [
+                    "ScholarBridge ವಿದ್ಯಾರ್ಥಿಗಳ ವೈಯಕ್ತಿಕ ವಿವರಗಳನ್ನು ಮಾರಾಟ ಮಾಡುವ ವ್ಯವಹಾರವಲ್ಲದೆ ಉಚಿತ ಶೈಕ್ಷಣಿಕ ಮಾರ್ಗದರ್ಶನ ಯೋಜನೆಯಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುವ ಉದ್ದೇಶ ಹೊಂದಿದೆ.",
+                    "ಹೋಸ್ಟಿಂಗ್ ಮತ್ತು ಸಂಪರ್ಕ ಫಾರ್ಮ್ ಸೇವೆಗಳಂತಹ ಅಗತ್ಯ ಸೇವಾ ಪೂರೈಕೆದಾರರು ಮಾಹಿತಿಯನ್ನು ಸಂಸ್ಕರಿಸಬಹುದು.",
+                    "ಅನ್ವಯಿಸುವ ಕಾನೂನು ಅಥವಾ ನ್ಯಾಯಸಮ್ಮತ ಭದ್ರತಾ ಮತ್ತು ಕಾನೂನುಬದ್ಧ ಜವಾಬ್ದಾರಿಗಳಿಗಾಗಿ ಮಾಹಿತಿಯನ್ನು ಬಹಿರಂಗಪಡಿಸುವ ಅಗತ್ಯವಿರಬಹುದು.",
+                    "ಪ್ರಸ್ತುತ ಅರ್ಹತಾ ಹೋಲಿಕೆ ವೈಶಿಷ್ಟ್ಯವು ವಿದ್ಯಾರ್ಥಿಗಳ ವಿವರಗಳನ್ನು ವಿದ್ಯಾರ್ಥಿವೇತನ ಪ್ರಾಧಿಕಾರಗಳಿಗೆ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಸಲ್ಲಿಸುವುದಿಲ್ಲ."
+                ]
+            }
+        },
+        {
+            "id": "retention",
+            "title": {
+                "en": "Data Retention",
+                "kn": "ಮಾಹಿತಿ ಉಳಿಸುವ ಅವಧಿ"
+            },
+            "paragraphs": {
+                "en": [
+                    "Browser storage may remain on your device until you remove it, reset the relevant feature or clear your browser's website data.",
+                    "Contact submissions may remain with the contact service provider and project operator for as long as needed to respond to enquiries, resolve issues or meet applicable obligations.",
+                    "A specific contact-message retention period must be established by the project operator before public deployment.",
+                    "Downloaded reports remain under your control. Removing browser storage does not remove files that you have already downloaded."
+                ],
+                "kn": [
+                    "ನೀವು ಅಳಿಸುವವರೆಗೆ, ಸಂಬಂಧಿತ ವೈಶಿಷ್ಟ್ಯವನ್ನು ಮರುಹೊಂದಿಸುವವರೆಗೆ ಅಥವಾ ಬ್ರೌಸರ್‌ನ ವೆಬ್‌ಸೈಟ್ ಡೇಟಾವನ್ನು ತೆರವುಗೊಳಿಸುವವರೆಗೆ ಸ್ಥಳೀಯ ಸಂಗ್ರಹಣೆ ನಿಮ್ಮ ಸಾಧನದಲ್ಲಿ ಉಳಿಯಬಹುದು.",
+                    "ವಿಚಾರಣೆಗಳಿಗೆ ಉತ್ತರಿಸಲು, ಸಮಸ್ಯೆಗಳನ್ನು ಪರಿಹರಿಸಲು ಅಥವಾ ಅನ್ವಯಿಸುವ ಜವಾಬ್ದಾರಿಗಳನ್ನು ಪೂರೈಸಲು ಅಗತ್ಯವಿರುವವರೆಗೆ ಸಂಪರ್ಕ ಸಂದೇಶಗಳು ಸೇವಾ ಪೂರೈಕೆದಾರರು ಮತ್ತು ಯೋಜನೆಯ ನಿರ್ವಾಹಕರ ಬಳಿ ಉಳಿಯಬಹುದು.",
+                    "ಸಾರ್ವಜನಿಕ ಬಿಡುಗಡೆಗೆ ಮೊದಲು ಸಂಪರ್ಕ ಸಂದೇಶಗಳ ನಿರ್ದಿಷ್ಟ ಸಂಗ್ರಹಣಾ ಅವಧಿಯನ್ನು ಯೋಜನೆಯ ನಿರ್ವಾಹಕರು ನಿರ್ಧರಿಸಬೇಕು.",
+                    "ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ ವರದಿಗಳು ನಿಮ್ಮ ನಿಯಂತ್ರಣದಲ್ಲಿರುತ್ತವೆ. ಬ್ರೌಸರ್ ಸಂಗ್ರಹಣೆಯನ್ನು ಅಳಿಸುವುದರಿಂದ ಈಗಾಗಲೇ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ ಕಡತಗಳು ಅಳಿಯುವುದಿಲ್ಲ."
+                ]
+            }
+        },
+        {
+            "id": "security",
+            "title": {
+                "en": "Data Security",
+                "kn": "ಮಾಹಿತಿ ಭದ್ರತೆ"
+            },
+            "paragraphs": {
+                "en": [
+                    "ScholarBridge is designed to minimise unnecessary collection of personal information by performing eligibility calculations in the browser and avoiding mandatory student accounts.",
+                    "The public website should be served using HTTPS, and the project operator should maintain appropriate access controls for contact submissions.",
+                    "No website or electronic storage method can guarantee absolute security. Users should take reasonable precautions when accessing scholarship services."
+                ],
+                "kn": [
+                    "ಅರ್ಹತಾ ಲೆಕ್ಕಾಚಾರವನ್ನು ಬ್ರೌಸರ್‌ನಲ್ಲಿ ನಿರ್ವಹಿಸುವ ಮೂಲಕ ಮತ್ತು ಕಡ್ಡಾಯ ವಿದ್ಯಾರ್ಥಿ ಖಾತೆಗಳನ್ನು ತಪ್ಪಿಸುವ ಮೂಲಕ ಅನಗತ್ಯ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿ ಸಂಗ್ರಹಣೆಯನ್ನು ಕಡಿಮೆ ಮಾಡಲು ScholarBridge ವಿನ್ಯಾಸಗೊಳಿಸಲಾಗಿದೆ.",
+                    "ಸಾರ್ವಜನಿಕ ವೆಬ್‌ಸೈಟ್ HTTPS ಮೂಲಕ ಕಾರ್ಯನಿರ್ವಹಿಸಬೇಕು ಮತ್ತು ಸಂಪರ್ಕ ಸಂದೇಶಗಳಿಗೆ ಸೂಕ್ತ ಪ್ರವೇಶ ನಿಯಂತ್ರಣಗಳನ್ನು ನಿರ್ವಹಿಸಬೇಕು.",
+                    "ಯಾವುದೇ ವೆಬ್‌ಸೈಟ್ ಅಥವಾ ಎಲೆಕ್ಟ್ರಾನಿಕ್ ಸಂಗ್ರಹಣಾ ವಿಧಾನವು ಸಂಪೂರ್ಣ ಭದ್ರತೆಯನ್ನು ಖಾತರಿಪಡಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ. ಬಳಕೆದಾರರು ಸೂಕ್ತ ಮುನ್ನೆಚ್ಚರಿಕೆಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳಬೇಕು."
+                ]
+            },
+            "bullets": {
+                "en": [
+                    "Avoid sharing sensitive information through contact forms.",
+                    "Use trusted devices when entering student information.",
+                    "Clear saved information on shared or public computers.",
+                    "Verify official scholarship websites before submitting documents.",
+                    "Never share passwords or one-time passwords."
+                ],
+                "kn": [
+                    "ಸಂಪರ್ಕ ಫಾರ್ಮ್‌ಗಳ ಮೂಲಕ ಸೂಕ್ಷ್ಮ ಮಾಹಿತಿಯನ್ನು ಹಂಚಿಕೊಳ್ಳಬೇಡಿ.",
+                    "ವಿದ್ಯಾರ್ಥಿಗಳ ಮಾಹಿತಿಯನ್ನು ನಮೂದಿಸಲು ವಿಶ್ವಾಸಾರ್ಹ ಸಾಧನಗಳನ್ನು ಬಳಸಿ.",
+                    "ಹಂಚಿಕೆಯ ಅಥವಾ ಸಾರ್ವಜನಿಕ ಕಂಪ್ಯೂಟರ್‌ಗಳಲ್ಲಿ ಉಳಿಸಿದ ಮಾಹಿತಿಯನ್ನು ಅಳಿಸಿ.",
+                    "ದಾಖಲೆಗಳನ್ನು ಸಲ್ಲಿಸುವ ಮೊದಲು ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.",
+                    "ಪಾಸ್‌ವರ್ಡ್ ಅಥವಾ OTP ಅನ್ನು ಹಂಚಿಕೊಳ್ಳಬೇಡಿ."
+                ]
+            }
+        },
+        {
+            "id": "children",
+            "title": {
+                "en": "Children's Privacy",
+                "kn": "ಮಕ್ಕಳ ಗೌಪ್ಯತೆ"
+            },
+            "paragraphs": {
+                "en": [
+                    "ScholarBridge may be used by school students, including individuals under the age of 18.",
+                    "Students under 18 should use scholarship guidance tools with appropriate support from a parent, legal guardian or teacher.",
+                    "Children should not submit personal contact information or confidential documents through the contact form. A parent or legal guardian should contact the project operator on their behalf where necessary.",
+                    "The project operator must review applicable child-data protection and parental consent requirements before publicly offering services that process children's personal information."
+                ],
+                "kn": [
+                    "ScholarBridge ಅನ್ನು 18 ವರ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ ವಯಸ್ಸಿನ ಶಾಲಾ ವಿದ್ಯಾರ್ಥಿಗಳು ಬಳಸಬಹುದು.",
+                    "18 ವರ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ ವಯಸ್ಸಿನ ವಿದ್ಯಾರ್ಥಿಗಳು ಪೋಷಕರು, ಕಾನೂನುಬದ್ಧ ಪಾಲಕರು ಅಥವಾ ಶಿಕ್ಷಕರ ಸೂಕ್ತ ಸಹಾಯದೊಂದಿಗೆ ವಿದ್ಯಾರ್ಥಿವೇತನ ಮಾರ್ಗದರ್ಶನ ಪರಿಕರಗಳನ್ನು ಬಳಸಬೇಕು.",
+                    "ಮಕ್ಕಳು ಸಂಪರ್ಕ ಫಾರ್ಮ್ ಮೂಲಕ ವೈಯಕ್ತಿಕ ಸಂಪರ್ಕ ಮಾಹಿತಿ ಅಥವಾ ಗೌಪ್ಯ ದಾಖಲೆಗಳನ್ನು ಸಲ್ಲಿಸಬಾರದು. ಅಗತ್ಯವಿದ್ದಲ್ಲಿ ಪೋಷಕರು ಅಥವಾ ಕಾನೂನುಬದ್ಧ ಪಾಲಕರು ಅವರ ಪರವಾಗಿ ಸಂಪರ್ಕಿಸಬೇಕು.",
+                    "ಮಕ್ಕಳ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿಯನ್ನು ಸಂಸ್ಕರಿಸುವ ಸೇವೆಗಳನ್ನು ಸಾರ್ವಜನಿಕವಾಗಿ ಒದಗಿಸುವ ಮೊದಲು ಅನ್ವಯಿಸುವ ಮಕ್ಕಳ ಮಾಹಿತಿ ರಕ್ಷಣೆ ಮತ್ತು ಪೋಷಕರ ಒಪ್ಪಿಗೆ ನಿಯಮಗಳನ್ನು ಪರಿಶೀಲಿಸಬೇಕು."
+                ]
+            }
+        },
+        {
+            "id": "privacy-rights",
+            "title": {
+                "en": "Your Privacy Choices and Rights",
+                "kn": "ನಿಮ್ಮ ಗೌಪ್ಯತಾ ಆಯ್ಕೆಗಳು ಮತ್ತು ಹಕ್ಕುಗಳು"
+            },
+            "paragraphs": {
+                "en": [
+                    "You can manage information saved locally by ScholarBridge using the browser data manager provided on this page or through your browser settings.",
+                    "Depending on applicable law, you may have rights relating to access, correction, erasure, consent withdrawal and grievance redressal concerning personal information held by the project operator.",
+                    "Requests relating to previously submitted contact information should be directed to the project operator through the Contact Us page. Appropriate verification may be required before a request can be fulfilled.",
+                    "Local browser controls do not remove data held by external service providers."
+                ],
+                "kn": [
+                    "ಈ ಪುಟದಲ್ಲಿರುವ ಬ್ರೌಸರ್ ಡೇಟಾ ನಿರ್ವಾಹಕ ಅಥವಾ ನಿಮ್ಮ ಬ್ರೌಸರ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳ ಮೂಲಕ ScholarBridge ಸ್ಥಳೀಯವಾಗಿ ಉಳಿಸಿದ ಮಾಹಿತಿಯನ್ನು ನಿರ್ವಹಿಸಬಹುದು.",
+                    "ಅನ್ವಯಿಸುವ ಕಾನೂನಿನ ಪ್ರಕಾರ ಯೋಜನೆಯ ನಿರ್ವಾಹಕರು ಹೊಂದಿರುವ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿಯ ಪ್ರವೇಶ, ತಿದ್ದುಪಡಿ, ಅಳಿಸುವಿಕೆ, ಒಪ್ಪಿಗೆ ಹಿಂತೆಗೆದುಕೊಳ್ಳುವಿಕೆ ಮತ್ತು ದೂರು ಪರಿಹಾರಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ಹಕ್ಕುಗಳನ್ನು ನೀವು ಹೊಂದಿರಬಹುದು.",
+                    "ಹಿಂದೆ ಸಲ್ಲಿಸಿದ ಸಂಪರ್ಕ ಮಾಹಿತಿಗೆ ಸಂಬಂಧಿಸಿದ ವಿನಂತಿಗಳನ್ನು ಸಂಪರ್ಕ ಪುಟದ ಮೂಲಕ ಯೋಜನೆಯ ನಿರ್ವಾಹಕರಿಗೆ ಸಲ್ಲಿಸಬೇಕು. ವಿನಂತಿಯನ್ನು ಪೂರೈಸುವ ಮೊದಲು ಸೂಕ್ತ ಪರಿಶೀಲನೆ ಅಗತ್ಯವಾಗಬಹುದು.",
+                    "ಸ್ಥಳೀಯ ಬ್ರೌಸರ್ ನಿಯಂತ್ರಣಗಳು ಬಾಹ್ಯ ಸೇವಾ ಪೂರೈಕೆದಾರರು ಹೊಂದಿರುವ ಮಾಹಿತಿಯನ್ನು ಅಳಿಸುವುದಿಲ್ಲ."
+                ]
+            },
+            "bullets": {
+                "en": [
+                    "Choose which optional eligibility details to provide.",
+                    "Remove saved scholarship selections.",
+                    "Reset document and application checklist progress.",
+                    "Reset language, theme and accessibility preferences.",
+                    "Request correction or deletion of submitted contact information."
+                ],
+                "kn": [
+                    "ಯಾವ ಐಚ್ಛಿಕ ಅರ್ಹತಾ ವಿವರಗಳನ್ನು ನೀಡಬೇಕು ಎಂಬುದನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+                    "ಉಳಿಸಿದ ವಿದ್ಯಾರ್ಥಿವೇತನ ಆಯ್ಕೆಗಳನ್ನು ಅಳಿಸಿ.",
+                    "ದಾಖಲೆ ಮತ್ತು ಅರ್ಜಿ ಪರಿಶೀಲನಾ ಪಟ್ಟಿಯ ಪ್ರಗತಿಯನ್ನು ಮರುಹೊಂದಿಸಿ.",
+                    "ಭಾಷೆ, ಥೀಮ್ ಮತ್ತು ಪ್ರವೇಶಸೌಲಭ್ಯ ಆದ್ಯತೆಗಳನ್ನು ಮರುಹೊಂದಿಸಿ.",
+                    "ಸಲ್ಲಿಸಿದ ಸಂಪರ್ಕ ಮಾಹಿತಿಯ ತಿದ್ದುಪಡಿ ಅಥವಾ ಅಳಿಸುವಿಕೆಗೆ ವಿನಂತಿಸಿ."
+                ]
+            }
+        },
+        {
+            "id": "policy-changes",
+            "title": {
+                "en": "Changes to This Privacy Policy",
+                "kn": "ಗೌಪ್ಯತಾ ನೀತಿಯ ಬದಲಾವಣೆಗಳು"
+            },
+            "paragraphs": {
+                "en": [
+                    "This Privacy Policy may be updated when ScholarBridge introduces new features, changes service providers or needs to reflect applicable legal requirements.",
+                    "The last updated date at the top of this page indicates the date of the latest policy revision.",
+                    "Material changes affecting personal information should be communicated appropriately, and additional consent should be obtained where required by applicable law."
+                ],
+                "kn": [
+                    "ScholarBridge ಹೊಸ ವೈಶಿಷ್ಟ್ಯಗಳನ್ನು ಪರಿಚಯಿಸಿದಾಗ, ಸೇವಾ ಪೂರೈಕೆದಾರರನ್ನು ಬದಲಾಯಿಸಿದಾಗ ಅಥವಾ ಅನ್ವಯಿಸುವ ಕಾನೂನು ನಿಯಮಗಳನ್ನು ಪ್ರತಿಬಿಂಬಿಸಲು ಈ ಗೌಪ್ಯತಾ ನೀತಿಯನ್ನು ನವೀಕರಿಸಬಹುದು.",
+                    "ಈ ಪುಟದ ಮೇಲ್ಭಾಗದಲ್ಲಿರುವ ಕೊನೆಯ ನವೀಕರಣ ದಿನಾಂಕವು ಇತ್ತೀಚಿನ ನೀತಿ ಪರಿಷ್ಕರಣೆಯ ದಿನಾಂಕವನ್ನು ಸೂಚಿಸುತ್ತದೆ.",
+                    "ವೈಯಕ್ತಿಕ ಮಾಹಿತಿಯ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರುವ ಪ್ರಮುಖ ಬದಲಾವಣೆಗಳನ್ನು ಸೂಕ್ತವಾಗಿ ತಿಳಿಸಬೇಕು ಮತ್ತು ಕಾನೂನಿನ ಪ್ರಕಾರ ಅಗತ್ಯವಿದ್ದಲ್ಲಿ ಹೆಚ್ಚುವರಿ ಒಪ್ಪಿಗೆಯನ್ನು ಪಡೆಯಬೇಕು."
+                ]
+            }
+        },
+        {
+            "id": "contact-information",
+            "title": {
+                "en": "Contact Information",
+                "kn": "ಸಂಪರ್ಕ ಮಾಹಿತಿ"
+            },
+            "paragraphs": {
+                "en": [
+                    "For questions about this Privacy Policy, requests concerning personal information or concerns about the handling of your information, use the ScholarBridge Contact Us page.",
+                    "Select the relevant enquiry category and describe your request without including unnecessary confidential information.",
+                    "The project operator's identity, working privacy contact and applicable grievance contact details must be confirmed before public deployment."
+                ],
+                "kn": [
+                    "ಈ ಗೌಪ್ಯತಾ ನೀತಿಯ ಕುರಿತು ಪ್ರಶ್ನೆಗಳು, ವೈಯಕ್ತಿಕ ಮಾಹಿತಿಗೆ ಸಂಬಂಧಿಸಿದ ವಿನಂತಿಗಳು ಅಥವಾ ಮಾಹಿತಿ ನಿರ್ವಹಣೆಯ ಬಗ್ಗೆ ಕಾಳಜಿ ಇದ್ದರೆ ScholarBridge ಸಂಪರ್ಕ ಪುಟವನ್ನು ಬಳಸಿ.",
+                    "ಸಂಬಂಧಿತ ವಿಚಾರಣೆಯ ವರ್ಗವನ್ನು ಆಯ್ಕೆಮಾಡಿ ಮತ್ತು ಅನಗತ್ಯ ಗೌಪ್ಯ ಮಾಹಿತಿಯನ್ನು ಸೇರಿಸದೆ ನಿಮ್ಮ ವಿನಂತಿಯನ್ನು ವಿವರಿಸಿ.",
+                    "ಸಾರ್ವಜನಿಕ ಬಿಡುಗಡೆಗೆ ಮೊದಲು ಯೋಜನೆಯ ನಿರ್ವಾಹಕರ ಗುರುತು, ಕಾರ್ಯನಿರ್ವಹಿಸುವ ಗೌಪ್ಯತಾ ಸಂಪರ್ಕ ಮತ್ತು ಅನ್ವಯಿಸುವ ದೂರು ಪರಿಹಾರ ಸಂಪರ್ಕ ವಿವರಗಳನ್ನು ದೃಢೀಕರಿಸಬೇಕು."
+                ]
+            }
+        }
+    ]
+}
